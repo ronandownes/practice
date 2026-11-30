@@ -1,1 +1,6 @@
-<project ptx-version="2"><targets><target name="html" format="html"><source>main.ptx</source><output-dir>output/html</output-dir></target></targets></project>
+<?xml version="1.0" encoding="UTF-8"?>
+<project ptx-version="2">
+  <targets>
+    <target name="html" format="html"/>
+  </targets>
+</project>
