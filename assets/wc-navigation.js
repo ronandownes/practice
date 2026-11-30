@@ -6,11 +6,10 @@ const links=[
 ['Well Connected Past Papers','https://ronandownes.github.io/pastpapers/'],
 ['Well Connected Worksheets','https://ronandownes.github.io/apps/apps/expansion-worksheets/'],
 ['Well Connected Official Formula Tables','https://ronandownes.github.io/ft/'],
-['Well Connected Formulas','https://ronandownes.github.io/formulas/'],
-['Well Connected YouTube Channel','https://www.youtube.com/@ronandownes3699'],
+['Well Connected Formulas (Extending Our Learning)','https://ronandownes.github.io/formulas/'],
+['Well Connected YouTube Channel (Ronan Downes)','https://www.youtube.com/@ronandownes3699'],
 ['Well Connected Teaching Practice','https://ronandownes.github.io/practice/'],
-['Well Connected Educational Manifesto','https://ronandownes.github.io/education/'],
-['Ronan Downes — LinkedIn','https://www.linkedin.com/in/ronandownes/'],
+['Well Connected LinkedIn (Ronan Downes)','https://www.linkedin.com/in/ronandownes/'],
 ['Desmos','https://www.desmos.com/calculator']
 ];
 const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.25" fill="#E63329"/><circle cx="24.5" cy="7.5" r="5.25" fill="#3FAE49"/><circle cx="7.5" cy="24.5" r="5.25" fill="#2D7DD2"/><circle cx="24.5" cy="24.5" r="5.25" fill="#1A1A1A"/><circle cx="16" cy="16" r="5.25" fill="#858585"/></svg>';
