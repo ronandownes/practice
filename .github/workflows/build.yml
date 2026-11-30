@@ -21,6 +21,19 @@ jobs:
           python-version: '3.12'
       - run: pip install pretext==2.57.0
       - run: pretext build html
+      - name: Install Well Connected navigation
+        run: |
+          cp assets/wc-navigation.js output/html/wc-navigation.js
+          python - <<'PY'
+          from pathlib import Path
+          pages = list(Path('output/html').glob('*.html'))
+          assert pages, 'No generated HTML pages found'
+          for page in pages:
+              html = page.read_text(encoding='utf-8')
+              if '</head>' in html:
+                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js"></script>\n</head>', 1), encoding='utf-8')
+          assert 'wc-navigation.js' in Path('output/html/etb.html').read_text(encoding='utf-8')
+          PY
       - name: Verify generated book
         run: |
           test -s output/html/index.html
