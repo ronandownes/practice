@@ -2,6 +2,9 @@
 <pretext>
   <book xml:id="practice">
     <title>Well Connected Teacher Practice</title>
+    <docinfo>
+      <directories external="external"/>
+    </docinfo>
     <frontmatter>
       <titlepage>
         <author><personname>Ronan Downes</personname></author>
