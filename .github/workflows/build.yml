@@ -1,4 +1,4 @@
-name: Build and deploy PreTeXt book
+name: Build and deploy interview answers
 on:
   push:
     branches: [main]
@@ -31,26 +31,28 @@ jobs:
           for page in pages:
               html = page.read_text(encoding='utf-8')
               if '</head>' in html:
-                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js"></script>\n</head>', 1), encoding='utf-8')
+                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js"></script>\\n</head>', 1), encoding='utf-8')
           assert 'wc-navigation.js' in Path('output/html/etb.html').read_text(encoding='utf-8')
           PY
-      - name: Build downloadable PDF
+      - name: Keep the old Question Bank 1 URL working
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended
-          pretext build print
-          mkdir -p output/html/downloads
-          cp output/print/well-connected-teacher-practice.pdf output/html/downloads/
-          test -s output/html/downloads/well-connected-teacher-practice.pdf
-      - name: Verify generated book
+          python - <<'PY'
+          from pathlib import Path
+          Path('output/html/question-bank-1.html').write_text("""<!doctype html>
+          <html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./index.html"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Interview answers</title><script>location.replace('./index.html');</script></head><body><p><a href="./index.html">Open the interview answers</a></p></body></html>
+          """, encoding="utf-8")
+          PY
+      - name: Verify interview answer pages
         run: |
           test -s output/html/index.html
           test -s output/html/etb.html
           grep -q 'revision-short-etb' output/html/etb.html
           grep -q 'revision-long-etb' output/html/etb.html
           grep -q 'revision-cues-etb' output/html/etb.html
-          test -s output/html/downloads/well-connected-teacher-practice.pdf
-          grep -Rqi 'Download the PDF' output/html
+          test -s output/html/interview-pedagogy.html
+          test -s output/html/interview-management.html
+          test -s output/html/question-bank-1.html
+          grep -q "location.replace('./index.html')" output/html/question-bank-1.html
           ! grep -Rqi 'wc-print-answer' output/html
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -65,11 +67,11 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Verify live ETB page
+      - name: Verify live interview answers
         run: |
           curl --fail --location --retry 8 --retry-all-errors --retry-delay 10 --max-time 30 'https://ronandownes.github.io/practice/etb.html' -o /tmp/etb.html
           grep -qi 'revision-short-etb' /tmp/etb.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/' -o /tmp/index.html
-          grep -qi 'Well Connected Teacher Practice' /tmp/index.html
-          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/downloads/well-connected-teacher-practice.pdf' -o /tmp/practice.pdf
-          test "$(wc -c < /tmp/practice.pdf)" -gt 50000
+          grep -qi 'Interview Answer Practice' /tmp/index.html
+          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
+          grep -q "location.replace('./index.html')" /tmp/qb.html
