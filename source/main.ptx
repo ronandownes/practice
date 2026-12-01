@@ -52,7 +52,18 @@
       <chapter xml:id="access-3"><title>Dyspraxia (DCD)</title><p></p></chapter>
       <chapter xml:id="access-4"><title>Dyscalculia</title><p></p></chapter>
     </part>
-    <part xml:id="domain-3"><title>Teaching and Learning</title><chapter><title>Overview</title><p></p></chapter></part>
+    <part xml:id="domain-3">
+      <title>Teaching and Learning</title>
+      <chapter><title>Overview</title><p></p></chapter>
+      <chapter xml:id="methodologies">
+        <title>Methodologies</title>
+        <paragraphs xml:id="real-life-connections">
+          <title>Connecting Mathematics to Real Life</title>
+          <p>Wherever appropriate, I connect mathematics to students' real-life experiences so they understand not only how to do the mathematics but why they are learning it. For example, I use recurring events to explore the lowest common multiple and mobile phone tariffs to introduce linear functions.</p>
+          <p><strong>Touchpoints:</strong> Relevance → Purpose → Engagement → Application → Transfer of learning.</p>
+        </paragraphs>
+      </chapter>
+    </part>
     <part xml:id="domain-4"><title>Assessment and Feedback</title><chapter><title>Overview</title><p></p></chapter></part>
     <part xml:id="domain-5"><title>Classroom Management</title><chapter><title>Overview</title><p></p></chapter></part>
     <part xml:id="domain-6">
