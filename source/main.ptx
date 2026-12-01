@@ -323,6 +323,7 @@
         <title>Assessment and Feedback</title>
         <p>Assessment gathers evidence of what students know, understand and can do. Feedback uses that evidence to identify a specific next step for the learner. The cycle is completed when students act on feedback and the teacher checks progress and adapts instruction.</p>
         <p>For the overall assessment strategy, see <xref ref="interview-assessment-strategy"/>.</p>
+        <p>Interview question families: <xref ref="interview-student-learning"/>, <xref ref="interview-formative-assessment"/>, <xref ref="interview-summative-assessment"/>, <xref ref="interview-effective-feedback"/>, <xref ref="interview-assessment-data"/>, <xref ref="interview-inclusive-assessment"/> and <xref ref="interview-self-peer-assessment"/>. For evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you assess students and give useful feedback in mathematics?</em></p>
         <paragraphs xml:id="revision-cues-assessment-feedback"><title>Retrieval cues</title>
           <p>Learning intention → evidence during learning → identify the gap → specific next step → student acts on feedback → adapt teaching.</p>
@@ -498,6 +499,7 @@
     <part xml:id="domain-8"><title>Professional Practice and Development</title>
                   <chapter xml:id="reflective-practice">
         <title>Reflecting on and Developing My Practice</title>
+        <p>For the interview question and answer on evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you continue to develop as a mathematics teacher?</em></p>
         <paragraphs xml:id="revision-cues-reflective-practice"><title>Retrieval cues</title>
           <p>Observe learning → identify a need → refine teaching or resources → seek feedback → review the effect.</p>
@@ -811,7 +813,64 @@
           <paragraphs xml:id="revision-long-interview-assessment-strategy"><title>Extended answer</title>
             <p>Assessment is integral to my teaching. I assess before, during and after learning through questioning, observation, student work, quizzes and formal assessments. I use the evidence to identify misconceptions, differentiate instruction and provide feedback that students can act upon. Assessment informs both the student's next steps and my own.</p>
           </paragraphs>
+          <paragraphs><title>Question variants</title><p>What is your approach to assessment? • How do you assess before, during and after learning? • What types of assessment do you use?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-student-learning"><title>How do you assess your students' learning?</title>
+          <paragraphs xml:id="revision-cues-interview-student-learning"><title>Touchpoints</title><p>Questioning → observation → written work → reasoning → progress</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-student-learning"><title>Short answer</title><p>I assess learning continuously through questioning, observation, students’ written work and short formative assessments. In mathematics, I examine their reasoning and methods, not just their final answers, to distinguish genuine understanding from procedural competence.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-student-learning"><title>Extended answer and example</title><p>I assess learning continuously through questioning, observation, students’ written work and short formative assessments. In mathematics, I examine their reasoning and methods, not just their final answers, to distinguish genuine understanding from procedural competence.</p><p>For example, when teaching linear equations, I ask students to explain why an operation must be applied to both sides, rather than simply checking the value of the unknown. I use their explanations and written steps to identify misconceptions, then give a further question to check whether they can apply the reasoning independently.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do you know your students are learning? • How do you check for understanding? • How do you measure progress?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-formative-assessment"><title>How do you use Assessment for Learning?</title>
+          <paragraphs xml:id="revision-cues-interview-formative-assessment"><title>Touchpoints</title><p>Learning intention → evidence → misconception → adapt → recheck</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-formative-assessment"><title>Short answer</title><p>I use formative assessment throughout the lesson to establish what students understand and identify misconceptions. I use that evidence to decide whether to move on, revisit a concept or provide further support.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-formative-assessment"><title>Extended answer and example</title><p>I use formative assessment throughout the lesson to establish what students understand and identify misconceptions. I use that evidence to decide whether to move on, revisit a concept or provide further support.</p><p>For example, during a lesson on fractions, I can ask all students to complete a short question that reveals whether they understand common denominators. If the responses reveal a misconception, I model the idea again, perhaps using fraction strips, before checking understanding with a similar question.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>What formative assessment strategies do you use? • How do you check understanding during a lesson? • How do you respond to misconceptions?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-summative-assessment"><title>How do you use summative assessment?</title>
+          <paragraphs xml:id="revision-cues-interview-summative-assessment"><title>Touchpoints</title><p>Learning outcomes → appropriate questions → independent work → analyse → plan</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-summative-assessment"><title>Short answer</title><p>I use topic tests and formal examinations to evaluate what students can demonstrate independently against the intended learning outcomes. I analyse patterns in their responses rather than relying solely on the overall mark, and use the findings to plan revision and subsequent teaching.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-summative-assessment"><title>Extended answer and example</title><p>I use topic tests and formal examinations to evaluate what students can demonstrate independently against the intended learning outcomes. I analyse patterns in their responses rather than relying solely on the overall mark, and use the findings to plan revision and subsequent teaching.</p><p>A mathematics test should sample both procedural fluency and understanding, with questions that require students to apply ideas in unfamiliar situations where appropriate. I review errors by topic and method so that the assessment informs the next stage of learning.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do you measure achievement? • How do you assess learning at the end of a topic? • What role do formal tests play?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-effective-feedback"><title>How do you provide effective feedback?</title>
+          <paragraphs xml:id="revision-cues-interview-effective-feedback"><title>Touchpoints</title><p>Evidence → specific next step → correction → recheck</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-effective-feedback"><title>Short answer</title><p>My feedback is specific, timely and actionable. I identify what the student has understood and what needs improvement, give a manageable next step and provide an opportunity to act on the feedback.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-effective-feedback"><title>Extended answer and example</title><p>My feedback is specific, timely and actionable. I identify what the student has understood and what needs improvement, give a manageable next step and provide an opportunity to act on the feedback.</p><p>For example, if a student makes a sign error while solving an equation, I direct attention to the particular step rather than simply marking the answer incorrect. I ask the student to correct it, explain the correction and attempt a similar question independently.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>What does meaningful feedback look like? • How do you give constructive feedback? • How do you ensure students act on feedback?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-assessment-data"><title>How do you use assessment data to inform your teaching?</title>
+          <paragraphs xml:id="revision-cues-interview-assessment-data"><title>Touchpoints</title><p>Gather evidence → identify patterns → targeted response → reassess</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-assessment-data"><title>Short answer</title><p>I look beyond overall marks to identify patterns in students’ errors and gaps in understanding. I use those findings to adjust lesson planning, provide targeted support or challenge and check whether the intervention has improved learning.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-assessment-data"><title>Extended answer and example</title><p>I look beyond overall marks to identify patterns in students’ errors and gaps in understanding. I use those findings to adjust lesson planning, provide targeted support or challenge and check whether the intervention has improved learning.</p><p>For example, if several students can expand brackets but struggle with negative signs, I revisit the relevant number skills and distribution rather than reteaching the entire topic. A follow-up question tells me whether that targeted approach has worked.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do assessment results influence your planning? • How do you track progress? • How do you respond to underperformance?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-inclusive-assessment"><title>How do you make assessment fair and inclusive?</title>
+          <paragraphs xml:id="revision-cues-interview-inclusive-assessment"><title>Touchpoints</title><p>Learning goal → remove barriers → appropriate challenge → evidence</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-inclusive-assessment"><title>Short answer</title><p>I assess the intended mathematical learning rather than unnecessary barriers arising from the layout, language or recording demands of a task. I use accessible resources, appropriate supports and varied levels of challenge while maintaining high expectations.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-inclusive-assessment"><title>Extended answer and example</title><p>I assess the intended mathematical learning rather than unnecessary barriers arising from the layout, language or recording demands of a task. I use accessible resources, appropriate supports and varied levels of challenge while maintaining high expectations.</p><p>For example, I can provide clear instructions, prepared diagrams and adequate working space, or allow an oral explanation where appropriate. I distinguish support during classroom learning from the conditions required for formal assessment and follow agreed accommodations.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do you differentiate assessment? • How do you assess students with additional educational needs? • How do you assess mixed-ability classes?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-self-peer-assessment"><title>How do you involve students in assessing their own learning?</title>
+          <paragraphs xml:id="revision-cues-interview-self-peer-assessment"><title>Touchpoints</title><p>Success criteria → compare → explain → identify gap → improve</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-self-peer-assessment"><title>Short answer</title><p>I help students understand the success criteria and use them to evaluate their own work and discuss solutions with peers. I ask them to identify where they struggled and what they need to do next, so that assessment develops independence rather than dependence on a mark.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-self-peer-assessment"><title>Extended answer and example</title><p>I help students understand the success criteria and use them to evaluate their own work and discuss solutions with peers. I ask them to identify where they struggled and what they need to do next, so that assessment develops independence rather than dependence on a mark.</p><p>In paired homework review, students can compare methods, identify the question they found most difficult and explain where they need help. I use their responses to guide the next teaching step, and students revisit the question to check their progress.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do you use peer assessment? • How do you develop student reflection? • How do students take ownership of their progress?</p></paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
+        </section>
+        <section xml:id="interview-teaching-self-evaluation"><title>How do you assess the effectiveness of your own teaching?</title>
+          <paragraphs xml:id="revision-cues-interview-teaching-self-evaluation"><title>Touchpoints</title><p>Evidence → reflection → adaptation → reassessment</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-teaching-self-evaluation"><title>Short answer</title><p>I evaluate my teaching primarily through evidence of student learning. If students continue to struggle with a particular concept, I reflect on my explanations, representations, scaffolding and pacing, adapt my approach and then reassess their understanding.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-teaching-self-evaluation"><title>Extended answer and example</title><p>I evaluate my teaching primarily through evidence of student learning. If students continue to struggle with a particular concept, I reflect on my explanations, representations, scaffolding and pacing, adapt my approach and then reassess their understanding.</p><p>For example, if students can imitate a worked example but cannot solve a similar equation independently, I consider whether I removed the scaffolding too quickly or failed to make the reasoning clear. I adjust the explanation and give a fresh task to see whether understanding has improved. I also draw on student feedback and professional dialogue with colleagues.</p></paragraphs>
+          <paragraphs><title>Question variants</title><p>How do you know your teaching is effective? • How do you evaluate your lessons? • How do you reflect on and improve your teaching?</p></paragraphs>
+          <p>See <xref ref="reflective-practice"/>.</p>
         </section>
       </chapter>
       <chapter xml:id="interview-management">
