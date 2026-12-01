@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pretext>
+  <docinfo>
+    <directories external="../external"/>
+  </docinfo>
   <book xml:id="practice">
     <title>Well Connected Teacher Practice</title>
-    <docinfo>
-      <directories external="../external"/>
-    </docinfo>
     <frontmatter>
       <titlepage>
         <author><personname>Ronan Downes</personname></author>
