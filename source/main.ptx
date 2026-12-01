@@ -20,7 +20,7 @@
         <p>The preparation asks you to reflect deeply on your teaching: what you did, why you did it, how students responded, and what you learned. In my experience, that work has made me five times the teacher I was before I began. That is my finding.</p>
         <p>Interview preparation is one part of this book, not the whole story. Well Connected Teacher Practice brings together ethos and values, classroom management, curriculum and planning, relationships, inclusion, assessment, student wellbeing, collaboration and community. We follow those connections into student support, professional learning and the wider stages of a teaching career.</p>
         <paragraphs xml:id="professional-domains-map"><title>Professional Domains</title>
-          <p>Ethos and Values; Accessibility and Inclusion; Teaching and Learning; Assessment and Feedback; Relationships, Behaviour and Community; Professional Practice and Development; and the Irish Education System and Teaching Profession. Interview practice draws on all of these domains.</p>
+          <p>Ethos and Values; Accessibility and Inclusion; Teaching, Learning and Assessment; Relationships, Behaviour and Community; Professional Practice and Development; and the Irish Education System and Teaching Profession. Interview practice draws on all of these domains.</p>
           <p>Relationships, Behaviour and Community brings together three connected Parts: <xref ref="domain-5"/>, <xref ref="domain-6"/> and <xref ref="domain-7"/>. The three Parts retain their own chapters and navigation.</p>
         </paragraphs>
       </preface>
@@ -124,7 +124,7 @@
       </chapter>
     </part>
     <part xml:id="domain-3">
-      <title>Teaching and Learning</title>
+      <title>Teaching, Learning and Assessment</title>
       <chapter xml:id="teaching-approach">
         <title>How I Teach Mathematics</title>
         <p><em>How do you help students learn mathematics and manage abstraction?</em></p>
@@ -300,11 +300,9 @@
         </section>
       
       </chapter>
-    </part>
-    <part xml:id="domain-4">
-      <title>Assessment and Feedback</title>
       <chapter xml:id="assessment-feedback">
         <title>Checking Learning and Giving Feedback</title>
+        <p>For the overall assessment strategy, see <xref ref="interview-assessment-strategy"/>.</p>
         <p><em>How do you assess students and give useful feedback in mathematics?</em></p>
         <paragraphs xml:id="revision-cues-assessment-feedback"><title>Retrieval cues</title>
           <p>Learning intention → evidence during learning → identify the gap → specific next step → student acts on feedback → adapt teaching.</p>
@@ -640,7 +638,7 @@
         </section>
       </chapter>
       <chapter xml:id="interview-pedagogy">
-        <title>Teaching and Learning</title>
+        <title>Teaching, Learning and Assessment</title>
         <section xml:id="interview-ict"><title>ICT in Teaching and Learning</title>
         <p><em>What would I see if I walked into your mathematics classroom? How do you use ICT?</em></p>
         <paragraphs xml:id="revision-cues-interview-ict"><title>Retrieval cues</title>
@@ -716,6 +714,16 @@
             <p>I vary scaffolding, question complexity, representations and the degree of independence expected. In algebra, I might provide fully worked examples, partially completed examples and unscaffolded exercises, gradually withdrawing support. For students ready to progress, I offer reasoning, generalisation and problem-solving rather than simply more questions.</p>
             <p>I use flexible grouping, peer learning, differentiated questioning and formative assessment to identify who needs support and who is ready to progress. My objective is success and appropriate challenge for every student, without placing a ceiling on anyone's potential.</p>
           </paragraphs>
+        </section>
+        <section xml:id="interview-assessment-strategy"><title>What is your assessment strategy?</title>
+          <p xml:id="revision-cues-interview-assessment-strategy"><em>Diagnostic → Formative → Summative → Feedback → Adaptation</em></p>
+          <paragraphs xml:id="revision-short-interview-assessment-strategy"><title>Short answer</title>
+            <p>I use diagnostic assessment to establish prior knowledge, formative assessment to monitor understanding and summative assessment to evaluate achievement. I provide specific, actionable feedback and use the evidence gathered to adapt my teaching and support individual progress.</p>
+          </paragraphs>
+          <paragraphs xml:id="revision-long-interview-assessment-strategy"><title>Extended answer</title>
+            <p>Assessment is integral to my teaching. I assess before, during and after learning through questioning, observation, student work, quizzes and formal assessments. I use the evidence to identify misconceptions, differentiate instruction and provide feedback that students can act upon. Assessment informs both the student's next steps and my own.</p>
+          </paragraphs>
+          <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
       </chapter>
       <chapter xml:id="interview-management">
