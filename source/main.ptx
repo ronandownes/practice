@@ -215,6 +215,36 @@
         </paragraphs>
         </section>
       </chapter>
+      <chapter xml:id="planning-and-preparation">
+        <title>Planning and Preparation</title>
+        <p>Planning links curriculum, the learner, teaching activities and assessment. It operates at different timescales: the academic year, a sequence of lessons, an individual lesson and an unexpected handover. A plan is a working document, revised in response to evidence of learning.</p>
+        <section xml:id="planning-year-and-sequence"><title>Annual and Sequential Planning</title>
+          <p>Start with the specification and the department's agreed scheme. Map prerequisite knowledge, sequence topics, account for teaching time and assessment dates, and allow time for consolidation. Plan backwards from the mathematical understanding students should develop. Include retrieval practice and review progress regularly.</p>
+          <p>Interview practice: <xref ref="interview-annual-planning"/> and <xref ref="interview-sequence-planning"/>.</p>
+        </section>
+        <section xml:id="planning-lesson-and-resources"><title>Individual Lessons and Materials</title>
+          <p>Identify learning intentions, establish prior knowledge and anticipate misconceptions. Choose explanations, representations and tasks that enable students to move from modelling to guided and independent practice. Consider literacy, mathematical accuracy, cognitive load, accessibility and appropriate challenge. Check understanding throughout and adapt the next lesson accordingly.</p>
+          <p>See <xref ref="scaffolded-resources"/>, <xref ref="interview-lesson-planning"/> and <xref ref="interview-materials-planning"/>.</p>
+        </section>
+        <section xml:id="planning-handover-and-cover"><title>Taking Over a Class and Short-Term Cover</title>
+          <p>For a midyear appointment, establish what has been taught and what has been learned; consult the department, review assessments and support needs, preserve effective routines and prioritise the remaining curriculum. For short-term cover, follow the regular teacher's instructions, establish expectations, maintain a safe and purposeful classroom, and leave a factual handover.</p>
+          <p>Interview practice: <xref ref="interview-midyear-planning"/> and <xref ref="interview-cover-planning"/>.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="adaptive-teaching">
+        <title>Differentiation and Adaptive Teaching</title>
+        <p>Different levels of support need not mean different levels of ambition. Establish students' current understanding, retain high expectations, vary the support and challenge, and adapt instruction using formative assessment. Where appropriate, retain a common learning intention with multiple routes towards it.</p>
+        <section xml:id="adaptive-scaffolding"><title>Scaffolding, Challenge and Independence</title>
+          <p>Use clear representations, explicit modelling, partially completed examples, independent practice and extension. Avoid fixed ability labels: grouping and support should respond flexibly to the task and evidence of learning. Extend understanding through reasoning, generalisation and unfamiliar problems, not merely additional routine exercises.</p>
+          <example xml:id="adaptive-expansion-example"><title>Expanding Brackets</title>
+            <p>Fully worked: <m>3(x+4)=3x+12</m>.</p>
+            <p>Partially scaffolded: <m>5(x+2)=5(x)+5(\square)=\square x+\square</m>.</p>
+            <p>Independent: expand <m>-4(3x-7)</m>.</p>
+            <p>Extension: expand <m>a(bx+c)</m> and explain why the distributive property holds for real values of <m>a,b,c,x</m>.</p>
+          </example>
+          <p>See <xref ref="domain-2"/> for accessibility and individual support, <xref ref="assessment-feedback"/> for checking learning and <xref ref="interview-mixed-ability"/> for interview practice.</p>
+        </section>
+      </chapter>
       <chapter xml:id="curriculum-planning">
         <title>Curriculum Planning: Designing a TY Mathematics Scheme</title>
         <p><em>Given free rein, how would you design a TY Mathematics scheme of work?</em></p>
@@ -606,6 +636,7 @@
           <p>I contribute observations of the student’s strengths, interests and barriers to learning. In collaboration with the student, parents, subject teachers and SEN team, I help agree specific, measurable targets and suitable interventions. I implement the interventions consistently and monitor them using questioning, observation, quizzes, exit tickets and samples of work. I ask two questions: is the intervention being delivered, and is it making a difference? I record relevant evidence in accordance with school procedures, contribute to reviews and suggest adjustments. Consistency across departments is especially important when students encounter different methods or expectations.</p>
           <p><strong>Practical example:</strong> I have discussed different approaches to percentages with mathematics and business colleagues to reduce confusion and promote conceptual understanding.</p>
         </paragraphs>
+          <p>See also <xref ref="adaptive-teaching"/> for everyday differentiation and <xref ref="interview-mixed-ability"/> for the related interview question.</p>
         </section>
       </chapter>
       <chapter xml:id="interview-pedagogy">
@@ -622,6 +653,69 @@
           <p>I develop interconnected mathematics resources including digital textbooks, interactive applications, worksheets, calculators and videos. In a cosine-rule lesson, for example, students can manipulate a dynamic triangle, connect the visual representation with the formula and reveal the solution one step at a time. Clear layouts and accessible explanations reduce barriers while maintaining mathematical precision. Students can revisit the resource at home and progressively remove the scaffolding. I also use AI to assist resource development, checking accuracy and suitability myself and protecting student information. Technology complements concrete materials, handwriting, questioning and collaborative problem-solving. I evaluate its value by whether students understand and can apply the mathematics independently.</p>
           <p><strong>Practical example:</strong> Cosine rule: dynamic triangle → identify included angle → substitute into formula → reveal steps → solve independently.</p>
         </paragraphs>
+        </section>
+        <section xml:id="interview-lesson-planning"><title>How do you plan a lesson?</title>
+          <p xml:id="revision-cues-interview-lesson-planning"><em>Prior knowledge → Learning intentions → Progression → Differentiation → Assessment → Reflection</em></p>
+          <paragraphs xml:id="revision-short-interview-lesson-planning"><title>Short answer</title><p>I start with what I want students to learn and establish what they already know. I plan a sequence of activities that develops understanding, accommodates different needs and provides opportunities for formative assessment. I use the evidence of learning to inform my subsequent planning.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-lesson-planning"><title>Extended answer</title>
+            <p>I begin with the learning intentions, taking account of the curriculum and the students' prior knowledge. I anticipate misconceptions and difficulties. I structure the lesson around explanation, modelling, guided practice and independent practice, where appropriate.</p>
+            <p>In mathematics, I use visual representations and carefully sequenced examples to help students move towards abstraction. I provide scaffolding and extension, using questioning and formative assessment to adapt my teaching rather than rigidly following a plan.</p>
+            <p>Finally, I reflect on what worked, what students found difficult and what needs to be revisited.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-materials-planning"><title>What factors do you consider when preparing teaching materials?</title>
+          <p xml:id="revision-cues-interview-materials-planning"><em>Accuracy → Accessibility → Literacy → Scaffolding → Cognitive load → Challenge</em></p>
+          <paragraphs xml:id="revision-short-interview-materials-planning"><title>Short answer</title><p>I want my materials to be mathematically accurate, accessible and appropriately challenging. I consider prior knowledge, literacy, additional educational needs and the progression of difficulty, as well as how the materials will support independent learning.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-materials-planning"><title>Extended answer</title>
+            <p>I consider both the mathematics and the learning needs of students, paying attention to language, notation, visual clarity and cognitive load. I avoid presenting too much unfamiliar information at once.</p>
+            <p>For example, in algebra I can provide a fully worked example, partially completed examples and then independent exercises. I gradually withdraw the scaffolding as students become more confident. I also include retrieval practice and meaningful extension.</p>
+            <p>I develop digital and printable resources, including interactive applications and explanatory materials, but the educational purpose comes first. The resource must serve the learning.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-annual-planning"><title>How do you plan your teaching for the academic year?</title>
+          <p xml:id="revision-cues-interview-annual-planning"><em>Specification → Department planning → Sequencing → Time allocation → Assessment → Flexibility</em></p>
+          <paragraphs xml:id="revision-short-interview-annual-planning"><title>Short answer</title><p>I begin with the curriculum specification and the department's agreed plan. I sequence topics around prerequisites, available time, assessment dates and revision, and review and adjust the plan as the year progresses.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-annual-planning"><title>Extended answer</title>
+            <p>I start with the curriculum specification and the department's agreed scheme of work. I identify the knowledge and skills students need and sequence topics so that new learning builds on established understanding.</p>
+            <p>I consider the school calendar, available periods, interruptions, assessment dates and examination requirements. I allow time for consolidation and revision, not just new content.</p>
+            <p>I use formative and summative assessment to identify gaps and adjust the pace. I collaborate with colleagues to maintain consistency while recognising that classes may progress at different rates. The annual plan is a working document, not a rigid timetable.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-midyear-planning"><title>How would you approach taking over a class midway through the academic year?</title>
+          <p xml:id="revision-cues-interview-midyear-planning"><em>Handover → Relationships → Continuity → Diagnostic assessment → Priorities → Routines</em></p>
+          <paragraphs xml:id="revision-short-interview-midyear-planning"><title>Short answer</title><p>My priorities are continuity of learning and positive relationships. I consult the department and, where possible, the previous teacher, establish what has been covered and assess students' understanding. I then develop a realistic plan for the remaining curriculum.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-midyear-planning"><title>Extended answer</title>
+            <p>I recognise that students already have established relationships, routines and expectations. I consult colleagues and review the scheme of work, previous assessments, resources and relevant information about learning needs.</p>
+            <p>I distinguish between what has been taught and what students have understood. Through questioning, observation and diagnostic activities, I identify gaps. I establish clear expectations while respecting effective existing routines.</p>
+            <p>I prioritise the remaining curriculum, balancing new learning with consolidation and revision, especially with examination classes. I communicate with colleagues and monitor progress to minimise disruption and establish a productive learning environment.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-cover-planning"><title>How would you prepare to cover an unfamiliar class at short notice?</title>
+          <p xml:id="revision-cues-interview-cover-planning"><em>Safety → Instructions → Routines → Prior learning → Engagement → Handover</em></p>
+          <paragraphs xml:id="revision-short-interview-cover-planning"><title>Short answer</title><p>I establish what work has been assigned, familiarise myself with relevant classroom procedures and provide clear expectations. I maintain continuity of learning, keep students meaningfully engaged and provide useful feedback to their regular teacher.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-cover-planning"><title>Extended answer</title>
+            <p>I establish whether the regular teacher has left instructions or assigned work. I familiarise myself with school procedures and relevant learning or support needs.</p>
+            <p>I introduce myself, establish clear expectations and explain what students are required to accomplish. Where work has been provided, I support its completion; otherwise I use appropriate activities, questioning or revision. I circulate, monitor engagement and provide assistance.</p>
+            <p>At the end, I leave a brief factual account of work completed and significant issues. Even when covering one lesson, I am responsible for a safe, purposeful learning environment.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-sequence-planning"><title>How do you plan a sequence of lessons?</title>
+          <p xml:id="revision-cues-interview-sequence-planning"><em>Prerequisites → Small steps → Connections → Practice → Retrieval → Progress</em></p>
+          <paragraphs xml:id="revision-short-interview-sequence-planning"><title>Short answer</title><p>I break the topic into manageable stages, identify prerequisite knowledge and sequence lessons so that each builds upon the previous one. I incorporate retrieval, guided practice, independent application and regular checks for understanding.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-sequence-planning"><title>Extended answer</title>
+            <p>I identify the overall mathematical understanding I want students to develop, then work backwards to establish prerequisites and intermediate steps.</p>
+            <p>For example, before teaching factorisation, I establish students' understanding of factors, multiplication and the distributive property. I connect expansion and factorisation as inverse processes. I move from modelling and visual representations towards increasingly independent and abstract mathematical work.</p>
+            <p>I incorporate retrieval practice to reinforce earlier learning. Formative assessment determines whether students are ready to progress or need consolidation. The aim is connected, durable understanding rather than simply completing a topic.</p>
+          </paragraphs>
+        </section>
+        <section xml:id="interview-mixed-ability"><title>How do you accommodate different levels of ability within the same classroom?</title>
+          <p xml:id="revision-cues-interview-mixed-ability"><em>Prior knowledge → Differentiation → Scaffolding → Flexible grouping → Extension → Formative assessment → High expectations</em></p>
+          <paragraphs xml:id="revision-short-interview-mixed-ability"><title>Short answer</title><p>I establish where students are in their learning and provide different entry points into the same mathematical concept. I use scaffolding, visual representations, differentiated questioning and graduated exercises, while providing meaningful challenges for those ready to progress. I maintain high expectations for every student.</p></paragraphs>
+          <paragraphs xml:id="revision-long-interview-mixed-ability"><title>Extended answer</title>
+            <p>Students enter the classroom with different prior knowledge, confidence, mathematical fluency and learning needs. Where possible, I work towards a common learning intention but provide different pathways towards achieving it.</p>
+            <p>I vary scaffolding, question complexity, representations and the degree of independence expected. In algebra, I might provide fully worked examples, partially completed examples and unscaffolded exercises, gradually withdrawing support. For students ready to progress, I offer reasoning, generalisation and problem-solving rather than simply more questions.</p>
+            <p>I use flexible grouping, peer learning, differentiated questioning and formative assessment to identify who needs support and who is ready to progress. My objective is success and appropriate challenge for every student, without placing a ceiling on anyone's potential.</p>
+          </paragraphs>
         </section>
       </chapter>
       <chapter xml:id="interview-management">
