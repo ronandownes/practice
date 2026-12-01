@@ -64,11 +64,92 @@
     </part>
     <part xml:id="domain-2">
       <title>Accessibility and Inclusion</title>
-      <chapter xml:id="access-0"><title>Autism (ASD)</title><p></p></chapter>
-      <chapter xml:id="access-1"><title>ADHD</title><p></p></chapter>
-      <chapter xml:id="access-2"><title>Dyslexia</title><p></p></chapter>
-      <chapter xml:id="access-3"><title>Dyspraxia (DCD)</title><p></p></chapter>
-      <chapter xml:id="access-4"><title>Dyscalculia</title><p></p></chapter>
+      <chapter xml:id="access-0">
+        <title>Autism (ASD)</title>
+        <p><em>Interview question: How would you support an autistic student in your mathematics classroom?</em></p>
+        <section xml:id="autism-answer">
+          <title>Spoken answer</title>
+          <p>I would begin by getting to know the student and finding out what helps them learn, communicate and feel settled. I would work with the student, their family and the school's support team, using the Student Support File and classroom observation where appropriate. I would not assume that every autistic student has the same strengths or needs, or that a diagnosis tells me exactly what to do.</p>
+          <p>In mathematics, I can make routines and instructions clear, show the steps visually, explain mathematical language explicitly and give notice of transitions. I would consider sensory demands and provide agreed ways for the student to regulate. I would make group work structured and purposeful, while offering a suitable way to contribute. I would keep the mathematical challenge high and check whether my supports are helping the student participate and make progress.</p>
+          <p><em>Memory route: listen to the student · make learning predictable · reduce access barriers · keep challenge · review what helps.</em></p>
+        </section>
+        <section xml:id="autism-practice">
+          <title>Practical touchpoints</title>
+          <p>Autism is not usefully reduced to four or five fixed classroom profiles. Students can have different combinations of communication, sensory, regulation, executive-function and learning needs, and these can vary by context. I would use those as prompts for listening and planning, not as labels or a checklist for assigning a student to a type.</p>
+          <p>My three planning lenses are <strong>regulation, accessibility and challenge</strong>. I would consider sensory load and transitions; make instructions and representations accessible; and provide meaningful mathematical depth. I would check in discreetly, invite student feedback and adjust supports with the people who know the student.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="access-1">
+        <title>ADHD</title>
+        <p><em>Interview question: How would you support a student with ADHD while maintaining high expectations?</em></p>
+        <section xml:id="adhd-answer">
+          <title>Spoken answer</title>
+          <p>I would make the learning steps and routines clear so that the student can get started and stay connected to the task. I might break a longer problem into manageable stages, make the first action visible, use a discreet check-in and build in an appropriate opportunity to move or respond actively. I would agree supports with the student and the school's support team rather than relying on public reminders.</p>
+          <p>I would keep the mathematical expectation high and vary the route into the work. I would check understanding as we go, then review whether the support is helping the student work with increasing independence. I would not treat difficulty sustaining attention as evidence that the student lacks ability or interest.</p>
+          <p><em>Memory route: clear start · manageable steps · active participation · discreet support · check independence.</em></p>
+        </section>
+        <section xml:id="adhd-practice">
+          <title>Practical touchpoints</title>
+          <p>Use a short written sequence, worked example or checklist; give one instruction at a time when needed; check that the student knows the first step; and use brief, specific feedback. A timer, planned movement or a change of response mode may help when agreed with the student. Reduce avoidable waiting and copying, while keeping the student responsible for thinking, explaining and checking their mathematics.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="access-2">
+        <title>Dyslexia</title>
+        <p><em>Interview question: How would you make mathematics accessible to a student with dyslexia?</em></p>
+        <section xml:id="dyslexia-answer">
+          <title>Spoken answer</title>
+          <p>I would identify which parts of reading, writing or processing are creating a barrier, because dyslexia affects students differently. I would present mathematics clearly, explain command words and symbols, and avoid unnecessary copying from the board. I could read a question aloud or provide an oral explanation, while giving the student time to process it and preserving the mathematical thinking the question is asking for.</p>
+          <p>I would use clear worked examples, uncluttered layouts and visual or oral explanations where they help. I would check understanding without putting the student on the spot, and I would review whether the adjustments are enabling them to show what they know. The aim is access to the mathematics, not a lower level of mathematical challenge.</p>
+          <p><em>Memory route: identify the barrier · make text and layout clear · reduce copying · allow processing · keep the maths ambitious.</em></p>
+        </section>
+        <section xml:id="dyslexia-practice">
+          <title>Practical touchpoints</title>
+          <p>Keep notation legible and layouts consistent; say mathematical vocabulary as well as displaying it; teach command terms explicitly; separate multi-step instructions; and provide time to read, interpret and respond. Where useful, pair verbal explanation with diagrams, colour or symbols, but never make colour the only way information is conveyed. Check whether a difficulty is with decoding the question, recording the method or understanding the mathematics.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="access-3">
+        <title>Dyspraxia (DCD)</title>
+        <p><em>Interview question: How would you support a student with dyspraxia in mathematics?</em></p>
+        <section xml:id="dyspraxia-answer">
+          <title>Spoken answer</title>
+          <p>I would find out how the student's coordination, motor planning or organisation affects particular classroom tasks. In mathematics, a student may understand an idea but find it harder to copy notes, set out calculations, draw a diagram or manage equipment. I would check the mathematical understanding separately from the difficulty with recording or presentation.</p>
+          <p>I could provide notes or a prepared diagram, use squared paper or a layout guide, allow additional processing time, and agree an alternative way to record work when appropriate. I would make equipment and task steps predictable and coordinate supports with the student and the school's support team. I would keep expectations high while removing avoidable barriers.</p>
+          <p><em>Memory route: find the task barrier · separate understanding from recording · offer a workable route · review progress.</em></p>
+        </section>
+        <section xml:id="dyspraxia-practice">
+          <title>Practical touchpoints</title>
+          <p>For geometry, graphs and written calculations, provide clear models and enough space; consider templates, grid paper, prepared axes, digital tools or oral explanation where suitable. Reduce repeated copying, not the mathematical reasoning. Check whether the student can explain the method even if the written layout is difficult, and agree adjustments rather than making assumptions about what the student can do.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="access-4">
+        <title>Dyscalculia</title>
+        <p><em>Interview question: How would you support a student with dyscalculia in mathematics?</em></p>
+        <section xml:id="dyscalculia-answer">
+          <title>Spoken answer</title>
+          <p>I would first identify the student's particular number difficulties rather than assume that dyscalculia looks the same for everyone. A student may need support with number facts, place value, magnitude, sequencing, estimating or connecting representations. I would find out what they understand already and build from that starting point.</p>
+          <p>I would make ideas visible with number lines, place-value grids, fraction bars, counters or algebra tiles, and connect these models gradually to symbols and procedures. I would use short, varied practice with opportunities to revisit learning, and reduce unnecessary working-memory demands through worked examples, clear layouts and checklists. I would ask students to estimate and predict, then check whether an answer is reasonable. I would maintain worthwhile mathematical challenge and review whether students can use what they have learned independently in a new example.</p>
+          <p><em>Memory route: identify the number barrier · make meaning visible · connect models and symbols · practise and revisit · check transfer.</em></p>
+        </section>
+        <section xml:id="dyscalculia-practice">
+          <title>Practical touchpoints</title>
+          <p>Useful supports may include number lines for magnitude and negative numbers; place-value grids for structure; fraction strips or bars for equivalence; and algebra tiles for connecting arithmetic to algebra. Ask students to estimate before calculating, explain what a symbol means, or test whether a proposed value satisfies an equation. Offer early opportunities for success, then fade prompts so the student builds confidence and independence. Use inclusive whole-class checks to find misconceptions without singling students out.</p>
+        </section>
+      </chapter>
+      <chapter xml:id="access-5">
+        <title>Mild General Learning Difficulty</title>
+        <p><em>Interview question: How would you support a student with a general learning difficulty in mathematics?</em></p>
+        <section xml:id="learning-difficulty-answer">
+          <title>Spoken answer</title>
+          <p>I would start from what the student can currently understand and do, and find out which supports are already working. A broad description such as mild general learning difficulty does not tell me a student's individual profile, so I would use observation, assessment and the student's support plan, in consultation with the student, family and support team.</p>
+          <p>I would teach in clear, connected steps, model the thinking aloud and use concrete materials, pictures and symbols to build meaning. I would provide guided practice and spaced opportunities to retrieve and apply learning, with prompts that I gradually reduce. I would check understanding regularly and give the student time to explain or demonstrate their thinking in an accessible way. My aim would be meaningful progress, confidence and growing independence, while keeping the work appropriately challenging.</p>
+          <p><em>Memory route: know the starting point · teach in connected steps · model and practise · check and fade support · build independence.</em></p>
+        </section>
+        <section xml:id="learning-difficulty-practice">
+          <title>Practical touchpoints</title>
+          <p>Use familiar contexts where they help make an idea meaningful, revisit essential knowledge, and connect concrete, visual and symbolic representations. Keep instructions short and explicit; check one step before adding another; and give specific feedback about the strategy used. Track progress against agreed learning goals and look for transfer to a different question or context. The descriptor is not a ceiling on the student's potential, so I would review and extend learning as understanding develops.</p>
+          <p><em>Terminology note: schools and services may use different terms. I would follow the language in the student's current plan and school guidance, while focusing on the student's assessed needs and supports.</em></p>
+        </section>
+      </chapter>
     </part>
     <part xml:id="domain-3"><title>Teaching and Learning</title><chapter><title>Overview</title><p></p></chapter></part>
     <part xml:id="domain-4"><title>Assessment and Feedback</title><chapter><title>Overview</title><p></p></chapter></part>
