@@ -46,15 +46,57 @@
     </part>
     <part xml:id="domain-2">
       <title>Accessibility and Inclusion</title>
-      <chapter xml:id="access-0"><title>Autism (ASD)</title><p></p></chapter>
-      <chapter xml:id="access-1"><title>ADHD</title><p></p></chapter>
-      <chapter xml:id="access-2"><title>Dyslexia</title><p></p></chapter>
-      <chapter xml:id="access-3"><title>Dyspraxia (DCD)</title><p></p></chapter>
-      <chapter xml:id="access-4"><title>Dyscalculia</title><p></p></chapter>
+      <chapter xml:id="access-0">
+        <title>Autism (ASD)</title>
+        <p><em>How do you support an autistic student in mathematics?</em></p>
+        <p>I first find out what helps this particular student, because autistic students have different strengths and needs. I follow the student's support plan and work with the student and relevant colleagues rather than making assumptions from a diagnosis.</p>
+        <p>In maths, I make the lesson structure and instructions clear. I use consistent notation, uncluttered visual layouts and worked examples, and I give time to process a question before expecting a response. I make transitions and changes predictable where I can.</p>
+        <p>I check that the student knows how to begin and offer a calm, discreet way to ask for help. My aim is for the student to take part, make progress and meet high expectations with the support that works for them.</p>
+        <p><strong>Touchpoints:</strong> Know the learner → predictable structure → explicit language → visual examples → processing time → review what helps.</p>
+      </chapter>
+      <chapter xml:id="access-1">
+        <title>ADHD</title>
+        <p><em>How do you support a student with ADHD in mathematics?</em></p>
+        <p>I break maths work into clear, manageable steps and make the next task visible. A suitable seat, brief timer prompts and discreet reminders can help a student stay on track without drawing attention to them.</p>
+        <p>I vary the lesson between listening, thinking, writing and explaining, and keep instructions focused so students can get started quickly. I check progress at useful points and redirect calmly if attention moves away from the task.</p>
+        <p>I keep the mathematical challenge high while supporting organisation, attention and participation. I also check which prompts and routines actually help that student, because one approach will not suit everyone.</p>
+        <p><strong>Touchpoints:</strong> Clear steps → visible task → useful prompts → active participation → high expectations → check and adjust.</p>
+      </chapter>
+      <chapter xml:id="access-2">
+        <title>Dyslexia</title>
+        <p><em>How do you support a student with dyslexia in mathematics?</em></p>
+        <p>I make maths resources easy to follow, with clear spacing, numbered questions and short instructions. I avoid dense pages and unnecessary copying so that the layout does not become an extra obstacle.</p>
+        <p>I teach mathematical vocabulary and symbols explicitly, linking words to diagrams, notation and worked examples. I can read or restate instructions when appropriate, and I check whether a student is finding the reading difficult or the mathematical idea itself.</p>
+        <p>That helps me respond to the real barrier while keeping the mathematics ambitious. I want the student to understand the language of maths and have a fair chance to show what they know.</p>
+        <p><strong>Touchpoints:</strong> Clear layout → explicit vocabulary → connect words and symbols → reduce unnecessary copying → check the source of difficulty.</p>
+      </chapter>
+      <chapter xml:id="access-3">
+        <title>Dyspraxia (DCD)</title>
+        <p><em>How do you support a student with dyspraxia in mathematics?</em></p>
+        <p>I reduce unnecessary copying and give students clear space to show each step. In geometry, I can provide a prepared diagram or grid, make sure tools are accessible and allow time for careful drawing and layout.</p>
+        <p>I break multi-step methods into an order the student can follow, and I check that the page or equipment is not getting in the way of the mathematics. Where suitable, I allow the student to explain reasoning orally or use a calculator to show their understanding.</p>
+        <p>I assess mathematical thinking separately from handwriting or drawing speed. I agree helpful adjustments with the student and relevant colleagues, then review whether they are working.</p>
+        <p><strong>Touchpoints:</strong> Reduce copying → provide space and prepared diagrams → sequence steps → allow suitable tools and time → assess the maths.</p>
+      </chapter>
+      <chapter xml:id="access-4">
+        <title>Dyscalculia</title>
+        <p><em>How do you support a student with persistent difficulty in mathematics and number?</em></p>
+        <p>I build number understanding through visible patterns and relationships: dots, arrays, number lines, skip-counting and place value. For example, students can see groups of multiples before writing the multiplication facts or using a rule.</p>
+        <p>I model one step at a time, provide supported practice and revisit important ideas regularly. I connect new work to what the student already understands, and I use short checks to see which part needs another explanation.</p>
+        <p>A calculator can be useful, but I also help the student make sense of the numbers and the result. I keep expectations high and adjust the route, pace and support so the student can make progress.</p>
+        <p><strong>Touchpoints:</strong> Make number visible → connect patterns → model and practise → revisit → use tools purposefully → check progress.</p>
+      </chapter>
     </part>
     <part xml:id="domain-3">
       <title>Teaching and Learning</title>
-      <chapter><title>Overview</title><p></p></chapter>
+      <chapter xml:id="teaching-approach">
+        <title>How I Teach Mathematics</title>
+        <p><em>How do you help students learn mathematics and manage abstraction?</em></p>
+        <p>I start from what students know and build a clear route to the new idea. I make the learning intention visible, connect it to earlier mathematics and explain the language and notation students will meet.</p>
+        <p>When an idea is abstract, I use a representation, pattern or example to make the structure visible. I model the reasoning in a worked example, talk through why each step is valid, and then give students scaffolded practice before asking them to work more independently.</p>
+        <p>I plan for students to explain, compare and question methods. Their responses and written work help me decide whether to move on, give another example or add a further challenge. I want students to feel safe asking for help while still expecting them to think hard and make progress.</p>
+        <p><strong>Touchpoints:</strong> Prior knowledge → purpose → representation → worked example → guided practice → independent thinking → check and respond.</p>
+      </chapter>
       <chapter xml:id="methodologies">
         <title>Methodologies</title>
         <paragraphs xml:id="real-life-connections">
@@ -62,10 +104,61 @@
           <p>Wherever appropriate, I connect mathematics to students' real-life experiences so they understand not only how to do the mathematics but why they are learning it. For example, I use recurring events to explore the lowest common multiple and mobile phone tariffs to introduce linear functions.</p>
           <p><strong>Touchpoints:</strong> Relevance → Purpose → Engagement → Application → Transfer of learning.</p>
         </paragraphs>
+        <paragraphs xml:id="scaffolded-resources">
+          <title>Designing Worksheets and Other Resources</title>
+          <p>I design a resource around the learning, not around filling a page. I use numbered questions, clear instructions, readable spacing and a deliberate progression from a worked example to supported practice and then more independent questions. Optional extensions let students go further without making the first step inaccessible.</p>
+          <p>I use a familiar layout and give students room to show their working. Where useful, I separate class practice from homework and keep homework manageable; in my current routine, odd-numbered questions may be set for homework and even-numbered questions completed in class.</p>
+          <p>I revise a resource when its layout, wording or the size of a step makes the mathematics harder to see. My aim is that the page helps students attend to the mathematical idea and know what to do next.</p>
+          <p><strong>Touchpoints:</strong> Purpose → clear layout → worked example → scaffold → independent practice → review.</p>
+        </paragraphs>
+        <paragraphs xml:id="connections-within-mathematics">
+          <title>Connecting Mathematics to Itself</title>
+          <p>I make links between topics explicit. Algebra grows from number structure: factors, multiples and patterns help students understand expressions, equations and powers. For example, repeating patterns in multiples of 9 or 11, and last-digit cycles in powers, let students use number theory to answer questions that look difficult at first.</p>
+          <p>I ask students to explain why a pattern works, make a related question of their own and use a calculator to test a prediction. This helps them see mathematics as connected ideas they can use, rather than a list of separate procedures.</p>
+          <p><strong>Touchpoints:</strong> Notice a pattern → connect topics → explain why → create a question → test and generalise.</p>
+        </paragraphs>
+        <paragraphs xml:id="mathematical-literacy">
+          <title>Language, Notation and Mathematical Meaning</title>
+          <p>I teach mathematical words and symbols as part of the mathematics. I explain terms such as factor, multiple, term and coefficient, show them in examples, and keep notation consistent from one line to the next.</p>
+          <p>I keep instructions direct and give students a chance to say, draw or write what a question is asking. Clear language does not make the mathematics less demanding; it gives students a fairer route into the idea.</p>
+          <p><strong>Touchpoints:</strong> Name the idea → read the notation → connect words, symbols and diagrams → explain in your own words.</p>
+        </paragraphs>
+        <paragraphs xml:id="student-voice-and-collaboration">
+          <title>Student Thinking and Collaboration</title>
+          <p>I build in opportunities for students to explain a method, compare approaches and check work with a partner. A useful pair task has a clear mathematical purpose, so each student contributes and can ask for help safely.</p>
+          <p>I invite students to create questions from a pattern or number fact. For example, they can make a calculator question that looks unwieldy, then use number structure to solve or check it efficiently. Their questions give me another way to see what they understand.</p>
+          <p><strong>Touchpoints:</strong> Explain → compare → check together → create a question → reflect on the method.</p>
+        </paragraphs>
+        <paragraphs xml:id="technology-and-visual-resources">
+          <title>Using Technology and Visual Resources</title>
+          <p>I choose technology when it helps students see or test a mathematical relationship. A dynamic graph can let students move a parameter and observe how the graph, vertex or concavity changes, then connect that change to the algebra.</p>
+          <p>Digital tools, calculators and interactive resources work alongside diagrams, written examples and discussion. I ask students to predict, explore and explain what they notice, so the tool supports mathematical thinking.</p>
+          <p><strong>Touchpoints:</strong> Choose a purpose → predict → explore → explain the pattern → connect it to written mathematics.</p>
+        </paragraphs>
       </chapter>
     </part>
-    <part xml:id="domain-4"><title>Assessment and Feedback</title><chapter><title>Overview</title><p></p></chapter></part>
-    <part xml:id="domain-5"><title>Classroom Management</title><chapter><title>Overview</title><p></p></chapter></part>
+    <part xml:id="domain-4">
+      <title>Assessment and Feedback</title>
+      <chapter xml:id="assessment-feedback">
+        <title>Checking Learning and Giving Feedback</title>
+        <p><em>How do you assess students and give useful feedback in mathematics?</em></p>
+        <p>I use assessment throughout teaching, not only at the end of a topic. I make the learning intention clear, ask questions and use short tasks to find out what students understand. In maths I look at the method as well as the final answer, because the working can show me where an idea has gone astray.</p>
+        <p>I use what I see to decide what to do next: move forward, model the idea in another way, give a scaffold or offer a further challenge. When students review their work with a partner, I ask them to identify a question they found difficult and explain where they need help.</p>
+        <p>My feedback is specific and gives a next step. I want students to correct an error, try the step again and understand why the correction works. Tests and exam questions help me see what students can do independently; I use patterns in their answers to plan what needs further teaching.</p>
+        <p><strong>Touchpoints:</strong> Learning intention → evidence during learning → identify the gap → specific next step → student acts on feedback → adapt teaching.</p>
+      </chapter>
+    </part>
+    <part xml:id="domain-5">
+      <title>Classroom Management</title>
+      <chapter xml:id="positive-maths-classroom">
+        <title>Creating a Calm and Inclusive Mathematics Classroom</title>
+        <p><em>How do you create a positive environment for learning mathematics?</em></p>
+        <p>I want students to feel safe, respected and able to ask for help. I set clear expectations, give concise instructions and use predictable routines so students know how to start, what they are working towards and how to get support.</p>
+        <p>I plan seating around the task and the students: pairs when discussion will help, and an individual space when that is more suitable. I review the plan when it is not supporting learning. A discreet prompt, a helpful seat or a brief timer cue can make it easier for a student to rejoin the work without becoming the focus of the class.</p>
+        <p>I respond to disruption calmly and consistently, following the school's expectations and protecting the dignity of the student. I recognise effort, make the next step manageable and keep the class engaged with purposeful mathematical work.</p>
+        <p><strong>Touchpoints:</strong> Safe relationships → clear routines → planned seating → calm reminders → consistent expectations → purposeful learning.</p>
+      </chapter>
+    </part>
     <part xml:id="domain-6">
       <title>Relationships and Communication</title>
       <chapter>
@@ -78,9 +171,27 @@
         <p><em>In short: get the timing right, build trust, present the case carefully, listen to the other perspective and agree a constructive next step.</em></p>
       </chapter>
     </part>
-    <part xml:id="domain-7"><title>Community and Whole-School Contribution</title><chapter><title>Overview</title><p></p></chapter></part>
+    <part xml:id="domain-7">
+      <title>Community and Whole-School Contribution</title>
+      <chapter xml:id="school-contribution">
+        <title>Contributing to the School Community</title>
+        <p><em>How would you contribute to the wider life of a school?</em></p>
+        <p>I would contribute as a reliable colleague who is prepared, communicates clearly and works constructively with others. In mathematics, I can share carefully designed worksheets, worked examples and interactive resources, and I welcome feedback that helps make them more useful for students.</p>
+        <p>I would work with the subject department to plan consistently, discuss student progress appropriately and support approaches that help students build confidence and competence. I would also contribute to school activities that fit my skills and the school's priorities, and communicate with families through the school's agreed channels.</p>
+        <p>My contribution would be guided by the school's ethos, the needs of its students and a willingness to help colleagues. I would keep student information confidential and focus on practical ways to support learning and belonging.</p>
+        <p><strong>Touchpoints:</strong> Be reliable → collaborate → share resources → support students → communicate appropriately → contribute to school life.</p>
+      </chapter>
+    </part>
     <part xml:id="domain-8"><title>Professional Practice and Development</title>
-            <chapter xml:id="data-protection">
+                  <chapter xml:id="reflective-practice">
+        <title>Reflecting on and Developing My Practice</title>
+        <p><em>How do you continue to develop as a mathematics teacher?</em></p>
+        <p>I reflect on what students have understood, where they have struggled and whether my explanation or resource helped them take the next step. I use their questions, written work and assessment responses to decide what I should revisit or change.</p>
+        <p>I refine my teaching materials as I use them: I make instructions clearer, adjust the scaffolding, improve spacing and add examples when students need another route into an idea. I also develop interactive resources when they help students explore a pattern or see how a mathematical relationship changes.</p>
+        <p>I value discussion with colleagues and targeted professional learning. I try an approach, look for evidence in student work and reflect on what to keep or adapt. That cycle helps me improve while keeping the central question in view: are students learning the mathematics?</p>
+        <p><strong>Touchpoints:</strong> Observe learning → identify a need → refine teaching or resources → seek feedback → review the effect.</p>
+      </chapter>
+      <chapter xml:id="data-protection">
         <title>Data Protection and GDPR</title>
         <p><em>Question: What is the greatest effect that data protection legislation is having on our schools?</em></p>
         <p><strong>Recommended: Version 2.</strong> It gives you a clear answer in about 45 seconds. Use Version 1 if you need a shorter response, or Version 3 if the panel invites you to expand.</p>
