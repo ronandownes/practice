@@ -136,6 +136,56 @@
           <p><strong>Touchpoints:</strong> Choose a purpose → predict → explore → explain the pattern → connect it to written mathematics.</p>
         </paragraphs>
       </chapter>
+      <chapter xml:id="curriculum-planning">
+        <title>Curriculum Planning: Designing a TY Mathematics Scheme</title>
+        <p><em>Interview question: Given free rein, how would you design a TY Mathematics scheme of work?</em></p>
+        <paragraphs xml:id="ty-maths-recommended-answer">
+          <title>Recommended spoken answer</title>
+          <p>Given free rein, I would begin by finding out what students already understand, what interests them and what the wider TY programme offers. I would design TY Maths as a purposeful year of using and extending mathematics, not simply as an early start to Leaving Certificate and not as a set of disconnected activities. I would work within the 2024 TY Programme Statement, including its four Student Dimensions, the two-hour weekly class-time limit for Mathematics and the expectation that TY remain a distinct programme.</p>
+          <p>I would build a small number of flexible modules around financial mathematics and tax, interpreting data and claims, and a collaborative airline and aircraft-leasing investigation. Students could model costs, capacity, passenger demand and break-even points, state their assumptions, and test how a changed assumption affects their conclusion. Each module would have local learning outcomes and a SOLO progression from working with individual ideas to connecting, applying and transferring them.</p>
+          <p>I would scaffold the work while leaving room for extension, assess both the team product and each student's own mathematical reasoning, and use feedback, reflection and portfolio evidence to review the programme with students and colleagues. My aim would be for every student to leave with mathematical work they can explain and a stronger sense that mathematics helps them make decisions.</p>
+          <p><em>Memory route: Listen → Purpose → Modules → SOLO → Evidence → Review.</em></p>
+        </paragraphs>
+        <section xml:id="ty-maths-design-process">
+          <title>How I would plan it</title>
+          <ol>
+            <li><p><strong>Listen and map the context.</strong> Talk with students, the TY coordinator and colleagues; find out what students already know, what they want to explore, what the wider programme provides and how much Mathematics class time is available.</p></li>
+            <li><p><strong>Set the purpose and outcomes.</strong> Choose a few important mathematical ideas and write clear, student-facing learning outcomes for each module. Keep these local outcomes in the scheme itself and connect them to the TY Programme Statement.</p></li>
+            <li><p><strong>Design learning that develops.</strong> Use SOLO to plan movement from one relevant idea, to combining ideas, to connected reasoning and transfer. Include a diagnostic starting point, scaffolds, and a meaningful extension for students ready to go further.</p></li>
+            <li><p><strong>Teach problem-solving throughout.</strong> Students understand the problem, plan a route, try it, look back at what worked and decide what to carry into the next problem. This applies to routine practice as well as open investigations.</p></li>
+            <li><p><strong>Gather evidence and renew the plan.</strong> Use student work, short checks, discussion, reflection and student feedback to decide what to keep, adapt or replace for the next group.</p></li>
+          </ol>
+        </section>
+        <section xml:id="ty-maths-module-menu">
+          <title>A flexible module menu</title>
+          <p>The modules can be arranged in blocks or across the year to fit the school programme. I would agree the local timetable with the TY coordinator rather than assume a fixed number of weeks.</p>
+          <ul>
+            <li><p><strong>Financial mathematics and tax:</strong> pay slips, net pay, deductions, tax, VAT, budgeting, price comparisons and interest. Revenue's free TY Introduction to Tax resource provides a ready-made cross-curricular link with Business and Accounting.</p></li>
+            <li><p><strong>Data, claims and decisions:</strong> gather or interpret data, choose useful numerical and graphical summaries, question how the data were produced, and communicate a conclusion with its limitations.</p></li>
+            <li><p><strong>Airlines, routes and aircraft leasing:</strong> use a simplified case to explore capacity, passenger demand, occupancy, cost per passenger, leasing costs and break-even. Students can change an assumption and test whether their recommendation still holds.</p></li>
+            <li><p><strong>Student-designed investigation:</strong> teams choose or refine a question, plan how to investigate it, use appropriate mathematics and technology, and present what they found. Each student also explains their own mathematical contribution.</p></li>
+          </ul>
+        </section>
+        <section xml:id="ty-maths-signature-project">
+          <title>Signature project: an airline decision</title>
+          <p>Teams receive a short brief and a manageable data set. They compare two hypothetical route and aircraft options, calculate relevant costs and passenger measures, build a transparent spreadsheet or calculation model, and make a recommendation. They then change one assumption, such as passenger demand or a stated cost, and explain whether the conclusion changes. Figures are labelled as a teaching scenario unless reliable real data are being used.</p>
+          <p>The SOLO progression is visible in the work: calculate one cost or rate; combine several quantities; connect them to judge the options; then change an assumption and test the model. Students can enter through accessible calculations, while extensions can involve sensitivity analysis, a different model or a critique of the data.</p>
+          <p>This gives students a shared product and individual evidence: a model or presentation from the team, plus each student's explanation or reflection. It links mathematical modelling with collaboration and career exploration.</p>
+        </section>
+        <section xml:id="ty-maths-assessment-review">
+          <title>Assessment, portfolio and review</title>
+          <p>I would use short diagnostic tasks, questioning, draft work and worked explanations to find out what students understand while they are learning. I would share success criteria and use teacher feedback, peer review and self-assessment to help students improve their work. A group mark alone would not tell me what each student understands.</p>
+          <p>Students could select evidence for their TY portfolio: an annotated calculation, spreadsheet, investigation, presentation or explanation of how they changed their approach. They would reflect on what they learned, what they contributed and what they would do differently. I would review student work and feedback with colleagues and refine the programme for the next group.</p>
+        </section>
+        <section xml:id="ty-maths-national-framework">
+          <title>National framework and useful resources</title>
+          <p>The 2024 TY Programme Statement provides school-level flexibility within its parameters. The whole programme should support Personal Growth, Being a Learner, Civic and Community Engagement, and Career Exploration. Its Curriculum Dimensions are Components, Teaching and Assessment, Recognising and Reporting, and Reflection and Renewal.</p>
+          <p>The class-time allocation for Mathematics should not exceed two hours per week. Schools can build on that learning through additional TY components or other areas of learning within the Statement's parameters. TY should remain distinct and should not be used simply to spread Leaving Certificate subject specifications over three years.</p>
+          <p><url href="https://curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf">NCCA, Transition Year Programme Statement (2024)</url></p>
+          <p><url href="https://www.revenue.ie/en/tax-education/ty-module/index.aspx">Revenue, TY Introduction to Tax module</url></p>
+          <p><url href="https://www.idaireland.com/explore-your-sector/business-sectors/financialservices">IDA Ireland, financial-services sector and aircraft leasing</url></p>
+        </section>
+      </chapter>
     </part>
     <part xml:id="domain-4">
       <title>Assessment and Feedback</title>
