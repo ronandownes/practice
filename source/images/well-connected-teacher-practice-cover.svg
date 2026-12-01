@@ -78,15 +78,6 @@
       <path d="M-81 85h16m114-1h17" class="thin"/>
     </g>
 
-    <!-- Rugby ball and goalposts -->
-    <g transform="translate(238 738) rotate(-19)">
-      <path d="M-76 -96V-30M76 -96V-30M-76 -30H76"/>
-      <path d="M-18 17C-59 8 -58 -34 -19 -48C20 -62 62 -40 67 -8C72 23 25 36 -18 17Z" fill="#fffefa"/>
-      <path d="M-36 -16C-13 -21 19 -19 43 -7M-9 -24L-7 3M5 -26L7 1M19 -24L20 0" class="thin"/>
-      <path d="M-58 -53l-12-10m116 7 11-11" class="red"/>
-      <path d="M-57 48l19-7m81 20 17-11" class="thin"/>
-    </g>
-
     <!-- Water bottle refill point -->
     <g transform="translate(538 735) rotate(4)">
       <path d="M-53 -65L52 -67L50 3L-55 2Z" fill="#fffefa"/>
@@ -219,12 +210,13 @@
       <path d="M-78 43Q-35 30 0 52Q35 30 78 43" class="blue"/>
     </g>
 
-    <!-- A whistle-shaped sports marker and a crooked set of goal lines -->
-    <g transform="translate(756 1200) rotate(10)">
-      <path d="M-47 0L-12 -19H30Q47 -19 47 0V19H-47Z" fill="#fffefa"/>
-      <circle cx="-19" cy="0" r="8"/>
-      <path d="M30 -19V-38H52M47 5H67" class="red"/>
-      <path d="M-56 39l-15 8m118-5 16 8" class="thin"/>
+    <!-- A clear rugby scene: H-posts and a laced rugby ball -->
+    <g transform="translate(772 1240) rotate(-8)">
+      <path d="M-48 -77V-18M48 -77V-18M-48 -49H48" class="ink"/>
+      <path d="M-30 30C-31 6 -4 -21 24 -19C48 -17 63 7 55 31C47 54 18 67 -8 63C-24 60 -30 47 -30 30Z" fill="#fffefa"/>
+      <path d="M-23 42C-4 30 24 11 48 -2M-2 19L7 30M8 11L17 23M19 3L28 15" class="thin"/>
+      <path d="M-66 -80l-8-7m120 1 11-6M-59 77l13-5m88 11 13-7" class="red"/>
+      <path d="M-50 -11h-15m131 -2h14" class="blue"/>
     </g>
 
     <!-- Small school-day marks: chalk, paper clips, arrows, sparks -->
