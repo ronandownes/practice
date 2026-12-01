@@ -37,3 +37,66 @@ for(const old of document.querySelectorAll('link[rel~="icon"]'))old.remove();
 const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='data:image/svg+xml,'+encodeURIComponent(svg);document.head.append(icon);
 
 })();
+
+
+/* Well Connected Teacher Practice: ten domain colour bands.
+   IDs follow the source's hierarchy, preserving existing permalinks. */
+(()=>{
+"use strict";
+const palettes=[["#285D9A","#7498BE","#BCCFE3","#EDF3F9"],["#177E80","#70AEAE","#B8DADA","#EAF5F5"],["#63569B","#A096C2","#D0CBE3","#F2EFF8"],["#AD7629","#CBA36B","#E6D3B4","#FAF4E9"],["#A44943","#C98B85","#E7C5C1","#FAEEED"],["#427C50","#86AF8E","#C4DDC7","#EDF5EE"],["#773B53","#B17D91","#DBC0CC","#F6EDF1"],["#AA6288","#CB9AB4","#E8CFE0","#FAEFF6"],["#4B6072","#8C9BA9","#CCD4DC","#EFF2F5"],["#777E39","#A9AD78","#D7DAB9","#F3F4E9"]];
+const targets={"domain-2":[0,0],"teaching-approach":[0,1],"methodologies":[0,1],"real-life-connections":[0,2],"mathematical-literacy":[0,2],"student-voice-and-collaboration":[0,2],"technology-and-visual-resources":[0,2],"interview-pedagogy":[0,1],"interview-ict":[0,2],"domain-curriculum":[1,0],"curriculum-planning":[1,1],"ty-maths-design-process":[1,2],"ty-maths-module-menu":[1,2],"ty-maths-signature-project":[1,2],"ty-maths-assessment-review":[1,2],"ty-maths-national-framework":[1,2],"curriculum-connections":[1,1],"connections-within-mathematics":[1,2],"domain-planning":[2,0],"planning-interview-practice":[2,1],"interview-lesson-planning":[2,2],"interview-materials-planning":[2,2],"interview-annual-planning":[2,2],"interview-midyear-planning":[2,2],"interview-cover-planning":[2,2],"interview-sequence-planning":[2,2],"scaffolded-resources":[2,2],"domain-assessment":[3,0],"assessment-feedback":[3,1],"assessment-interview-practice":[3,1],"interview-assessment-strategy":[3,2],"interview-student-learning":[3,2],"interview-formative-assessment":[3,2],"interview-summative-assessment":[3,2],"interview-effective-feedback":[3,2],"interview-assessment-data":[3,2],"interview-inclusive-assessment":[3,2],"interview-self-peer-assessment":[3,2],"domain-4":[4,0],"cm-interview-practice":[4,1],"cm-interview-positive":[4,2],"cm-interview-1":[4,2],"cm-interview-2":[4,2],"cm-interview-3":[4,2],"cm-interview-4":[4,2],"cm-interview-5":[4,2],"cm-interview-6":[4,2],"cm-interview-7":[4,2],"cm-interview-8":[4,2],"interview-management":[4,1],"interview-culture":[4,2],"interview-behaviour":[4,2],"domain-3":[5,0],"access-1":[5,1],"access-4":[5,1],"interview-inclusion":[5,1],"interview-literacy":[5,2],"interview-autism-anxiety":[5,2],"interview-dcd":[5,2],"interview-support-plan":[5,2],"interview-sna-shared-support":[5,2],"adaptive-teaching-practice":[5,1],"interview-mixed-ability":[5,2],"domain-safeguarding":[6,0],"safeguarding-interview-practice":[6,1],"interview-safeguarding":[6,2],"domain-5":[7,0],"domain-6-2":[7,1],"domain-6":[8,0],"interview-professional":[8,1],"interview-data-security":[8,2],"interview-policy-practice":[8,2],"reflective-practice":[8,1],"professional-evaluation":[8,1],"interview-teaching-self-evaluation":[8,2],"domain-1":[9,0],"etb":[9,1],"school-contribution":[9,1],"education-industry-partnerships":[9,1]};
+const tocSelector=".ptx-toc, .toc, #toc, .toc-container, .toc-items, .toc-item-list, nav[aria-label*='contents' i], [role='navigation'][aria-label*='contents' i]";
+const rowSelector=".toc-title-box, .toc-item-title, .tocitem-title, .tocitem-heading";
+const css=document.createElement("style");
+css.id="wc-domain-colour-styles";
+css.textContent=`
+a.wc-domain-band {
+ display:block; padding:.38em .55em!important;
+ background:var(--wc-band)!important;color:var(--wc-ink)!important;
+ border-left:4px solid var(--wc-edge)!important;text-decoration:none!important;
+ font-weight:600; line-height:1.35;
+}
+a.wc-domain-band[data-wc-level="0"]{font-weight:700}
+a.wc-domain-band[data-wc-level="2"],a.wc-domain-band[data-wc-level="3"]{border-left-width:2px!important;font-weight:500}
+.wc-domain-band-row{background:var(--wc-band)!important;color:var(--wc-ink)!important}
+.wc-domain-band-row>button,.wc-domain-band-row>span,.wc-domain-band-row>button svg{color:var(--wc-ink)!important}
+a.wc-domain-band:hover{filter:brightness(.95)}
+a.wc-domain-band:focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
+a.wc-domain-band[aria-current="page"],a.wc-domain-band.active{box-shadow:inset 0 0 0 2px var(--wc-ink)}
+.wc-domain-heading{background:var(--wc-band)!important;color:var(--wc-ink)!important;border-left:5px solid var(--wc-edge)!important;padding:.4em .65em!important;border-radius:2px}
+.wc-domain-heading .codenumber,.wc-domain-heading .title,.wc-domain-heading a{color:inherit!important}
+@media print{
+a.wc-domain-band,.wc-domain-heading{background:transparent!important;color:#111!important;border-left:2px solid #555!important}
+.wc-domain-band-row{background:transparent!important;color:#111!important}
+}
+`;
+document.head.append(css);
+function luminance(hex){const rgb=hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]}
+function apply(el,info,level=info[1]){const colors=palettes[info[0]], bg=colors[level]; const L=luminance(bg);el.style.setProperty("--wc-band",bg);el.style.setProperty("--wc-ink",(1.05/(L+.05)>=4.5)?"#FFFFFF":"#111111");el.style.setProperty("--wc-edge",level<2?colors[0]:colors[1]);el.dataset.wcLevel=String(level);}
+function resolve(link){try{const u=new URL(link.href,document.baseURI);if(u.origin!==location.origin)return null;const file=u.pathname.split("/").pop().replace(/\.html$/,"");const fragment=decodeURIComponent(u.hash.slice(1));return fragment?(targets[fragment]||null):targets[file]}catch{return null}}
+function paint(){
+ for(const link of document.querySelectorAll("a[href]")){
+  if(link.classList.contains("wc-domain-band")||link.closest(".wc-resources"))continue;
+  const info=resolve(link);if(!info)continue;
+  const toc=link.closest(tocSelector);
+  const front=link.closest("#start-here")&&info[1]===0;
+  if(!toc&&!front)continue;
+  apply(link,info);link.classList.add("wc-domain-band");
+  const row=link.closest(rowSelector)||link.parentElement;
+  if(toc&&row&&row.querySelectorAll("a[href]").length===1){apply(row,info);row.classList.add("wc-domain-band-row")}
+ }
+ const page=location.pathname.split("/").pop().replace(/\.html$/,"");
+ for(const [id,info] of Object.entries(targets)){
+  const section=document.getElementById(id);if(!section)continue;
+  const heading=section.matches("h1,h2,h3,h4,h5,h6")?section:section.querySelector(":scope > .heading, :scope > h1, :scope > h2, :scope > h3, :scope > h4, :scope > h5, :scope > header > .heading");
+  if(heading&&!heading.closest(tocSelector)){apply(heading,info);heading.classList.add("wc-domain-heading")}
+ }
+ const info=targets[page];
+ if(info&&!document.querySelector(".wc-domain-heading")){
+  const heading=document.querySelector(".ptx-content .heading, main .heading, main h1");
+  if(heading){apply(heading,info);heading.classList.add("wc-domain-heading")}
+ }
+}
+function init(){paint();const toc=document.querySelector(tocSelector);if(toc)new MutationObserver(paint).observe(toc,{childList:true,subtree:true});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+})();
