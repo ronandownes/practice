@@ -15,6 +15,10 @@
         <p>I found the whole process of preparing for interviews very frustrating to begin with. Interviews can feel like a gatekeeping stage. With highly competitive competency-based interviews, you may have several unsuccessful interviews behind you before you get through, unless you’ve been extremely lucky. That was my experience.</p>
         <p>The preparation asks you to reflect deeply on your teaching: what you did, why you did it, how students responded, and what you learned. In my experience, that work has made me five times the teacher I was before I began. That is my finding.</p>
         <p>Interview preparation is one part of this book, not the whole story. Well Connected Teacher Practice brings together ethos and values, classroom management, curriculum and planning, relationships, inclusion, assessment, student wellbeing, collaboration and community. We follow those connections into student support, professional learning and the wider stages of a teaching career.</p>
+        <paragraphs xml:id="professional-domains-map"><title>Professional Domains</title>
+          <p>Ethos and Values; Accessibility and Inclusion; Teaching and Learning; Assessment and Feedback; Relationships, Behaviour and Community; Professional Practice and Development; and the Irish Education System and Teaching Profession. Interview practice draws on all of these domains.</p>
+          <p>Relationships, Behaviour and Community brings together three connected Parts: <xref ref="domain-5"/>, <xref ref="domain-6"/> and <xref ref="domain-7"/>. The three Parts retain their own chapters and navigation.</p>
+        </paragraphs>
       </preface>
     </frontmatter>
     <part xml:id="domain-1">
@@ -282,11 +286,17 @@
       </chapter>
     </part>
     <part xml:id="domain-5">
-      <title>Classroom Management</title>
+      <title>Community: Classroom Management</title>
       <chapter xml:id="positive-maths-classroom">
         <title>Creating a Calm and Inclusive Mathematics Classroom</title>
         <p>A calm and inclusive classroom is built through trust, predictable routines, high expectations and meaningful learning. Students should be able to ask questions, make mistakes and seek help without embarrassment.</p>
         <p>Use clear instructions, deliberate seating and discreet prompts. Review routines and support in response to what students actually need.</p>
+      </chapter>
+      <chapter xml:id="cm-classroom-layouts">
+        <title>Classroom Layouts and Seating Plans</title>
+        <p>Choose the layout to support the learning task, visibility, movement, accessibility and student needs. No single arrangement suits every lesson.</p>
+        <p><em>Rows:</em> useful for explicit instruction, independent work and assessment. <em>Pairs:</em> useful for individual practice followed by discussion. <em>Groups:</em> useful for collaborative problem-solving, with clear roles. <em>Horseshoe:</em> useful for whole-class discussion where space permits.</p>
+        <p>Keep routes clear and ensure students can see, hear and access the work. Use deliberate seating, review it regularly and make adjustments discreetly. A seating plan should support learning and belonging, not label students.</p>
       </chapter>
       <chapter xml:id="cm-prevention">
         <title>Prevention of Disruptive Behaviour</title>
@@ -375,7 +385,7 @@
       </chapter>
     </part>
     <part xml:id="domain-6">
-      <title>Relationships and Communication</title>
+      <title>Community: Relationships and Communication</title>
       <chapter xml:id="domain-6-2">
         <title>Managing a Difference of Opinion in a Subject Department</title>
         <p><em>How would you manage a difference of opinion with a colleague in your subject department?</em></p>
@@ -393,7 +403,7 @@
       </chapter>
     </part>
     <part xml:id="domain-7">
-      <title>Community and Whole-School Contribution</title>
+      <title>Community: Whole-School and Wider Community</title>
       <chapter xml:id="school-contribution">
         <title>Contributing to the School Community</title>
         <p><em>How would you contribute to the wider life of a school?</em></p>
