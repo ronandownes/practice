@@ -80,14 +80,32 @@
     </part>
     <part xml:id="domain-7"><title>Community and Whole-School Contribution</title><chapter><title>Overview</title><p></p></chapter></part>
     <part xml:id="domain-8"><title>Professional Practice and Development</title>
-      <chapter xml:id="data-protection"><title>Data Protection and GDPR</title>
-        <p><em>What is the greatest effect that data protection legislation is having on our schools?</em></p>
-        <p>I think the greatest effect is the increased responsibility and accountability around how we handle student information.</p>
-        <p>As teachers, we deal with sensitive information every day, including assessment results, additional educational needs and pastoral concerns. We have a responsibility to ensure that this information is recorded accurately, stored securely and shared appropriately.</p>
-        <p>This is particularly important with the increasing use of educational technology and artificial intelligence. We must be conscious of what information we upload, where it is stored and who has access to it.</p>
-        <p>However, data protection should not become a barrier to effective collaboration between teachers, parents and support staff, or to fulfilling our child protection responsibilities.</p>
-        <p>Ultimately, I see data protection as part of our wider professional responsibility to protect the privacy, dignity and wellbeing of every student.</p>
-        <p><strong>Touchpoints:</strong> Accountability → Confidentiality → Security → Technology → Collaboration → Wellbeing.</p>
+            <chapter xml:id="data-protection">
+        <title>Data Protection and GDPR</title>
+        <p><em>Question: What is the greatest effect that data protection legislation is having on our schools?</em></p>
+        <p><strong>Recommended: Version 2.</strong> It gives you a clear answer in about 45 seconds. Use Version 1 if you need a shorter response, or Version 3 if the panel invites you to expand.</p>
+        <paragraphs xml:id="data-protection-short">
+          <title>Version 1: Short answer (about 20 seconds)</title>
+          <p>I think the greatest effect is that schools are more accountable for how they collect, use, store and share students’ personal information. As a teacher, I need to handle it accurately and securely, use approved systems and share it appropriately. That protects students’ privacy and dignity while allowing us to work together to support them.</p>
+          <p><em>Memory route: accountability → secure handling → appropriate sharing → student dignity.</em></p>
+        </paragraphs>
+        <paragraphs xml:id="data-protection-main">
+          <title>Version 2: Main spoken answer (about 45 seconds)</title>
+          <p>I think the greatest effect is the greater accountability schools have for students’ personal information: what is collected, why it is needed, where it is stored and who can access it.</p>
+          <p>As a teacher, I work with sensitive information about students’ learning, wellbeing and support needs. I must follow school procedures, use approved systems, keep information accurate and secure, and share it appropriately with people who need it to support the student.</p>
+          <p>This matters even more as schools use digital platforms and AI tools. I need to think carefully before entering personal information and follow the school’s guidance on those tools. Data protection should be handled responsibly without stopping necessary communication between staff, families and relevant support services. Ultimately, it helps protect students’ privacy, dignity and wellbeing.</p>
+          <p><em>Memory route: accountability → student information → secure practice → technology → responsible collaboration → wellbeing.</em></p>
+        </paragraphs>
+        <paragraphs xml:id="data-protection-expanded">
+          <title>Version 3: Fuller answer (about 75 seconds)</title>
+          <p>Data protection legislation has made the handling of personal information a more visible and accountable part of school life. In my view, its greatest effect is the responsibility it places on schools and on everyone who works with students’ information.</p>
+          <p>Schools hold information about students’ academic progress, additional needs, attendance and wellbeing. It should be handled for an appropriate school purpose, kept accurate and secure, and shared through the proper channels. As a teacher, I need to follow the school’s procedures, use approved devices and accounts, and be thoughtful about who needs particular information to support a student.</p>
+          <p>Digital platforms and AI tools add another consideration. I should not assume that a tool is suitable simply because it is convenient. I need to follow school guidance about what information may be entered, where it is stored and who can access it.</p>
+          <p>At the same time, data protection should not prevent necessary communication. Staff may need to work with families and relevant support services to support a student’s learning, wellbeing or safety. The information should be shared responsibly and in line with school procedures.</p>
+          <p>For me, data protection is part of treating students with respect. It helps protect their privacy and dignity while allowing the school community to work together in their best interests.</p>
+          <p><em>Memory route: responsibility → appropriate purpose → secure handling → technology → necessary sharing → students’ rights and wellbeing.</em></p>
+        </paragraphs>
+        <p><strong>Touchpoints:</strong> Accountability → Purpose → Security → Approved technology → Responsible sharing → Student dignity and wellbeing.</p>
         <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: Data Protection Toolkit for Schools</url></p>
       </chapter>
     </part>
