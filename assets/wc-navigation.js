@@ -8,7 +8,7 @@ const links=[
 ['Well Connected Official Formula Tables','https://ronandownes.github.io/ft/'],
 ['Well Connected Formulas (Extending Our Learning)','https://ronandownes.github.io/formulas/'],
 ['Well Connected YouTube Channel (Ronan Downes)','https://www.youtube.com/@ronandownes3699'],
-['Well Connected Teaching Practice','https://ronandownes.github.io/practice/'],
+['Well Connected Teacher Practice','https://ronandownes.github.io/practice/'],
 ['Well Connected LinkedIn (Ronan Downes)','https://www.linkedin.com/in/ronandownes/'],
 ['Desmos','https://www.desmos.com/calculator']
 ];

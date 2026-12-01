@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pretext>
   <book xml:id="practice">
-    <title>Well Connected Teaching Practice</title>
+    <title>Well Connected Teacher Practice</title>
     <frontmatter>
       <titlepage>
         <author><personname>Ronan Downes</personname></author>
       </titlepage>
-            <preface xml:id="preface">
+                  <preface xml:id="preface">
         <title>Preface</title>
         <image source="images/well-connected-teacher-practice-cover.jpg" width="70%">
-          <description><p>Cover of Well Connected Teacher Practice: a folded paper boat follows a path of five connected coloured points across a blue field.</p></description>
+          <description><p>Cover of Well Connected Teacher Practice: a school landscape linking a classroom, planning space, shared community courtyard and accessible individual-support room, joined by five coloured dots.</p></description>
         </image>
-        <p>Welcome aboard. Teaching has many connected parts: the values we bring, the way we plan and explain, the relationships we build, how we assess learning, and how we keep improving.</p>
-        <p>I found the process of preparing for interviews very frustrating to begin with. Interviews can feel like a gatekeeping stage, especially when posts are highly competitive. You may go through several unsuccessful competency-based interviews before you succeed, unless you’ve been extremely lucky. That was my experience.</p>
-        <p>Preparing properly made me examine my teaching far more deeply: what I did, why I did it, how students responded, and what I learned. In my experience, that work made me five times the teacher I was before I began. That is my finding.</p>
-        <p>Interview preparation is one part of this book, not the whole story. Well Connected Teacher Practice brings together the things that shape teaching day to day and the reflection that helps us improve. We begin with straightforward, practical guidance and build towards the wider responsibilities and career steps of teaching, including posts of responsibility.</p>
+        <p>Welcome to Well Connected Teacher Practice. Teaching is connected work: curriculum and planning shape what happens in the classroom; clear routines and classroom management support learning; student wellbeing is linked to care, inclusion and community. This includes collaboration with SNAs and other colleagues, and practical supports such as one-to-one withdrawal when that best meets a student’s needs.</p>
+        <p>I found the whole process of preparing for interviews very frustrating to begin with. Interviews can feel like a gatekeeping stage. With highly competitive competency-based interviews, you may have several unsuccessful interviews behind you before you get through, unless you’ve been extremely lucky. That was my experience.</p>
+        <p>The preparation asks you to reflect deeply on your teaching: what you did, why you did it, how students responded, and what you learned. In my experience, that work has made me five times the teacher I was before I began. That is my finding.</p>
+        <p>Interview preparation is one part of this book, not the whole story. Well Connected Teacher Practice brings together ethos and values, classroom management, curriculum and planning, relationships, inclusion, assessment, student wellbeing, collaboration and community. We follow those connections into student support, professional learning and the wider stages of a teaching career.</p>
       </preface>
     </frontmatter>
     <part xml:id="domain-1">
