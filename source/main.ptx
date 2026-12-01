@@ -122,6 +122,25 @@
           <p>A calculator can be useful, but I also help the student make sense of the numbers and the result. I keep expectations high and adjust the route, pace and support so the student can make progress.</p>
         </paragraphs>
       </chapter>
+    
+      <chapter xml:id="snas-inclusion">
+        <title>Working with Special Needs Assistants</title>
+        <p><em>How do you work with an SNA to support a student’s access and participation?</em></p>
+        <paragraphs xml:id="revision-cues-snas-inclusion"><title>Retrieval cues</title>
+          <p>Student voice → agree roles → communicate clearly → plan for shared support → protect independence → raise unmet care needs.</p>
+        </paragraphs>
+        <p>An SNA is one member of a wider support team. The NCSE describes SNA support as additional school support for students with special educational needs who also have significant care needs. In mainstream schools, allocations consider care needs across the school, and the school decides how to deploy its SNA staff. I should not assume that one student has an SNA alongside them in every lesson.</p>
+        <paragraphs xml:id="revision-short-snas-inclusion"><title>Short answer</title>
+          <p>I start with the student’s needs, voice and support plan, then agree practical communication with the SNA, SET and relevant colleagues. I plan for participation when SNA support is shared or available for only part of the timetable. Classroom adjustments help, but they do not replace care support a student requires; I raise any gap through agreed school procedures.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-long-snas-inclusion"><title>Extended answer</title>
+          <p>I begin by understanding the student’s strengths, preferences, support plan and care needs. I listen to the student and work with the SNA, special education teacher and relevant colleagues to agree practical strategies, communication and support for transitions.</p>
+          <p>SNA support may be shared or available for only part of a timetable. I make lesson instructions, resources and routines as clear and predictable as possible so the student can participate across classes. I keep my responsibility for teaching and assessment clear, and I value the SNA’s relevant observations while following current Department guidance and the school’s procedures.</p>
+          <p>These classroom adjustments complement care support; they cannot replace care support a student needs. If a care need cannot be met in a lesson or transition, I record the relevant facts and raise the concern promptly with the SEN coordinator and principal. School leadership can consider the next steps through the current NCSE and Department processes.</p>
+        </paragraphs>
+        <p><url href="https://www.ncse.ie/special-needs-assistant-sna/">NCSE: Special Needs Assistant</url> and <url href="https://www.ncse.ie/school-leaders/guidelines-and-applications/sna-review/">NCSE: SNA Review</url>.</p>
+        <p><strong>Policy status, checked 1 December 2026:</strong> In a written answer to Dáil Question 90 on 18 November 2026, the Minister stated that the five circulars and associated guidance published with the June 2026 SNA Workforce Development Plan remained suspended and must not be implemented pending further notice. Check current Department and school guidance before relying on any circular. <url href="https://www.oireachtas.ie/en/debates/question/2026-11-18/90/">Official Dáil answer</url>.</p>
+      </chapter>
     </part>
     <part xml:id="domain-3">
       <title>Teaching, Learning and Assessment</title>
@@ -508,6 +527,22 @@
         </paragraphs>
         <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: Data Protection Toolkit for Schools</url></p>
       </chapter>
+    
+      <chapter xml:id="professional-school-policies">
+        <title>Understanding and Applying School Policies</title>
+        <p><em>How do you make sure your practice follows a school’s policies and procedures?</em></p>
+        <paragraphs xml:id="revision-cues-school-policies"><title>Retrieval cues</title>
+          <p>Find current policy → know the reporting route → apply it consistently → record and share appropriately → ask when unsure.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-short-school-policies"><title>Short answer</title>
+          <p>I read the school’s current policies and make sure I understand the procedures relevant to my role, especially child protection, behaviour and anti-bullying, inclusion, health and safety, and data protection. I follow the agreed reporting routes, keep records secure and factual, and consult the appropriate lead or principal if a situation is unclear.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-long-school-policies"><title>Extended answer</title>
+          <p>I begin by finding the school’s current policies and checking that I understand the practical procedures: who to contact, how to report a concern, what to record and how information should be handled. I pay particular attention to child protection, behaviour and anti-bullying, inclusion, health and safety, and data protection.</p>
+          <p>In practice, I apply the policy consistently, use the correct reporting route, record relevant facts accurately and share information only through appropriate channels. If I am unsure, I ask the designated lead or principal promptly rather than improvising. School policies turn national requirements and the school’s agreed approach into clear actions for staff.</p>
+          <p>When researching a school, I read its published policies and connect them to its ethos and student supports; see <xref ref="irish-school-research"/>. The detailed child protection and data protection material appears in <xref ref="interview-professional"/> and <xref ref="data-protection"/>.</p>
+        </paragraphs>
+      </chapter>
     </part>
     <part xml:id="irish-education-system">
       <title>The Irish Education System and Teaching Profession</title>
@@ -604,7 +639,21 @@
         </paragraphs>
           <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: toolkit for schools</url></p>
         </section>
-      </chapter>
+      
+        <section xml:id="interview-policy-practice"><title>Using School Policies</title>
+        <p><em>How would you make sure your practice follows a school’s policies and procedures?</em></p>
+        <paragraphs xml:id="revision-cues-interview-policy-practice"><title>Retrieval cues</title>
+          <p>Read the current version → know who to contact → follow the procedure → record accurately → review updates.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-short-interview-policy-practice"><title>Short answer</title>
+          <p>I read the school’s current policies, understand the reporting routes relevant to my role and follow them consistently. I keep accurate, secure records and ask the appropriate lead or principal if a situation is unclear. I treat policies as part of daily professional practice, not just documents to read for an interview.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-long-interview-policy-practice"><title>Extended answer</title>
+          <p>I would familiarise myself with the school’s current policies and make sure I know the practical steps they require. That includes who receives a concern, what needs to be recorded and how information should be shared. In a child protection matter, for example, I would follow the school’s reporting procedure and contact the designated liaison person promptly.</p>
+          <p>For behaviour, inclusion, health and safety or data protection, I would apply the school’s agreed procedures, keep factual records where required and seek guidance if I was unsure. I would also check for updates, because local procedures may change. In an interview, I would show that I can connect the policy to a clear action in a real situation.</p>
+        </paragraphs>
+        </section>
+        </chapter>
       <chapter xml:id="interview-inclusion">
         <title>Accessibility and Inclusion</title>
         <section xml:id="interview-literacy"><title>Literacy Support</title>
@@ -660,7 +709,22 @@
         </paragraphs>
           <p>See also <xref ref="adaptive-teaching"/> for everyday differentiation and <xref ref="interview-mixed-ability"/> for the related interview question.</p>
         </section>
-      </chapter>
+      
+        <section xml:id="interview-sna-shared-support"><title>Supporting Students with Shared SNA Support</title>
+        <p><em>How would you support inclusion when SNA support is shared or available for only part of the timetable?</em></p>
+        <paragraphs xml:id="revision-cues-interview-sna-shared-support"><title>Retrieval cues</title>
+          <p>Student and plan → coordinate → plan across lessons → do not replace care support → record and raise gaps.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-short-interview-sna-shared-support"><title>Short answer</title>
+          <p>I do not assume an SNA can be beside one student in every lesson, and I do not treat classroom adjustments as a substitute for required care support. I work with the student and support team, plan accessible routines and learning, communicate clearly about transitions, and raise unmet care needs through school procedures.</p>
+        </paragraphs>
+        <paragraphs xml:id="revision-long-interview-sna-shared-support"><title>Extended answer</title>
+          <p>I would start with the student’s strengths, voice and support plan, then agree practical strategies and communication with the SNA, SET and relevant colleagues. Because SNA support may be shared or timetable-limited, I would make instructions, transitions and resources as clear and predictable as possible across lessons.</p>
+          <p>Those adjustments can improve access and participation, but they cannot replace care support a student needs. If a care need cannot be met at a particular time, I would record the relevant facts and raise the concern promptly with the SEN coordinator and principal so they can decide the next step under current Department and NCSE guidance.</p>
+          <p><strong>Practical example:</strong> If a student has SNA support in one period but not the next, I would use agreed task steps and transition cues across both lessons, share relevant observations through approved school channels, and flag any time when the student’s required care support is unavailable.</p>
+        </paragraphs>
+        </section>
+        </chapter>
       <chapter xml:id="interview-pedagogy">
         <title>Teaching, Learning and Assessment</title>
         <section xml:id="interview-ict"><title>ICT in Teaching and Learning</title>
