@@ -36,19 +36,4 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){detai
 for(const old of document.querySelectorAll('link[rel~="icon"]'))old.remove();
 const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='data:image/svg+xml,'+encodeURIComponent(svg);document.head.append(icon);
 
-/* Accessible print control for answer pages. */
-const answer=document.querySelector('[id^="revision-short-"]');
-const article=answer?.closest('section, article') || document.querySelector('main.ptx-content, main, .ptx-content');
-if(article && (answer || /^interview-|^cm-interview-/.test(location.pathname.split('/').pop()||''))){
-  const printButton=document.createElement('button');
-  printButton.type='button';
-  printButton.className='wc-print-answer';
-  printButton.textContent='Print this answer';
-  printButton.addEventListener('click',()=>window.print());
-  const anchor=article.querySelector('h1,h2,.heading');
-  if(anchor)anchor.after(printButton);else article.prepend(printButton);
-}
-const printStyle=document.createElement('style');
-printStyle.textContent='.wc-print-answer{display:inline-block;margin:.5rem 0;padding:.4rem .8rem;border:1px solid #aeb8c2;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit}.wc-print-answer:focus-visible{outline:2px solid #337ab7;outline-offset:3px}@media print{.wc-print-answer{display:none!important}}';
-document.head.append(printStyle);
 })();
