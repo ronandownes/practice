@@ -285,6 +285,48 @@
       <title>Classroom Management</title>
       <chapter xml:id="positive-maths-classroom">
         <title>Creating a Calm and Inclusive Mathematics Classroom</title>
+        <p>A calm and inclusive classroom is built through trust, predictable routines, high expectations and meaningful learning. Students should be able to ask questions, make mistakes and seek help without embarrassment.</p>
+        <p>Use clear instructions, deliberate seating and discreet prompts. Review routines and support in response to what students actually need.</p>
+      </chapter>
+      <chapter xml:id="cm-prevention">
+        <title>Prevention of Disruptive Behaviour</title>
+        <p>Prevention begins with relationships, explicit expectations and predictable routines. Teach the routines for entering, beginning work, asking for help, transitions and finishing a lesson; practise them and apply them consistently.</p>
+        <p>In mathematics, clear explanations, accessible worksheets, appropriate challenge and planned seating reduce avoidable frustration and disengagement. Notice and reinforce productive behaviour.</p>
+      </chapter>
+      <chapter xml:id="cm-low-level">
+        <title>Managing Low-Level Disruption</title>
+        <p>Low-level disruption includes calling out, side conversations and off-task behaviour. Begin with the least intrusive effective response: proximity, a visual cue, a quiet reminder or redirection to the task. Give the student time to respond.</p>
+        <p>Avoid turning a minor interruption into a public confrontation. Continue teaching and acknowledge the student when they return to the task.</p>
+      </chapter>
+      <chapter xml:id="cm-persistent">
+        <title>Persistent Disruption and Escalation</title>
+        <p>Disruption becomes more serious when it persists, increases in intensity or significantly interferes with learning or safety. There is no universal threshold; context, impact and school policy matter.</p>
+        <p>State the expected behaviour clearly, offer a realistic choice where appropriate and allow take-up time. Follow the agreed school procedures rather than improvising escalating sanctions. Record recurring patterns and seek support.</p>
+      </chapter>
+      <chapter xml:id="cm-challenging">
+        <title>Challenging Behaviour and De-escalation</title>
+        <p>Keep your voice calm, use brief non-provocative language and avoid public arguments. Allow appropriate space and reduce the audience where possible. Maintain clear boundaries while protecting the student's dignity.</p>
+        <p>Consider what may be driving the behaviour without excusing harm. Once the student is regulated, discuss what happened and agree how to return to learning.</p>
+      </chapter>
+      <chapter xml:id="cm-serious">
+        <title>Serious and Unsafe Behaviour</title>
+        <p>If behaviour creates an immediate safety risk, prioritise the safety of students and staff, obtain assistance through the school's agreed procedures and avoid unnecessary confrontation. Follow the code of behaviour and relevant safeguarding procedures.</p>
+        <p>Record factual observations and actions, report through the appropriate channels, and participate in follow-up. Do not promise confidentiality where a child protection concern requires reporting.</p>
+      </chapter>
+      <chapter xml:id="cm-inclusion">
+        <title>Behaviour and Additional Educational Needs</title>
+        <p>Consider communication, sensory needs, anxiety, attention, task accessibility and transitions. Use individual support plans and consult the student and relevant colleagues. A diagnosis does not explain every incident.</p>
+        <p>Maintain fair, high expectations while making appropriate adjustments. Review whether supports improve participation and reduce recurring difficulties.</p>
+      </chapter>
+      <chapter xml:id="cm-restoration">
+        <title>Restorative Practice and Reflection</title>
+        <p>After an incident, help the student understand what happened, who was affected, what needs to change and how to repair harm where appropriate. Restoration complements rather than automatically replaces agreed consequences.</p>
+        <p>Reflect on triggers, the effectiveness of your response and any changes needed in teaching, routines or support. Agree follow-up and welcome the student back to learning.</p>
+      </chapter>
+      <chapter xml:id="cm-interview-practice">
+        <title>Classroom Management: Interview Practice</title>
+        <introduction><p>Use the preceding chapters to develop concise spoken answers. Practise genuine examples using Situation, Task, Action, Result and Reflection (STAR/R).</p></introduction>
+        <section xml:id="cm-interview-positive"><title>Creating a Positive Environment</title>
         <p><em>How do you create a positive environment for learning mathematics?</em></p>
         <paragraphs xml:id="revision-cues-positive-maths-classroom"><title>Retrieval cues</title>
           <p>Safe relationships → clear routines → planned seating → calm reminders → consistent expectations → purposeful learning.</p>
@@ -297,6 +339,39 @@
           <p>I plan seating around the task and the students: pairs when discussion will help, and an individual space when that is more suitable. I review the plan when it is not supporting learning. A discreet prompt, a helpful seat or a brief timer cue can make it easier for a student to rejoin the work without becoming the focus of the class.</p>
           <p>I respond to disruption calmly and consistently, following the school's expectations and protecting the dignity of the student. I recognise effort, make the next step manageable and keep the class engaged with purposeful mathematical work.</p>
         </paragraphs>
+        </section>
+        <section xml:id="cm-interview-1"><title>How would you describe your classroom management style?</title>
+          <paragraphs xml:id="revision-short-cm-1"><title>Short answer</title><p>Calm, consistent and relational. I establish predictable routines, clear expectations and accessible learning, and respond proportionately to disruption.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-1"><title>Practice and reflection</title><p>Give a specific example of a routine, its impact and what you changed.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-2"><title>How do you prevent disruptive behaviour?</title>
+          <paragraphs xml:id="revision-short-cm-2"><title>Short answer</title><p>I teach routines explicitly, plan engaging and accessible tasks, use seating purposefully and reinforce positive behaviour.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-2"><title>Practice and reflection</title><p>Explain how you recognise barriers before disruption develops.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-3"><title>How do you deal with low-level disruption?</title>
+          <paragraphs xml:id="revision-short-cm-3"><title>Short answer</title><p>I start with a discreet cue or proximity, redirect to the task and give time to respond, preserving learning time and dignity.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-3"><title>Practice and reflection</title><p>Describe a real example and its outcome.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-4"><title>When does low-level disruption become challenging behaviour?</title>
+          <paragraphs xml:id="revision-short-cm-4"><title>Short answer</title><p>I consider persistence, intensity, impact and safety. I respond proportionately, set clear boundaries and follow school procedures if it escalates.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-4"><title>Practice and reflection</title><p>Distinguish a repeated minor interruption from an immediate safety risk.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-5"><title>Describe a time you managed challenging behaviour.</title>
+          <paragraphs xml:id="revision-short-cm-5"><title>Short answer</title><p>Use a genuine STAR/R example: explain the context, your responsibility, the steps you took, the result and what you learned.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-5"><title>Practice and reflection</title><p>Choose an authentic incident; do not invent an outcome.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-6"><title>How would you respond to serious or unsafe behaviour?</title>
+          <paragraphs xml:id="revision-short-cm-6"><title>Short answer</title><p>I prioritise safety, obtain assistance through school procedures, avoid escalating confrontation and record and report the incident factually.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-6"><title>Practice and reflection</title><p>Explain the follow-up and return to learning.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-7"><title>How do you support students with additional needs when behaviour is challenging?</title>
+          <paragraphs xml:id="revision-short-cm-7"><title>Short answer</title><p>I consider individual triggers and barriers, use appropriate adjustments and support plans, and collaborate while keeping expectations clear.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-7"><title>Practice and reflection</title><p>Give an example of a specific adjustment and how you reviewed it.</p></paragraphs>
+        </section>
+        <section xml:id="cm-interview-8"><title>How do you restore relationships after an incident?</title>
+          <paragraphs xml:id="revision-short-cm-8"><title>Short answer</title><p>When everyone is calm, I discuss what happened, its impact and what needs to change, then support the student's return to learning.</p></paragraphs>
+          <paragraphs xml:id="revision-cues-cm-8"><title>Practice and reflection</title><p>Explain accountability, repair and follow-through.</p></paragraphs>
+        </section>
       </chapter>
     </part>
     <part xml:id="domain-6">
@@ -366,6 +441,69 @@
           <p>This matters even more as schools use digital platforms and AI tools. I need to think carefully before entering personal information and follow the school’s guidance on those tools. Data protection should be handled responsibly without stopping necessary communication between staff, families and relevant support services. Ultimately, it helps protect students’ privacy, dignity and wellbeing.</p>
         </paragraphs>
         <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: Data Protection Toolkit for Schools</url></p>
+      </chapter>
+    </part>
+    <part xml:id="irish-education-system">
+      <title>The Irish Education System and Teaching Profession</title>
+      <chapter xml:id="irish-system-overview">
+        <title>The Irish Education System</title>
+        <p>The Department of Education and Youth oversees recognised school provision and funding. The NCCA advises on curriculum and assessment, the SEC administers State examinations and the Teaching Council regulates the teaching profession. Schools work with families and communities to support students' learning and development.</p>
+      </chapter>
+      <chapter xml:id="irish-school-governance">
+        <title>Patronage and Governance</title>
+        <p>A patron is responsible for a school's characteristic spirit or ethos and appoints its board of management under the applicable governance arrangements. At post-primary level, the main governance families are voluntary secondary schools, ETB schools and community and comprehensive schools. Ethos, language of instruction, fee status and boarding are separate characteristics that can overlap.</p>
+        <p>Source: <url href="https://www.gov.ie/en/department-of-education/policies/education/">Department overview of education</url> and <url href="https://patronage.education.gov.ie/what-is-school-patronage.aspx">school patronage</url>.</p>
+      </chapter>
+      <chapter xml:id="irish-catholic-schools">
+        <title>Catholic and Other Denominational Schools</title>
+        <p>Catholic schools express their ethos through the school's mission, pastoral care and community life. Many voluntary secondary schools have religious or charitable trust patrons, including CEIST and ERST. Other denominational schools have their own traditions. Read the individual school's ethos statement and respect students of all faiths and none.</p>
+      </chapter>
+      <chapter xml:id="irish-etb-schools">
+        <title>ETB Schools and Community Colleges</title>
+        <p>An ETB is the patron of its community colleges. ETB core values include excellence in education, care, equality, community and respect. Show how these values inform daily teaching, inclusion and collaboration.</p>
+      </chapter>
+      <chapter xml:id="irish-community-schools">
+        <title>Community Schools</title>
+        <p>Community schools generally bring together ETB and other patronage traditions. They serve their local communities and provide a broad curriculum. Learn the specific school's patronage, board arrangements, mission and community connections.</p>
+      </chapter>
+      <chapter xml:id="irish-comprehensive-schools">
+        <title>Comprehensive Schools</title>
+        <p>Comprehensive schools developed to provide a broad range of academic and practical subjects within one school. They are grouped with community schools for certain staffing arrangements, but their governance and history are not necessarily identical.</p>
+      </chapter>
+      <chapter xml:id="irish-educate-together">
+        <title>Educate Together Schools</title>
+        <p>Educate Together schools have an equality-based ethos, with emphasis on inclusion, democratic participation and respect for diverse beliefs. Connect these principles to classroom practice rather than treating ethos as an interview slogan.</p>
+      </chapter>
+      <chapter xml:id="irish-medium-schools">
+        <title>Irish-Medium and Gaeltacht Schools</title>
+        <p>Gaelcholáistí and Gaeltacht schools teach through Irish in differing linguistic contexts. Irish-medium provision is not a single governance model. Consider the school's language policy, classroom language, subject terminology and the linguistic support required by students.</p>
+      </chapter>
+      <chapter xml:id="irish-boarding-fee">
+        <title>Fee-Paying and Boarding Schools</title>
+        <p>Fee-paying status and boarding provision are distinct from patronage. Boarding schools have additional pastoral and residential dimensions. Understand the particular school's expectations, safeguarding arrangements and wider contribution expected of teaching staff.</p>
+      </chapter>
+      <chapter xml:id="irish-special-alternative">
+        <title>Special Schools and Alternative Education</title>
+        <p>Special schools provide specialist education for students with additional needs. Youthreach and other alternative pathways serve learners whose needs and circumstances may differ from mainstream post-primary provision. Understand each setting's remit and the support structures available.</p>
+      </chapter>
+      <chapter xml:id="irish-employment">
+        <title>Teacher Employment and Redeployment</title>
+        <p>Distinguish permanent, fixed-term, substitute and contract of indefinite duration (CID) employment. Redeployment addresses staffing surpluses and curricular needs while protecting eligible permanent and CID employment.</p>
+        <p>Under the general post-primary surplus scheme, schools identify teachers with reference to seniority and curricular requirements; nominated teachers may appeal procedural failures. The usual maximum assignment radius is 50 km from the existing school or, on request, the teacher's residence. Relevant vacancies must be notified under the scheme. Different provisions apply to school closures and pilot voluntary arrangements.</p>
+        <p>For 2026/27, consult staffing circulars 0026/2026, 0027/2026 and 0028/2026 as appropriate. Rules and deadlines change: check the <url href="https://www.gov.ie/en/department-of-education/services/allocation-of-teachers-to-schools/">Department staffing and redeployment guidance</url> and <url href="https://www.asti.ie/your-employment/terms-and-conditions/redeployment/">ASTI redeployment guidance</url> before relying on them.</p>
+      </chapter>
+      <chapter xml:id="irish-leadership">
+        <title>School Leadership and Posts of Responsibility</title>
+        <p>Assistant Principal I and II, deputy principal and principal roles involve leadership and management responsibilities appropriate to the post. Develop evidence of leading learning, managing the organisation, leading school development and developing leadership capacity in others. See the <url href="https://www.gov.ie/en/department-of-education/services/posts-of-responsibility-in-schools/">Department guidance on posts of responsibility</url>.</p>
+      </chapter>
+      <chapter xml:id="irish-school-research">
+        <title>Understanding an Individual School</title>
+        <p>Research its history, ethos, patronage, curriculum, policies, student supports, inspection reports, website and public communications. Look at community, further education and industry connections where relevant. Identify two or three authentic ways your practice could contribute. Avoid assumptions about students or the school.</p>
+      </chapter>
+      <chapter xml:id="irish-system-interview">
+        <title>The Irish Education System: Interview Practice</title>
+        <p>How does your practice reflect our ethos? What attracts you to this school? What do you know about its community and educational priorities? How would you contribute beyond your subject?</p>
+        <p>Connect each answer to a verified feature of the school and a genuine example of your teaching. Keep the answer focused on students, learning and the contribution you can make.</p>
       </chapter>
     </part>
     <part xml:id="interview-question-bank">
