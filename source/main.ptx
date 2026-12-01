@@ -6,15 +6,15 @@
       <titlepage>
         <author><personname>Ronan Downes</personname></author>
       </titlepage>
-      <preface xml:id="preface">
+            <preface xml:id="preface">
         <title>Preface</title>
-        <image source="images/well-connected-interviews-cover" width="70%">
-          <description><p>Cover for Well Connected Interviews: Interview Performance. A teacher speaks with two members of an interview panel in a bright school room.</p></description>
+        <image source="images/well-connected-teacher-practice-cover.jpg" width="70%">
+          <description><p>Cover of Well Connected Teacher Practice: a folded paper boat follows a path of five connected coloured points across a blue field.</p></description>
         </image>
-        <p>I found the whole process very frustrating to begin with. A teaching interview can feel like a gatekeeping stage: before you get the chance to show what you can do with students, you have to persuade a panel to let you through the door.</p>
-        <p>With highly competitive competency-based interviews, you may go through several unsuccessful attempts before you get through, unless you’ve been extremely lucky. That is my experience.</p>
-        <p>The preparation can also make you reflect deeply on your teaching: what you did, why you did it, how students responded, and what you learned. In my experience, that work has made me five times the teacher I was when I began. That is my finding.</p>
-        <p>Well Connected Interview Performance starts with straightforward interview preparation for early-career teachers: understanding the questions, finding honest examples, explaining your teaching decisions clearly, and learning from each interview. As the guide develops, we can work towards permanent appointments and posts of responsibility. The purpose is to perform well at interview and to become a stronger teacher through the work.</p>
+        <p>Welcome aboard. Teaching has many connected parts: the values we bring, the way we plan and explain, the relationships we build, how we assess learning, and how we keep improving.</p>
+        <p>I found the process of preparing for interviews very frustrating to begin with. Interviews can feel like a gatekeeping stage, especially when posts are highly competitive. You may go through several unsuccessful competency-based interviews before you succeed, unless you’ve been extremely lucky. That was my experience.</p>
+        <p>Preparing properly made me examine my teaching far more deeply: what I did, why I did it, how students responded, and what I learned. In my experience, that work made me five times the teacher I was before I began. That is my finding.</p>
+        <p>Interview preparation is one part of this book, not the whole story. Well Connected Teacher Practice brings together the things that shape teaching day to day and the reflection that helps us improve. We begin with straightforward, practical guidance and build towards the wider responsibilities and career steps of teaching, including posts of responsibility.</p>
       </preface>
     </frontmatter>
     <part xml:id="domain-1">
