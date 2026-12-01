@@ -67,7 +67,7 @@ root.replaceChildren();
 for(const id of (selected?[selected]:available)){
  const info=metadata[id],sheet=document.createElement('div');sheet.className='wc-sheet';add(sheet,'h1',info.title);
  if(info.question)add(sheet,'p',info.question,'wc-question');
- for(const [kind,label] of [['short','Short answer'],['long','Extended answer'],['cues','Retrieval cues']]){
+ for(const [kind,label] of [['cues','Retrieval cues'],['short','Short answer'],['long','Extended answer']]){
   add(sheet,'h2',label);const block=document.getElementById('revision-'+kind+'-'+id);
   for(const p of block.querySelectorAll('p'))add(sheet,'p',p.textContent.trim(),kind==='cues'?'wc-cues':'');
  }
@@ -77,5 +77,5 @@ document.body.classList.add('wc-revision-print');
 }
 window.addEventListener('beforeprint',build);
 window.addEventListener('afterprint',()=>{selected=null;root.replaceChildren();document.body.classList.remove('wc-revision-print')});
-for(const id of available){const b=document.createElement('button');b.type='button';b.className='wc-print-answer';b.textContent='Print this answer · A4';b.addEventListener('click',()=>{selected=id;build();window.print()});document.getElementById('revision-cues-'+id).after(b)}
+for(const id of available){const b=document.createElement('button');b.type='button';b.className='wc-print-answer';b.textContent='Print this answer · A4';b.addEventListener('click',()=>{selected=id;build();window.print()});document.getElementById('revision-long-'+id).after(b)}
 })();
