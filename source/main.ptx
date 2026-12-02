@@ -97,7 +97,7 @@
           <li xml:id="bank-2-q5"><p><xref ref="cm-interview-3" text="custom">A student arrives to class repeatedly without homework completed. What</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
           <li xml:id="bank-2-q6"><p><xref ref="cm-interview-3" text="custom">would you do?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
           <li xml:id="bank-2-q7"><p><xref ref="cm-interview-positive" text="custom">How do you promote positive behaviour?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
-          <li xml:id="bank-2-q8"><p><xref ref="interview-culture" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q8"><p><xref ref="interview-classroom" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
           <li xml:id="bank-2-q9"><p><xref ref="cm-interview-3" text="custom">How do you deal with challenging behaviour?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
           <li xml:id="bank-2-q10"><p><xref ref="interview-culture" text="custom">How do you build relationships with students?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
           <li xml:id="bank-2-q11"><p><xref ref="interview-safeguarding" text="custom">What would you do if a child made a disclosure?</xref> <xref ref="domain-safeguarding" text="custom">[CP]</xref></p></li>
@@ -251,7 +251,7 @@
           <li xml:id="bank-4-q12"><p><xref ref="interview-personal-introduction" text="custom">Why Should We Hire You?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
           <li xml:id="bank-4-q13"><p><xref ref="interview-mixed-ability" text="custom">How do you support weaker students?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
           <li xml:id="bank-4-q14"><p><xref ref="interview-mixed-ability" text="custom">How do you challenge stronger students?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
-          <li xml:id="bank-4-q15"><p><xref ref="interview-culture" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-4-q15"><p><xref ref="interview-classroom" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
           <li xml:id="bank-4-q16"><p><xref ref="teaching-approach" text="custom">How do you motivate disengaged students?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
         </ol>
       <paragraphs xml:id="question-bank-5"><title>Supplementary competency-based questions</title>
@@ -293,7 +293,7 @@
         </ol>
       
 </paragraphs></chapter>
-<chapter xml:id="question-index"><title>Question Index — Direct Answer Links</title><p>Choose any entry to jump directly to the relevant answer or practice section. Historical question banks are listed separately.</p><p>Each question in the historical banks links directly to the most relevant answer or practice entry. Its bracketed code marks the primary interview domain: <xref ref="domain-2" text="custom">[TL] Teaching and Learning — Pedagogy</xref>; <xref ref="domain-curriculum" text="custom">[CS] Curriculum and Subject Knowledge</xref>; <xref ref="domain-planning" text="custom">[PL] Planning and Sequencing</xref>; <xref ref="domain-assessment" text="custom">[AF] Assessment and Feedback</xref>; <xref ref="domain-4" text="custom">[CM] Classroom Management and Behaviour</xref>; <xref ref="domain-3" text="custom">[AI] Adaptive Teaching, SEN and Inclusion</xref>; <xref ref="domain-safeguarding" text="custom">[CP] Safeguarding and Child Protection</xref>; <xref ref="domain-5" text="custom">[PW] Pastoral Care, Wellbeing and Relationships</xref>; <xref ref="domain-6" text="custom">[PR] Professional Responsibilities and School Systems</xref>; <xref ref="domain-1" text="custom">[VW] Values, Ethos and Wider Contribution</xref>.</p><paragraphs><title>Personal Introduction and Industry Experience</title><ol><li><p><xref ref="interview-personal-introduction" text="title"/></p></li><li><p><xref ref="interview-industry-experience" text="title"/></p></li></ol></paragraphs><paragraphs><title>DEIS and Student Support</title><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol></paragraphs><paragraphs><title>Teaching and Learning — Pedagogy</title><ol><li><p><xref ref="teaching-approach" text="title"/></p></li><li><p><xref ref="real-life-connections" text="title"/></p></li><li><p><xref ref="mathematical-literacy" text="title"/></p></li><li><p><xref ref="student-voice-and-collaboration" text="title"/></p></li><li><p><xref ref="technology-and-visual-resources" text="title"/></p></li><li><p><xref ref="interview-ict" text="title"/></p></li></ol></paragraphs>
+<chapter xml:id="question-index"><title>Question Index — Direct Answer Links</title><p>Choose any entry to jump directly to the relevant answer or practice section. Historical question banks are listed separately.</p><p>Each question in the historical banks links directly to the most relevant answer or practice entry. Its bracketed code marks the primary interview domain: <xref ref="domain-2" text="custom">[TL] Teaching and Learning — Pedagogy</xref>; <xref ref="domain-curriculum" text="custom">[CS] Curriculum and Subject Knowledge</xref>; <xref ref="domain-planning" text="custom">[PL] Planning and Sequencing</xref>; <xref ref="domain-assessment" text="custom">[AF] Assessment and Feedback</xref>; <xref ref="domain-4" text="custom">[CM] Classroom Management and Behaviour</xref>; <xref ref="domain-3" text="custom">[AI] Adaptive Teaching, SEN and Inclusion</xref>; <xref ref="domain-safeguarding" text="custom">[CP] Safeguarding and Child Protection</xref>; <xref ref="domain-5" text="custom">[PW] Pastoral Care, Wellbeing and Relationships</xref>; <xref ref="domain-6" text="custom">[PR] Professional Responsibilities and School Systems</xref>; <xref ref="domain-1" text="custom">[VW] Values, Ethos and Wider Contribution</xref>.</p><paragraphs><title>Personal Introduction and Industry Experience</title><ol><li><p><xref ref="interview-personal-introduction" text="title"/></p></li><li><p><xref ref="interview-industry-experience" text="title"/></p></li></ol></paragraphs><paragraphs><title>DEIS and Student Support</title><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol></paragraphs><paragraphs><title>Teaching and Learning — Pedagogy</title><ol><li><p><xref ref="teaching-approach" text="title"/></p></li><li><p><xref ref="real-life-connections" text="title"/></p></li><li><p><xref ref="mathematical-literacy" text="title"/></p></li><li><p><xref ref="student-voice-and-collaboration" text="title"/></p></li><li><p><xref ref="technology-and-visual-resources" text="title"/></p></li><li><p><xref ref="interview-ict" text="title"/></p></li><li><p><xref ref="interview-classroom" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Curriculum and Subject Knowledge</title><ol><li><p><xref ref="jc-real-world-curriculum" text="title"/></p></li><li><p><xref ref="jc-linear-applications" text="title"/></p></li><li><p><xref ref="jc-simultaneous-applications" text="title"/></p></li><li><p><xref ref="curriculum-planning" text="title"/></p></li><li><p><xref ref="connections-within-mathematics" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Planning and Sequencing</title><ol><li><p><xref ref="interview-lesson-planning" text="title"/></p></li><li><p><xref ref="interview-materials-planning" text="title"/></p></li><li><p><xref ref="interview-annual-planning" text="title"/></p></li><li><p><xref ref="interview-midyear-planning" text="title"/></p></li><li><p><xref ref="interview-cover-planning" text="title"/></p></li><li><p><xref ref="interview-sequence-planning" text="title"/></p></li><li><p><xref ref="scaffolded-resources" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Assessment and Feedback</title><ol><li><p><xref ref="assessment-feedback" text="title"/></p></li><li><p><xref ref="interview-assessment-strategy" text="title"/></p></li><li><p><xref ref="interview-student-learning" text="title"/></p></li><li><p><xref ref="interview-formative-assessment" text="title"/></p></li><li><p><xref ref="interview-summative-assessment" text="title"/></p></li><li><p><xref ref="interview-effective-feedback" text="title"/></p></li><li><p><xref ref="interview-assessment-data" text="title"/></p></li><li><p><xref ref="interview-inclusive-assessment" text="title"/></p></li><li><p><xref ref="interview-self-peer-assessment" text="title"/></p></li></ol></paragraphs>
@@ -375,13 +375,78 @@
       <chapter xml:id="interview-pedagogy">
         <title>Teaching and Learning</title>
         <section xml:id="interview-ict"><title>ICT in Teaching and Learning</title>
-        <p><em>What would I see if I walked into your mathematics classroom? How do you use ICT?</em></p>
+        <p><em>How do you use ICT to support teaching and learning?</em></p>
         <paragraphs xml:id="revision-cues-interview-ict"><title>Touchpoints</title>
-          <p>Pedagogy, visual, symbolic, guided, accessibility, fade scaffolding, independent learning</p>
+          <p>pedagogy, visual, symbolic, guided, accessibility, fading scaffolding, independent learning</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-ict"><title>Answer</title>
-          <p>Pedagogy always comes before technology. I develop interconnected mathematics websites, interactive applications, worksheets, calculators and videos. When teaching the cosine rule, for example, my application connects three layers: a dynamic triangle, symbolic mathematics and step-by-step instructions. Students can manipulate the triangle, identify the included angle, substitute into the formula and reveal the solution gradually. Accessible layouts and adjustable scaffolding help students work independently and revisit learning at home. I use AI to assist resource development, checking accuracy myself. Technology complements concrete materials, discussion and written mathematics rather than replacing them.</p>
+          <p>Pedagogy comes before technology. I start with what I want students to understand, then choose the resource that helps them get there.</p>
+          <p>I have my own online mathematics book, and I am developing resources around it: interactive applications, worksheets, slides, calculators and videos. I want pictures, mathematical notation and questions to work together. In simultaneous equations, for example, I might use pictures of takeaway orders to make the comparison clear before introducing the equations.</p>
+          <p>For a classroom slide, I favour six easily legible questions with a smaller extension below. Where helpful, I would reveal a worked example in stages, guide students through the next question, then reduce the prompts as they become more independent.</p>
+          <p>Accessibility also matters in my classroom. Two or three students use laptops as part of their learning supports, and an SNA is helping one student become familiar with a new device. Those accommodations remain available when students work independently.</p>
+          <p>I would judge the technology by the learning it supports: can students explain the mathematics, use the notation and complete a similar question independently? Their responses tell me whether to clarify, provide further support or move on.</p>
         </paragraphs>
+        <paragraphs xml:id="ict-touchpoints-explained"><title>What the touchpoints mean</title>
+          <p>These are teaching decisions. The examples below show how each decision could work in a lesson.</p>
+          <tabular valign="top" width="100%">
+            <col width="24%"/><col width="76%"/>
+            <row header="yes" bottom="minor"><cell><p><strong>Touchpoint</strong></p></cell><cell><p><strong>Meaning and example</strong></p></cell></row>
+            <row><cell><p>pedagogy</p></cell><cell><p>How you help students learn. Decide that students should understand why subtracting two equations removes a matching quantity; choose the resource to serve that purpose.</p></cell></row>
+            <row><cell><p>visual</p></cell><cell><p>Make the idea visible. Show two takeaway orders with the same number of burgers and different numbers of portions of chips.</p></cell></row>
+            <row><cell><p>symbolic</p></cell><cell><p>Connect the picture to notation. Let <m>b</m> and <m>c</m> represent the prices, then write an order such as <m>2b+c=15</m>.</p></cell></row>
+            <row><cell><p>guided</p></cell><cell><p>Model the thinking and practise with support. Ask what stays the same, what changes and which subtraction will help.</p></cell></row>
+            <row><cell><p>accessibility</p></cell><cell><p>Remove barriers to participation. Use clear text, uncluttered layouts and the student's required device or other accommodation.</p></cell></row>
+            <row><cell><p>fading scaffolding</p></cell><cell><p>Gradually remove teaching prompts as understanding develops: a complete worked example, then a partly completed example, then a new question. Keep required accommodations available.</p></cell></row>
+            <row><cell><p>independent learning</p></cell><cell><p>The student can attempt, explain and check a similar question without the teaching prompts. Independence can still include using a laptop or assistive technology.</p></cell></row>
+          </tabular>
+        </paragraphs>
+        <paragraphs xml:id="ict-retrieval-practice"><title>Practise the answer</title>
+          <ol>
+            <li><p><strong>Full answer:</strong> read the answer and explain each touchpoint in your own words.</p></li>
+            <li><p><strong>Headings only:</strong> cover the answer and speak from the seven touchpoints.</p></li>
+            <li><p><strong>Without prompts:</strong> give the answer aloud, then use the <xref ref="classroom-star-planning" text="custom">STAR/R planning frame</xref> to prepare one real example.</p></li>
+          </ol>
+        </paragraphs>
+        <p>For the broader classroom question, see <xref ref="interview-classroom" text="title"/>. Related: <xref ref="technology-and-visual-resources" text="title"/> and <xref ref="interview-sna-shared-support" text="title"/>.</p>
+        </section>
+        <section xml:id="interview-classroom"><title>What would I see if I walked into your classroom?</title>
+          <paragraphs xml:id="revision-cues-interview-classroom"><title>Touchpoints</title>
+            <p>Purpose, classroom climate, modelling, student thinking, support and challenge, checking understanding.</p>
+          </paragraphs>
+          <paragraphs xml:id="revision-short-interview-classroom"><title>Answer</title>
+            <p>You would see a calm, purposeful classroom where students understand what they are trying to learn and have a clear task to work on. Depending on the stage of the lesson, you might see me modelling an example, students discussing their reasoning, or students practising independently.</p>
+            <p>In simultaneous equations, for example, I might begin with pictures of two takeaway orders. Students would identify what stays the same and what changes, then connect that reasoning to the equations. We would work through an example together before moving towards independent questions.</p>
+            <p>There would be support for students who need it and an extension for those ready to go further. You would see me circulating, listening to explanations and checking written work. I would use what I find to decide whether to clarify, provide further support or move on. I want students to feel able to ask a question, explain their thinking and learn from a mistake.</p>
+          </paragraphs>
+          <paragraphs xml:id="classroom-question-meaning"><title>What the question is asking</title>
+            <p>Treat this as a broad teaching-and-learning question: what students are doing, what you are doing, and what shows that learning is taking place. Describe a realistic moment in a lesson. Every activity need not be happening at once.</p>
+            <p>If the panel also asks about ICT, explain the purpose of the technology and use <xref ref="interview-ict" text="title"/>. For relationships and routines in more depth, see <xref ref="interview-culture" text="title"/>.</p>
+          </paragraphs>
+          <paragraphs xml:id="classroom-star-planning"><title>Build an honest STAR/R example</title>
+            <p>The takeaway lesson above is a possible teaching example. Use a lesson you actually taught for a past-experience question. This frame is for preparation; it does not claim an outcome.</p>
+            <tabular valign="top" width="100%">
+              <col width="22%"/><col width="78%"/>
+              <row header="yes" bottom="minor"><cell><p><strong>Stage</strong></p></cell><cell><p><strong>Evidence to prepare</strong></p></cell></row>
+              <row><cell><p>Situation</p></cell><cell><p>Which class, topic and learning difficulty? Keep students anonymous.</p></cell></row>
+              <row><cell><p>Task</p></cell><cell><p>What did students need to understand or be able to do?</p></cell></row>
+              <row><cell><p>Action</p></cell><cell><p>What did you actually model, ask, adapt and check?</p></cell></row>
+              <row><cell><p>Result</p></cell><cell><p>What did their explanations or work show? Include only evidence you observed.</p></cell></row>
+              <row><cell><p>Reflection</p></cell><cell><p>What helped, what difficulty remained and what would you adjust?</p></cell></row>
+            </tabular>
+          </paragraphs>
+          <paragraphs xml:id="classroom-retrieval-practice"><title>Retrieval practice</title>
+            <p>Read the full answer, then speak using only the touchpoints. Finally, cover both and reconstruct your own example in the blank STAR/R table.</p>
+            <tabular valign="top" width="100%">
+              <col width="22%"/><col width="78%"/>
+              <row header="yes" bottom="minor"><cell><p><strong>Stage</strong></p></cell><cell><p><strong>Your example</strong></p></cell></row>
+              <row><cell>Situation</cell><cell/></row>
+              <row><cell>Task</cell><cell/></row>
+              <row><cell>Action</cell><cell/></row>
+              <row><cell>Result</cell><cell/></row>
+              <row><cell>Reflection</cell><cell/></row>
+            </tabular>
+          </paragraphs>
+          <p>Related: <xref ref="interview-student-learning" text="title"/> and <xref ref="scaffolded-resources" text="title"/>.</p>
         </section>
       </chapter>
     </part>
@@ -993,4 +1058,5 @@
     </part>
   </book>
 </pretext>
+
 

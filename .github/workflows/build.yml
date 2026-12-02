@@ -33,7 +33,7 @@ jobs:
           for page in pages:
               html = page.read_text(encoding='utf-8')
               if '</head>' in html:
-                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js?v=cover-contents-20261202"></script>\n</head>', 1), encoding='utf-8')
+                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js?v=classroom-ict-20261202"></script>\n</head>', 1), encoding='utf-8')
           assert 'wc-navigation.js' in Path('output/html/etb.html').read_text(encoding='utf-8')
           PY
       - name: Build covered PDF
@@ -115,3 +115,4 @@ jobs:
           grep -qi 'Interview Answer Practice' /tmp/index.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
           grep -q 'bank-1-q1' /tmp/qb.html
+
