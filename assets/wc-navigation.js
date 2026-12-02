@@ -1,43 +1,21 @@
 (()=>{'use strict';
-const links=[
-['Well Connected Maths Book','https://ronandownes.github.io/book/'],
-['Well Connected Apps','https://ronandownes.github.io/apps/'],
-['Well Connected Calculator','https://ronandownes.github.io/calculator/'],
-['Well Connected Past Papers','https://ronandownes.github.io/pastpapers/'],
-['Well Connected Worksheets','https://ronandownes.github.io/apps/apps/expansion-worksheets/'],
-['Well Connected Official Formula Tables','https://ronandownes.github.io/ft/'],
-['Well Connected Formulas (Extending Our Learning)','https://ronandownes.github.io/formulas/'],
-['Well Connected YouTube Channel (Ronan Downes)','https://www.youtube.com/@ronandownes3699'],
-['Well Connected Physics Book','https://ronandownes.github.io/physicsbook/'],
-['Teacher Practice — Landing page','https://ronandownes.github.io/practice/'],
-['Teacher Practice — Open book','https://ronandownes.github.io/practice/book.html'],
-['Well Connected LinkedIn (Ronan Downes)','https://www.linkedin.com/in/ronandownes/'],
-['Desmos','https://www.desmos.com/calculator']
-];
+if(document.querySelector('[data-wc-home]'))return;
 const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.25" fill="#E63329"/><circle cx="24.5" cy="7.5" r="5.25" fill="#3FAE49"/><circle cx="7.5" cy="24.5" r="5.25" fill="#2D7DD2"/><circle cx="24.5" cy="24.5" r="5.25" fill="#1A1A1A"/><circle cx="16" cy="16" r="5.25" fill="#858585"/></svg>';
 const style=document.createElement('style');style.textContent=`
-.wc-resources{position:relative;display:inline-block;flex:none;align-self:center;z-index:200; margin:0 12px 0 0; font:16px system-ui,sans-serif; text-align:left}
-.wc-resources summary{display:flex;align-items:center;justify-content:center;cursor:pointer;list-style:none;padding:6px;border-radius:6px;background:#fff;border:1px solid #d5dbe0}
-.wc-resources summary::-webkit-details-marker{display:none}
-.wc-resources summary svg{display:block;width:36px;height:36px}
-.wc-resources summary:focus-visible,.wc-resources a:focus-visible{outline:3px solid #337ab7;outline-offset:2px}
-.wc-resources nav{position:absolute;top:calc(100% + 5px);left:0;min-width: min(320px, 85vw);max-width:85vw;max-height:70vh;overflow:auto;background:#fff;color:#18212a;border:1px solid #c9d4de;border-radius:7px;box-shadow:0 6px 20px #0003;padding:6px;z-index:1000}
-.wc-resources nav a{display:block;padding:9px 12px;color:#18212a;text-decoration:none;line-height:1.35;white-space:normal;font-weight:500}
-.wc-resources nav a:hover,.wc-resources nav a[aria-current=page]{background:#edf3f8;text-decoration:none}
+.wc-resources{display:inline-flex;align-items:center;gap:8px;flex:none;align-self:center;min-height:44px;margin:0 12px 0 0;padding:4px 6px;border-radius:4px;color:inherit;font:600 16px/1.3 system-ui,sans-serif;text-align:left;text-decoration:none;white-space:nowrap}
+.wc-resources svg{display:block;width:36px;height:36px;flex:none}
+.wc-resources:hover{background:#edf3f8;text-decoration:none}
+.wc-resources:focus-visible{outline:3px solid #337ab7;outline-offset:2px}
 @media print{.wc-resources{display:none!important}}
 `;document.head.append(style);
-const details=document.createElement('details');details.className='wc-resources';
-const summary=document.createElement('summary');summary.setAttribute('aria-label','Well Connected resources');summary.title='Well Connected resources';summary.innerHTML=svg;
-const nav=document.createElement('nav');nav.setAttribute('aria-label','Well Connected resources');
-for(const [label,href] of links){const a=document.createElement('a');a.textContent=label;a.href=href;if(new URL(href).href===location.href.split('#')[0])a.setAttribute('aria-current','page');nav.append(a)}
-details.append(summary,nav);
+const home=document.createElement('a');home.className='wc-resources';home.dataset.wcHome='true';
+home.href='https://ronandownes.github.io/';home.title='Well Connected home';home.setAttribute('aria-label','Well Connected home');
+if(window.parent!==window)home.target='_top';
 const banner=document.querySelector('.wc-landing-brand, .ptx-masthead .ptx-banner, .ptx-masthead .banner, .ptx-banner, .ptx-masthead, header');
-if(banner){banner.prepend(details)}else{document.body.prepend(details)}
-document.addEventListener('click',e=>{if(!details.contains(e.target))details.open=false});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){details.open=false;summary.focus()}});
+if(banner?.classList.contains('wc-landing-brand')){home.innerHTML=svg+'<span>Well Connected Education</span>';banner.replaceChildren(home);}
+else{home.innerHTML=svg+'<span>Well Connected</span>';if(banner)banner.prepend(home);else document.body.prepend(home);}
 for(const old of document.querySelectorAll('link[rel~="icon"]'))old.remove();
 const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='data:image/svg+xml,'+encodeURIComponent(svg);document.head.append(icon);
-
 })();
 
 
@@ -193,3 +171,4 @@ if(row&&row!==main&&row.parentElement)row.before(figure);else main.prepend(figur
 
 /* Permanent direct link to this book's landing page. */
 (()=>{function init(){if(document.querySelector('[data-wc-landing-link]'))return;const root=location.pathname.replace(/[^/]*$/,'');if(location.pathname.endsWith('/practice/')||location.pathname.endsWith('/practice/index.html'))return;const a=document.createElement('a');a.href='https://ronandownes.github.io/practice/';a.textContent='Landing page';a.dataset.wcLandingLink='true';a.title='Return to the book cover and PDF download';a.style.cssText='display:inline-flex;align-items:center;flex:none;margin:.25rem .65rem;padding:.3rem .6rem;border:1px solid #c9d4de;border-radius:4px;color:#174b68;background:white;font:600 .85rem/1.3 system-ui,sans-serif;text-decoration:none;white-space:nowrap';const banner=document.querySelector('.ptx-masthead .ptx-banner,.ptx-masthead .banner,.ptx-banner,.ptx-masthead,header');const logo=document.querySelector('.wc-resources,.wcm-trigger');if(logo&&logo.parentElement===banner)logo.after(a);else if(banner)banner.prepend(a);else document.body.prepend(a);const s=document.createElement('style');s.textContent='@media print{[data-wc-landing-link]{display:none!important}}';document.head.append(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
+
