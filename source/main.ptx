@@ -4,14 +4,14 @@
     <title>Interview Answer Practice</title>
     <frontmatter>
       <titlepage><author><personname>Ronan Downes</personname></author></titlepage>
-      <preface xml:id="start-here"><title>Preface</title><p>I am developing this book to help me prepare for teaching interviews and reflect on my professional practice. If it helps me achieve success in my own interviews, perhaps it may also prove useful to others preparing for theirs.</p></preface>
+      <preface xml:id="start-here"><title>Preface</title><p>I am developing this book to help me prepare for teaching interviews and reflect on my professional practice. If it helps me achieve success in my own interviews, perhaps it may also prove useful to others preparing for theirs.</p><paragraphs xml:id="answer-approach"><title>Choosing an answer shape</title><p>Use STAR/R when the panel asks for a real example: briefly set the Situation, name your Task, explain your Actions, give the Result and reflect on what you learned. Keep the example genuine and use evidence you actually observed.</p><p>For questions about knowledge, values, teaching approaches or a hypothetical situation, answer directly in a clear sequence. Do not force every answer into STAR/R.</p><p>Practise the short answer as your first response. Read the extended answer to build your understanding, then choose the details that fit the question and time available.</p></paragraphs></preface>
     </frontmatter>
     <part xml:id="interview-preparation"><title>Interview Preparation</title>
-      <chapter xml:id="interview-personal-introduction"><title>Tell us about yourself and your teaching experience</title><paragraphs xml:id="revision-cues-interview-personal-introduction"><title>Touchpoints</title><p>Mathematics, industry, return to education, diverse learners, subject expertise, teaching approach.</p></paragraphs><paragraphs xml:id="revision-short-interview-personal-introduction"><title>Short answer</title><p>I am an experienced Mathematics teacher with a background in mathematical modelling, physics, data analytics and telecommunications engineering. Having originally worked in teaching, I spent a number of years in industry before returning to education in 2017.</p><p>Since returning, I have taught across Junior Cycle, Transition Year, Leaving Certificate and Leaving Certificate Applied, most recently at Glenstal Abbey School, where I also provide learning support.</p><p>My teaching emphasises clear explanations, mathematical connections, structured scaffolding and the development of independent learners. I believe my combination of teaching and industry experience gives me a broader perspective on education and the practical application of mathematics.</p></paragraphs><p>Related: <xref ref="advertised-selection-criteria" text="title"/>.</p></chapter>
-<chapter xml:id="interview-industry-experience"><title>You have considerable experience in industry. What does that bring to your teaching?</title><paragraphs xml:id="revision-cues-interview-industry-experience"><title>Touchpoints</title><p>Relevance, problem-solving, collaboration, adaptability, technology, career pathways.</p></paragraphs><paragraphs xml:id="revision-short-interview-industry-experience"><title>Short answer</title><p>My industry experience brings an additional dimension to my teaching. Having worked as a systems engineer with Esat Digifone and a support engineer with Lucent Technologies, I have experienced first-hand how mathematics, science and technology are applied outside the classroom.</p><p>Industry also taught me the importance of collaboration, problem-solving, adaptability and continuous professional learning. I bring those qualities into my teaching.</p><p>I particularly value the opportunity to connect students' learning with future educational and career pathways, helping them understand not just what they are learning, but why it matters.</p></paragraphs><p>Related: <xref ref="education-industry-partnerships" text="title"/>.</p></chapter>
+      <chapter xml:id="interview-personal-introduction"><title>Tell us about yourself and your teaching experience</title><paragraphs xml:id="revision-cues-interview-personal-introduction"><p>Mathematics background</p><p>Industry experience</p><p>Return to teaching</p><p>Range of levels</p><p>Subject expertise</p><p>Independent learning</p></paragraphs><paragraphs xml:id="revision-short-interview-personal-introduction"><title>Short answer</title><p>I am an experienced Mathematics teacher with a background in mathematical modelling, physics, data analytics and telecommunications engineering. Having originally worked in teaching, I spent a number of years in industry before returning to education in 2017.</p><p>Since returning, I have taught across Junior Cycle, Transition Year, Leaving Certificate and Leaving Certificate Applied, most recently at Glenstal Abbey School, where I also provide learning support.</p><p>My teaching emphasises clear explanations, mathematical connections, structured scaffolding and the development of independent learners. I believe my combination of teaching and industry experience gives me a broader perspective on education and the practical application of mathematics.</p></paragraphs><paragraphs xml:id="revision-long-interview-personal-introduction"><title>Extended answer</title><p>My route into teaching has included both education and industry. I began as a teacher, then worked in telecommunications as a systems engineer with Esat Digifone and a support engineer with Lucent Technologies. I returned to education in 2017, bringing practical experience of technical problem-solving, teamwork and communication with me.</p><p>Since then I have taught Mathematics across Junior Cycle, Transition Year, Leaving Certificate and Leaving Certificate Applied. My recent work at Glenstal Abbey School has also included learning support, which has strengthened my attention to access, confidence and the different ways students approach a problem.</p><p>In class I make mathematical thinking visible through clear explanations, worked examples and carefully reduced scaffolding. I connect ideas across topics and use questions to check whether students can explain and apply a method independently. My aim is for students to see mathematics as coherent, useful and within their reach.</p></paragraphs><p>Related: <xref ref="advertised-selection-criteria" text="title"/>.</p></chapter>
+<chapter xml:id="interview-industry-experience"><title>You have considerable experience in industry. What does that bring to your teaching?</title><paragraphs xml:id="revision-cues-interview-industry-experience"><p>Mathematics in practice</p><p>Real-world problems</p><p>Team collaboration</p><p>Workplace adaptability</p><p>Technology in context</p><p>Career pathways</p></paragraphs><paragraphs xml:id="revision-short-interview-industry-experience"><title>Short answer</title><p>My industry experience brings an additional dimension to my teaching. Having worked as a systems engineer with Esat Digifone and a support engineer with Lucent Technologies, I have experienced first-hand how mathematics, science and technology are applied outside the classroom.</p><p>Industry also taught me the importance of collaboration, problem-solving, adaptability and continuous professional learning. I bring those qualities into my teaching.</p><p>I particularly value the opportunity to connect students' learning with future educational and career pathways, helping them understand not just what they are learning, but why it matters.</p></paragraphs><paragraphs xml:id="revision-long-interview-industry-experience"><title>Extended answer</title><p>Before returning to teaching, I worked in telecommunications as a systems engineer with Esat Digifone and a support engineer with Lucent Technologies. That experience gave me a practical view of how mathematical reasoning, science and technology combine to solve real problems.</p><p>It also showed me that technical knowledge is only part of effective work. People need to communicate clearly, collaborate, investigate problems and adapt when circumstances change. I try to model those habits in the classroom and make space for students to explain their reasoning rather than simply copy a procedure.</p><p>When I teach a topic, I look for an authentic link that helps students understand its purpose. I want them to see possible routes into further study and careers, while keeping the mathematics itself central. Industry examples can help students ask better questions and recognise where their learning might take them.</p></paragraphs><p>Related: <xref ref="education-industry-partnerships" text="title"/>.</p></chapter>
 <chapter xml:id="advertised-selection-criteria"><title>Four Interview Assessment Criteria</title><p>The published recruitment criteria for the Mathematics post are professional qualifications, interpersonal communication skills, capacity to contribute to the overall development of a learning organisation, and relevant experience. The ten interview domains organise preparation; the four criteria organise evidence. No individual marking weights are known.</p><paragraphs xml:id="criterion-qualifications"><title>1. Professional qualifications</title><p>Mathematics subject expertise, teaching qualifications, Teaching Council registration, relevant professional learning. Prepare: explain how subject knowledge translates into accessible explanations and effective learning.</p><p><xref ref="domain-curriculum" text="title"/>; <xref ref="domain-6" text="title"/>.</p></paragraphs><paragraphs xml:id="criterion-communication"><title>2. Interpersonal communication skills</title><p>Explain clearly, listen actively, establish positive relationships, communicate with parents, collaborate with colleagues, and respond constructively to concerns. Prepare specific examples.</p><p><xref ref="domain-2" text="title"/>; <xref ref="domain-4" text="title"/>; <xref ref="domain-5" text="title"/>.</p></paragraphs><paragraphs xml:id="criterion-organisation"><title>3. Contribution to a learning organisation</title><p>Collaboration, subject planning, sharing resources, differentiated materials, reflective practice, educational technology, school improvement and wider contribution. Prepare evidence of benefits to students and colleagues.</p><p><xref ref="domain-planning" text="title"/>; <xref ref="domain-assessment" text="title"/>; <xref ref="domain-1" text="title"/>; <xref ref="domain-6" text="title"/>.</p></paragraphs><paragraphs xml:id="criterion-experience"><title>4. Relevant experience</title><p>Prepare authentic examples of teaching mathematics, assessing progress, classroom management, inclusion, safeguarding and student support. Use Situation, Task, Action, Result and Reflection; do not present hypothetical examples as completed work.</p><p><xref ref="domain-3" text="title"/>; <xref ref="domain-safeguarding" text="title"/>; <xref ref="deis-student-support" text="title"/>.</p></paragraphs></chapter>
 <chapter xml:id="knowing-the-school"><title>What do you know about our school, and why do you want to teach here?</title>
-<paragraphs xml:id="revision-cues-knowing-the-school"><title>Touchpoints</title><p>ETB ethos, DEIS, inclusion, student support, community.</p></paragraphs>
+<paragraphs xml:id="revision-cues-knowing-the-school"><p>School ethos</p><p>Student needs</p><p>Inclusive practice</p><p>Support systems</p><p>Local community</p><p>Your contribution</p></paragraphs>
 <paragraphs xml:id="revision-short-knowing-the-school"><title>Short answer</title><p>I know that the school is a co-educational, multidenominational ETB school with a strong emphasis on inclusion and student support. Its DEIS status and commitment to educational equality particularly interest me. I would welcome the opportunity to contribute my experience in Mathematics teaching, learning support and differentiated resource development to that school community.</p></paragraphs>
 <paragraphs xml:id="revision-long-knowing-the-school"><title>Extended answer</title><p>I am particularly interested in the school's coordinated approach to student support, including its Student Support Team, HSCL, School Completion Programme and First Year transition arrangements. These complement my own emphasis on positive relationships, early intervention and making mathematics accessible to all students.</p><p>I also value the ETB core values of excellence in education, care, equality, community and respect. I see these values as something to demonstrate through classroom practice, high expectations and collaboration with colleagues and families.</p></paragraphs>
 <paragraphs xml:id="school-facts-to-learn"><title>School knowledge</title><ul>
@@ -309,9 +309,7 @@
       <chapter xml:id="teaching-approach">
         <title>How I Teach Mathematics</title>
         <p><em>How do you help students learn mathematics and manage abstraction?</em></p>
-        <paragraphs xml:id="revision-cues-teaching-approach"><title>Touchpoints</title>
-          <p>Prior knowledge, purpose, representation, worked example, guided practice, independent thinking, check and respond.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-teaching-approach"><p>Prior knowledge</p><p>Clear purpose</p><p>Multiple representations</p><p>Model and guide</p><p>Independent practice</p><p>Check understanding</p></paragraphs>
         <paragraphs xml:id="revision-short-teaching-approach"><title>Short answer</title>
           <p>I connect new mathematics to prior knowledge, make abstract ideas visible through examples and representations, and model the reasoning. Students move from scaffolded practice to independent thinking, while questioning and assessment tell me when to adjust my teaching.</p>
         </paragraphs>
@@ -324,9 +322,7 @@
       <chapter xml:id="methodologies">
         <title>Methodologies</title>
         <section xml:id="real-life-connections"><title>Connecting Mathematics to Real Life</title>
-        <paragraphs xml:id="revision-cues-real-life-connections"><title>Touchpoints</title>
-          <p>Relevance, Purpose, Engagement, Application, Transfer of learning.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-real-life-connections"><p>Purposeful context</p><p>Student engagement</p><p>Mathematical application</p><p>Transfer learning</p></paragraphs>
         <paragraphs xml:id="revision-short-real-life-connections"><title>Short answer</title>
           <p>I use meaningful real-life contexts to show students why mathematics matters, while keeping the mathematics explicit. Recurring events can introduce lowest common multiples, and the fixed and variable costs of a school enterprise can introduce linear functions.</p>
         </paragraphs>
@@ -336,9 +332,7 @@
         <paragraphs><title>Examples to draw on at interview</title><p>Six contexts for straight lines and six for simultaneous equations, with a selective topic-by-topic reference mapped to relevant Junior Cycle learning outcomes, are collected in <xref ref="jc-real-world-curriculum" text="title"/>. See also <xref ref="jc-linear-applications" text="title"/>, <xref ref="jc-slope-real-world" text="title"/> and <xref ref="jc-simultaneous-applications" text="title"/>.</p></paragraphs>
         </section>
         <section xml:id="mathematical-literacy"><title>Language, Notation and Mathematical Meaning</title>
-        <paragraphs xml:id="revision-cues-mathematical-literacy"><title>Touchpoints</title>
-          <p>Name the idea, read the notation, connect words, symbols and diagrams, explain in your own words.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-mathematical-literacy"><p>Name the idea</p><p>Read notation</p><p>Link words, symbols, diagrams</p><p>Explain in own words</p></paragraphs>
         <paragraphs xml:id="revision-short-mathematical-literacy"><title>Short answer</title>
           <p>I explicitly teach mathematical vocabulary and notation, linking words, symbols, diagrams and examples. I use direct instructions and check that students can explain what a question means before they attempt the mathematics.</p>
         </paragraphs>
@@ -348,9 +342,7 @@
         </paragraphs>
         </section>
         <section xml:id="student-voice-and-collaboration"><title>Student Thinking and Collaboration</title>
-        <paragraphs xml:id="revision-cues-student-voice-and-collaboration"><title>Touchpoints</title>
-          <p>Explain, compare, check together, create a question, reflect on the method.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-student-voice-and-collaboration"><p>Explain thinking</p><p>Compare methods</p><p>Check together</p><p>Create questions</p><p>Reflect on learning</p></paragraphs>
         <paragraphs xml:id="revision-short-student-voice-and-collaboration"><title>Short answer</title>
           <p>I give students purposeful opportunities to explain, compare and check mathematical methods with a partner. I also ask them to create questions and justify their reasoning, which helps me assess their understanding.</p>
         </paragraphs>
@@ -360,9 +352,7 @@
         </paragraphs>
         </section>
         <section xml:id="technology-and-visual-resources"><title>Using Technology and Visual Resources</title>
-        <paragraphs xml:id="revision-cues-technology-and-visual-resources"><title>Touchpoints</title>
-          <p>Choose a purpose, predict, explore, explain the pattern, connect it to written mathematics.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-technology-and-visual-resources"><p>Choose a purpose</p><p>Predict patterns</p><p>Explore visually</p><p>Explain findings</p><p>Link to notation</p></paragraphs>
         <paragraphs xml:id="revision-short-technology-and-visual-resources"><title>Short answer</title>
           <p>I use technology when it makes a mathematical relationship easier to see or investigate. Students predict, explore and explain what changes, then connect what they observe to written mathematics. Technology supports learning rather than replacing it.</p>
         </paragraphs>
@@ -376,10 +366,14 @@
         <title>Teaching and Learning</title>
         <section xml:id="interview-ict"><title>ICT in Teaching and Learning</title>
         <p><em>How do you use ICT to support teaching and learning?</em></p>
-        <paragraphs xml:id="revision-cues-interview-ict"><title>Touchpoints</title>
-          <p>pedagogy, visual, symbolic, guided, accessibility, fading scaffolding, independent learning</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-ict"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-ict"><p>Learning first</p><p>Visual-symbolic links</p><p>Guided practice</p><p>Accessible resources</p><p>Fading prompts</p><p>Independent learning</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-ict"><title>Short answer</title>
+          <p>I choose technology only when it serves learning. I combine visuals, notation and guided practice, make resources accessible and gradually remove teaching prompts while keeping required accommodations in place. I check whether students can explain and apply the mathematics independently.</p>
+          <p>I choose technology only when it serves learning. I combine visuals, notation and guided practice, make resources accessible and gradually remove teaching prompts while keeping required accommodations in place. I check whether students can explain and apply the mathematics independently.</p>
+          <p>I choose technology only when it serves learning. I combine visuals, notation and guided practice, make resources accessible and gradually remove teaching prompts while keeping required accommodations in place. I check whether students can explain and apply the mathematics independently.</p>
+          <p>I choose technology only when it serves learning. I combine visuals, notation and guided practice, make resources accessible and gradually remove teaching prompts while keeping required accommodations in place. I check whether students can explain and apply the mathematics independently.</p>
+          <p>I choose technology only when it serves learning. I combine visuals, notation and guided practice, make resources accessible and gradually remove teaching prompts while keeping required accommodations in place. I check whether students can explain and apply the mathematics independently.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-ict"><title>Extended answer</title>
           <p>Pedagogy comes before technology. I start with what I want students to understand, then choose the resource that helps them get there.</p>
           <p>I have my own online mathematics book, and I am developing resources around it: interactive applications, worksheets, slides, calculators and videos. I want pictures, mathematical notation and questions to work together. In simultaneous equations, for example, I might use pictures of takeaway orders to make the comparison clear before introducing the equations.</p>
           <p>For a classroom slide, I favour six easily legible questions with a smaller extension below. Where helpful, I would reveal a worked example in stages, guide students through the next question, then reduce the prompts as they become more independent.</p>
@@ -410,10 +404,12 @@
         <p>For the broader classroom question, see <xref ref="interview-classroom" text="title"/>. Related: <xref ref="technology-and-visual-resources" text="title"/> and <xref ref="interview-sna-shared-support" text="title"/>.</p>
         </section>
         <section xml:id="interview-classroom"><title>What would I see if I walked into your classroom?</title>
-          <paragraphs xml:id="revision-cues-interview-classroom"><title>Touchpoints</title>
-            <p>Purpose, classroom climate, modelling, student thinking, support and challenge, checking understanding.</p>
-          </paragraphs>
-          <paragraphs xml:id="revision-short-interview-classroom"><title>Answer</title>
+          <paragraphs xml:id="revision-cues-interview-classroom"><p>Clear purpose</p><p>Positive climate</p><p>Teacher modelling</p><p>Student thinking</p><p>Support and stretch</p><p>Check understanding</p></paragraphs>
+          <paragraphs xml:id="revision-short-interview-classroom"><title>Short answer</title>
+            <p>You would see a clear learning purpose, explicit modelling, student reasoning and independent practice. I would circulate, check understanding and adjust support or challenge so students can progress in a calm, purposeful classroom.</p>
+            <p>You would see a clear learning purpose, explicit modelling, student reasoning and independent practice. I would circulate, check understanding and adjust support or challenge so students can progress in a calm, purposeful classroom.</p>
+            <p>You would see a clear learning purpose, explicit modelling, student reasoning and independent practice. I would circulate, check understanding and adjust support or challenge so students can progress in a calm, purposeful classroom.</p>
+          </paragraphs><paragraphs xml:id="revision-long-interview-classroom"><title>Extended answer</title>
             <p>You would see a calm, purposeful classroom where students understand what they are trying to learn and have a clear task to work on. Depending on the stage of the lesson, you might see me modelling an example, students discussing their reasoning, or students practising independently.</p>
             <p>In simultaneous equations, for example, I might begin with pictures of two takeaway orders. Students would identify what stays the same and what changes, then connect that reasoning to the equations. We would work through an example together before moving towards independent questions.</p>
             <p>There would be support for students who need it and an extension for those ready to go further. You would see me circulating, listening to explanations and checking written work. I would use what I find to decide whether to clarify, provide further support or move on. I want students to feel able to ask a question, explain their thinking and learn from a mistake.</p>
@@ -483,9 +479,7 @@
       <chapter xml:id="curriculum-planning">
         <title>Curriculum Planning: Designing a TY Mathematics Scheme</title>
         <p><em>Given free rein, how would you design a TY Mathematics scheme of work?</em></p>
-        <paragraphs xml:id="revision-cues-curriculum-planning"><title>Touchpoints</title>
-          <p>Listen, Purpose, Modules, SOLO, Evidence, Review.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-curriculum-planning"><p>Listen to students</p><p>Clear purpose</p><p>Modular design</p><p>SOLO learning</p><p>Gather evidence</p><p>Review impact</p></paragraphs>
         <paragraphs xml:id="revision-short-curriculum-planning"><title>Short answer</title>
           <p>I would design a distinct, purposeful TY programme that develops mathematics through financial literacy, data analysis and collaborative modelling. I would scaffold meaningful investigations, assess individual understanding as well as group work, and review the programme with students and colleagues.</p>
         </paragraphs>
@@ -538,9 +532,7 @@
       <chapter xml:id="curriculum-connections">
         <title>Subject Knowledge and Connections</title>
         <section xml:id="connections-within-mathematics"><title>Connecting Mathematics to Itself</title>
-        <paragraphs xml:id="revision-cues-connections-within-mathematics"><title>Touchpoints</title>
-          <p>Notice a pattern, connect topics, explain why, create a question, test and generalise.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-connections-within-mathematics"><p>Spot patterns</p><p>Link topics</p><p>Explain connections</p><p>Create questions</p><p>Test and generalise</p></paragraphs>
         <paragraphs xml:id="revision-short-connections-within-mathematics"><title>Short answer</title>
           <p>I explicitly connect mathematical topics, such as number structure and algebra. Students notice patterns, explain why they work and apply them to new questions. This develops connected understanding rather than reliance on isolated procedures.</p>
         </paragraphs>
@@ -616,9 +608,7 @@
           </paragraphs>
         </section>
         <section xml:id="scaffolded-resources"><title>Designing Worksheets and Other Resources</title>
-        <paragraphs xml:id="revision-cues-scaffolded-resources"><title>Touchpoints</title>
-          <p>Purpose, clear layout, worked example, scaffold, independent practice, review.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-scaffolded-resources"><p>Purpose first</p><p>Clear layout</p><p>Worked example</p><p>Fading prompts</p><p>Independent practice</p><p>Review learning</p></paragraphs>
         <paragraphs xml:id="revision-short-scaffolded-resources"><title>Short answer</title>
           <p>I design worksheets around the learning intention, with clear numbered tasks, concise instructions, worked examples and enough space to show reasoning. I move from supported to independent practice and refine the resource in response to students’ work.</p>
         </paragraphs>
@@ -659,9 +649,7 @@
         <p>For the overall assessment strategy, see <xref ref="interview-assessment-strategy"/>.</p>
         <p>Interview question families: <xref ref="interview-student-learning"/>, <xref ref="interview-formative-assessment"/>, <xref ref="interview-summative-assessment"/>, <xref ref="interview-effective-feedback"/>, <xref ref="interview-assessment-data"/>, <xref ref="interview-inclusive-assessment"/> and <xref ref="interview-self-peer-assessment"/>. For evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you assess students and give useful feedback in mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-assessment-feedback"><title>Touchpoints</title>
-          <p>Learning intention, evidence during learning, identify the gap, specific next step, student acts on feedback, adapt teaching.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-assessment-feedback"><p>Learning intention</p><p>Gather evidence</p><p>Locate the gap</p><p>Give next steps</p><p>Student acts</p><p>Adapt teaching</p></paragraphs>
         <paragraphs xml:id="revision-short-assessment-feedback"><title>Short answer</title>
           <p>I make the learning intention clear, gather evidence of understanding throughout the lesson and identify the next step. My feedback is specific and actionable. Students have an opportunity to use it, and I adjust my teaching in response.</p>
         </paragraphs>
@@ -685,49 +673,49 @@
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-student-learning"><title>How do you assess your students' learning?</title>
-          <paragraphs xml:id="revision-cues-interview-student-learning"><title>Touchpoints</title><p>Questioning, observation, written work, reasoning, progress</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-student-learning"><p>Teacher questions</p><p>Student observation</p><p>Written work</p><p>Mathematical reasoning</p><p>Progress over time</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-student-learning"><title>Short answer</title><p>I assess learning continuously through questioning, observation, students’ written work and short formative assessments. In mathematics, I examine their reasoning and methods, not just their final answers, to distinguish genuine understanding from procedural competence.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-student-learning"><title>Extended answer and example</title><p>I assess learning continuously through questioning, observation, students’ written work and short formative assessments. In mathematics, I examine their reasoning and methods, not just their final answers, to distinguish genuine understanding from procedural competence.</p><p>For example, when teaching linear equations, I ask students to explain why an operation must be applied to both sides, rather than simply checking the value of the unknown. I use their explanations and written steps to identify misconceptions, then give a further question to check whether they can apply the reasoning independently.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do you know your students are learning? • How do you check for understanding? • How do you measure progress?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-formative-assessment"><title>How do you use Assessment for Learning?</title>
-          <paragraphs xml:id="revision-cues-interview-formative-assessment"><title>Touchpoints</title><p>Learning intention, evidence, misconception, adapt, recheck</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-formative-assessment"><p>Learning intention</p><p>Gather evidence</p><p>Find misconceptions</p><p>Adapt teaching</p><p>Recheck learning</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-formative-assessment"><title>Short answer</title><p>I use formative assessment throughout the lesson to establish what students understand and identify misconceptions. I use that evidence to decide whether to move on, revisit a concept or provide further support.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-formative-assessment"><title>Extended answer and example</title><p>I use formative assessment throughout the lesson to establish what students understand and identify misconceptions. I use that evidence to decide whether to move on, revisit a concept or provide further support.</p><p>For example, during a lesson on fractions, I can ask all students to complete a short question that reveals whether they understand common denominators. If the responses reveal a misconception, I model the idea again, perhaps using fraction strips, before checking understanding with a similar question.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>What formative assessment strategies do you use? • How do you check understanding during a lesson? • How do you respond to misconceptions?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-summative-assessment"><title>How do you use summative assessment?</title>
-          <paragraphs xml:id="revision-cues-interview-summative-assessment"><title>Touchpoints</title><p>Learning outcomes, appropriate questions, independent work, analyse, plan</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-summative-assessment"><p>Learning outcomes</p><p>Suitable questions</p><p>Independent work</p><p>Analyse results</p><p>Plan next steps</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-summative-assessment"><title>Short answer</title><p>I use topic tests and formal examinations to evaluate what students can demonstrate independently against the intended learning outcomes. I analyse patterns in their responses rather than relying solely on the overall mark, and use the findings to plan revision and subsequent teaching.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-summative-assessment"><title>Extended answer and example</title><p>I use topic tests and formal examinations to evaluate what students can demonstrate independently against the intended learning outcomes. I analyse patterns in their responses rather than relying solely on the overall mark, and use the findings to plan revision and subsequent teaching.</p><p>A mathematics test should sample both procedural fluency and understanding, with questions that require students to apply ideas in unfamiliar situations where appropriate. I review errors by topic and method so that the assessment informs the next stage of learning.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do you measure achievement? • How do you assess learning at the end of a topic? • What role do formal tests play?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-effective-feedback"><title>How do you provide effective feedback?</title>
-          <paragraphs xml:id="revision-cues-interview-effective-feedback"><title>Touchpoints</title><p>Evidence, specific next step, correction, recheck</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-effective-feedback"><p>Evidence of learning</p><p>Specific next step</p><p>Student correction</p><p>Check improvement</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-effective-feedback"><title>Short answer</title><p>My feedback is specific, timely and actionable. I identify what the student has understood and what needs improvement, give a manageable next step and provide an opportunity to act on the feedback.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-effective-feedback"><title>Extended answer and example</title><p>My feedback is specific, timely and actionable. I identify what the student has understood and what needs improvement, give a manageable next step and provide an opportunity to act on the feedback.</p><p>For example, if a student makes a sign error while solving an equation, I direct attention to the particular step rather than simply marking the answer incorrect. I ask the student to correct it, explain the correction and attempt a similar question independently.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>What does meaningful feedback look like? • How do you give constructive feedback? • How do you ensure students act on feedback?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-assessment-data"><title>How do you use assessment data to inform your teaching?</title>
-          <paragraphs xml:id="revision-cues-interview-assessment-data"><title>Touchpoints</title><p>Gather evidence, identify patterns, targeted response, reassess</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-assessment-data"><p>Gather evidence</p><p>Identify patterns</p><p>Targeted response</p><p>Reassess progress</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-assessment-data"><title>Short answer</title><p>I look beyond overall marks to identify patterns in students’ errors and gaps in understanding. I use those findings to adjust lesson planning, provide targeted support or challenge and check whether the intervention has improved learning.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-assessment-data"><title>Extended answer and example</title><p>I look beyond overall marks to identify patterns in students’ errors and gaps in understanding. I use those findings to adjust lesson planning, provide targeted support or challenge and check whether the intervention has improved learning.</p><p>For example, if several students can expand brackets but struggle with negative signs, I revisit the relevant number skills and distribution rather than reteaching the entire topic. A follow-up question tells me whether that targeted approach has worked.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do assessment results influence your planning? • How do you track progress? • How do you respond to underperformance?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-inclusive-assessment"><title>How do you make assessment fair and inclusive?</title>
-          <paragraphs xml:id="revision-cues-interview-inclusive-assessment"><title>Touchpoints</title><p>Learning goal, remove barriers, appropriate challenge, evidence</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-inclusive-assessment"><p>Clear learning goal</p><p>Remove barriers</p><p>Set suitable challenge</p><p>Gather varied evidence</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-inclusive-assessment"><title>Short answer</title><p>I assess the intended mathematical learning rather than unnecessary barriers arising from the layout, language or recording demands of a task. I use accessible resources, appropriate supports and varied levels of challenge while maintaining high expectations.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-inclusive-assessment"><title>Extended answer and example</title><p>I assess the intended mathematical learning rather than unnecessary barriers arising from the layout, language or recording demands of a task. I use accessible resources, appropriate supports and varied levels of challenge while maintaining high expectations.</p><p>For example, I can provide clear instructions, prepared diagrams and adequate working space, or allow an oral explanation where appropriate. I distinguish support during classroom learning from the conditions required for formal assessment and follow agreed accommodations.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do you differentiate assessment? • How do you assess students with additional educational needs? • How do you assess mixed-ability classes?</p></paragraphs>
           <p>See <xref ref="assessment-feedback"/>.</p>
         </section>
         <section xml:id="interview-self-peer-assessment"><title>How do you involve students in assessing their own learning?</title>
-          <paragraphs xml:id="revision-cues-interview-self-peer-assessment"><title>Touchpoints</title><p>Success criteria, compare, explain, identify gap, improve</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-self-peer-assessment"><p>Success criteria</p><p>Compare work</p><p>Explain judgement</p><p>Identify gaps</p><p>Improve work</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-self-peer-assessment"><title>Short answer</title><p>I help students understand the success criteria and use them to evaluate their own work and discuss solutions with peers. I ask them to identify where they struggled and what they need to do next, so that assessment develops independence rather than dependence on a mark.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-self-peer-assessment"><title>Extended answer and example</title><p>I help students understand the success criteria and use them to evaluate their own work and discuss solutions with peers. I ask them to identify where they struggled and what they need to do next, so that assessment develops independence rather than dependence on a mark.</p><p>In paired homework review, students can compare methods, identify the question they found most difficult and explain where they need help. I use their responses to guide the next teaching step, and students revisit the question to check their progress.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do you use peer assessment? • How do you develop student reflection? • How do students take ownership of their progress?</p></paragraphs>
@@ -742,15 +730,7 @@
         <introduction><p>Use the preceding chapters to develop concise spoken answers. Practise genuine examples using Situation, Task, Action, Result and Reflection (STAR/R).</p></introduction>
         <section xml:id="cm-interview-positive"><title>Creating a Positive Environment</title>
         <p><em>How do you create a positive environment for learning mathematics?</em></p>
-        <note xml:id="revision-cues-positive-maths-classroom">
-          <title>Keywords</title>
-          <p>Clear expectations</p>
-          <p>Predictable routines</p>
-          <p>Positive relationships</p>
-          <p>Purposeful engagement</p>
-          <p>Minimal downtime</p>
-          <p>Consistent follow-through</p>
-        </note>
+        <note xml:id="revision-cues-positive-maths-classroom"><p>Clear expectations</p><p>Predictable routines</p><p>Positive relationships</p><p>Purposeful engagement</p><p>Minimal downtime</p><p>Consistent follow-through</p></note>
         <paragraphs xml:id="revision-short-positive-maths-classroom"><title>Short answer</title>
           <p>I set clear expectations, establish predictable routines and build positive relationships. I plan lessons to sustain purposeful engagement and minimise downtime, with the next task ready. I follow through consistently so students feel safe to participate and learning can continue.</p>
         </paragraphs>
@@ -760,56 +740,56 @@
           <p>I respond to disruption calmly and consistently, following the school's expectations and protecting the dignity of the student. I recognise effort, make the next step manageable and keep the class engaged with purposeful mathematical work.</p>
         </paragraphs>
         </section>
-        <section xml:id="cm-interview-1"><title>How would you describe your classroom management style?</title>
-          <paragraphs xml:id="revision-short-cm-1"><title>Short answer</title><p>Calm, consistent and relational. I establish predictable routines, clear expectations and accessible learning, and respond proportionately to disruption.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-1"><title>Practice and reflection</title><p>Give a specific example of a routine, its impact and what you changed.</p></paragraphs>
+        <section xml:id="cm-interview-1"><title>How would you describe your classroom management style?</title><paragraphs xml:id="revision-cues-cm-1"><p>Clear expectations</p><p>Predictable routines</p><p>Positive relationships</p><p>Purposeful engagement</p><p>Consistent follow-through</p></paragraphs><paragraphs xml:id="revision-short-cm-1"><title>Short answer</title><p>Calm, consistent and relational. I establish predictable routines, clear expectations and accessible learning, and respond proportionately to disruption.</p></paragraphs><paragraphs xml:id="revision-long-cm-1"><title>Extended answer</title><p>I would describe my approach as calm, consistent and relational. From the outset I establish clear expectations and predictable routines, and I teach students how to begin, move between tasks and ask for help. High expectations work best when students also know that support is available and that mistakes are part of learning.</p><p>I plan accessible, purposeful work and keep transitions moving so students are not left waiting without a task. I use proximity, a quiet reminder or a brief check-in before escalating a concern. If a situation persists, I follow the school’s procedures and apply them fairly.</p><p>After an incident, I consider what happened, whether a barrier contributed and whether my response helped the student re-engage. I use that reflection to refine routines and support while protecting the learning and dignity of the whole class.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-2"><title>How do you prevent disruptive behaviour?</title>
-          <paragraphs xml:id="revision-short-cm-2"><title>Short answer</title><p>I teach routines explicitly, plan engaging and accessible tasks, use seating purposefully and reinforce positive behaviour.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-2"><title>Practice and reflection</title><p>Explain how you recognise barriers before disruption develops.</p></paragraphs>
+        <section xml:id="cm-interview-2"><title>How do you prevent disruptive behaviour?</title><paragraphs xml:id="revision-cues-cm-2"><p>Teach routines</p><p>Accessible tasks</p><p>Purposeful seating</p><p>Notice early barriers</p><p>Reinforce positive behaviour</p></paragraphs><paragraphs xml:id="revision-short-cm-2"><title>Short answer</title><p>I teach routines explicitly, plan engaging and accessible tasks, use seating purposefully and reinforce positive behaviour.</p></paragraphs><paragraphs xml:id="revision-long-cm-2"><title>Extended answer</title><p>I see prevention as part of lesson planning. I make the learning purpose clear, prepare resources in advance and give concise instructions so students know what to do first and what to do next. Predictable routines for entry, equipment, questions and transitions reduce uncertainty.</p><p>I choose seating and task structure to support the class in front of me. I vary explanation, modelling, discussion and independent practice, and prepare an appropriate scaffold or extension. I also watch for early signs that a student is stuck, disengaged or unsure how to begin.</p><p>If I notice a barrier, I respond early with a prompt, clarification or adjustment. I reinforce the behaviour that supports learning and keep the next task ready. This helps the class remain engaged and gives students a fair opportunity to succeed.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-3"><title>How do you deal with low-level disruption?</title>
-          <paragraphs xml:id="revision-short-cm-3"><title>Short answer</title><p>I start with a discreet cue or proximity, redirect to the task and give time to respond, preserving learning time and dignity.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-3"><title>Practice and reflection</title><p>Describe a real example and its outcome.</p></paragraphs>
+        <section xml:id="cm-interview-3"><title>How do you deal with low-level disruption?</title><paragraphs xml:id="revision-cues-cm-3"><p>Discreet cue</p><p>Move closer</p><p>Redirect calmly</p><p>Allow response time</p><p>Protect student dignity</p></paragraphs><paragraphs xml:id="revision-short-cm-3"><title>Short answer</title><p>I start with a discreet cue or proximity, redirect to the task and give time to respond, preserving learning time and dignity.</p></paragraphs><paragraphs xml:id="revision-long-cm-3"><title>Extended answer</title><p>I begin with the least intrusive response that is likely to work. I might pause, use eye contact or move closer while continuing the lesson. If needed, I give a brief, calm reminder that names the expected behaviour and redirects the student to the task.</p><p>I allow the student time to respond and avoid turning a small interruption into a public confrontation. If the behaviour continues, I check discreetly whether the student understands the task or needs support, then apply the school’s agreed response consistently.</p><p>My aim is to protect the dignity of the student and the learning of the group. I would reflect afterwards on whether the intervention worked and whether I need to adjust the task, seating or support for the next lesson.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-4"><title>When does low-level disruption become challenging behaviour?</title>
-          <paragraphs xml:id="revision-short-cm-4"><title>Short answer</title><p>I consider persistence, intensity, impact and safety. I respond proportionately, set clear boundaries and follow school procedures if it escalates.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-4"><title>Practice and reflection</title><p>Distinguish a repeated minor interruption from an immediate safety risk.</p></paragraphs>
+        <section xml:id="cm-interview-4"><title>When does low-level disruption become challenging behaviour?</title><paragraphs xml:id="revision-cues-cm-4"><p>Persistence</p><p>Intensity</p><p>Learning impact</p><p>Safety risk</p><p>Proportionate response</p></paragraphs><paragraphs xml:id="revision-short-cm-4"><title>Short answer</title><p>I consider persistence, intensity, impact and safety. I respond proportionately, set clear boundaries and follow school procedures if it escalates.</p></paragraphs><paragraphs xml:id="revision-long-cm-4"><title>Extended answer</title><p>I judge a situation by its persistence, intensity, impact on learning and any risk to safety. A brief interruption may call for a quiet reminder. Repeated behaviour that prevents learning needs a clearer boundary and a proportionate follow-through under the school’s code of behaviour.</p><p>If a student’s behaviour becomes threatening or unsafe, immediate safety takes priority. I use the school’s procedures, seek help from the appropriate staff and avoid actions that could escalate the situation. I maintain calm communication and keep other students safe.</p><p>I record and report relevant facts as required, then work with colleagues to plan the next steps. Where appropriate, I also support a restorative conversation and a safe return to learning.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-5"><title>Describe a time you managed challenging behaviour.</title>
-          <paragraphs xml:id="revision-short-cm-5"><title>Short answer</title><p>Use a genuine STAR/R example: explain the context, your responsibility, the steps you took, the result and what you learned.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-5"><title>Practice and reflection</title><p>Choose an authentic incident; do not invent an outcome.</p></paragraphs>
+        <section xml:id="cm-interview-5"><title>Describe a time you managed challenging behaviour.</title><paragraphs xml:id="revision-cues-cm-5"><p>Genuine incident</p><p>Your responsibility</p><p>Actions taken</p><p>Observed result</p><p>Learning reflection</p></paragraphs><paragraphs xml:id="revision-short-cm-5"><title>Short answer</title><p>Use a genuine STAR/R example: explain the context, your responsibility, the steps you took, the result and what you learned.</p></paragraphs><paragraphs xml:id="revision-long-cm-5"><title>Extended answer</title><p>I would prepare a genuine incident from my own practice rather than invent a story. I would set the context briefly, explain what I was responsible for and describe the actions I actually took, including how I tried to protect learning and dignity.</p><p>I would then state the result I observed, using concrete evidence where I have it, and be honest about any difficulty that remained. I would finish with what I learned and how it has influenced my practice since.</p><p>For preparation, I would map the example to Situation, Task, Action, Result and Reflection. I would keep student details anonymous and avoid claiming an outcome I did not observe.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-6"><title>How would you respond to serious or unsafe behaviour?</title>
-          <paragraphs xml:id="revision-short-cm-6"><title>Short answer</title><p>I prioritise safety, obtain assistance through school procedures, avoid escalating confrontation and record and report the incident factually.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-6"><title>Practice and reflection</title><p>Explain the follow-up and return to learning.</p></paragraphs>
+        <section xml:id="cm-interview-6"><title>How would you respond to serious or unsafe behaviour?</title><paragraphs xml:id="revision-cues-cm-6"><p>Immediate safety</p><p>Call for support</p><p>Calm response</p><p>Factual record</p><p>Return to learning</p></paragraphs><paragraphs xml:id="revision-short-cm-6"><title>Short answer</title><p>I prioritise safety, obtain assistance through school procedures, avoid escalating confrontation and record and report the incident factually.</p></paragraphs><paragraphs xml:id="revision-long-cm-6"><title>Extended answer</title><p>My first priority is the safety of the student and everyone nearby. I stay calm, follow the school’s procedures and call for assistance from the appropriate colleague. I use clear, non-threatening language and avoid crowding, arguing or making promises I cannot keep.</p><p>Once the immediate risk has passed, I follow the reporting and recording requirements and share information only through the appropriate school channels. I do not try to manage a serious incident alone or depart from the agreed response.</p><p>I then work with colleagues to plan how the student and class can return to learning safely. Any follow-up should be proportionate, consistent with policy and focused on support, accountability and preventing a recurrence.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-7"><title>How do you support students with additional needs when behaviour is challenging?</title>
-          <paragraphs xml:id="revision-short-cm-7"><title>Short answer</title><p>I consider individual triggers and barriers, use appropriate adjustments and support plans, and collaborate while keeping expectations clear.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-7"><title>Practice and reflection</title><p>Give an example of a specific adjustment and how you reviewed it.</p></paragraphs>
+        <section xml:id="cm-interview-7"><title>How do you support students with additional needs when behaviour is challenging?</title><paragraphs xml:id="revision-cues-cm-7"><p>Individual triggers</p><p>Remove barriers</p><p>Use agreed supports</p><p>Keep expectations clear</p><p>Review adjustments</p></paragraphs><paragraphs xml:id="revision-short-cm-7"><title>Short answer</title><p>I consider individual triggers and barriers, use appropriate adjustments and support plans, and collaborate while keeping expectations clear.</p></paragraphs><paragraphs xml:id="revision-long-cm-7"><title>Extended answer</title><p>I try to understand what is driving the behaviour before deciding how to respond. I consider the student’s support plan, communication needs, sensory or organisational barriers and whether the task is accessible. I keep expectations clear while making reasonable adjustments that help the student participate.</p><p>I use agreed strategies consistently and communicate with the relevant support staff and colleagues. A discreet prompt, a visual sequence, a chunked task or a planned movement break may help, depending on the student and the situation.</p><p>I observe whether the adjustment helps the student engage and review it with the support team. If it is not working, I seek advice and adapt the approach rather than assume that one strategy suits every learner.</p></paragraphs>
+          
+          
         </section>
-        <section xml:id="cm-interview-8"><title>How do you restore relationships after an incident?</title>
-          <paragraphs xml:id="revision-short-cm-8"><title>Short answer</title><p>When everyone is calm, I discuss what happened, its impact and what needs to change, then support the student's return to learning.</p></paragraphs>
-          <paragraphs xml:id="revision-cues-cm-8"><title>Practice and reflection</title><p>Explain accountability, repair and follow-through.</p></paragraphs>
+        <section xml:id="cm-interview-8"><title>How do you restore relationships after an incident?</title><paragraphs xml:id="revision-cues-cm-8"><p>Wait until calm</p><p>Name the impact</p><p>Agree repair</p><p>Restore relationships</p><p>Resume learning</p></paragraphs><paragraphs xml:id="revision-short-cm-8"><title>Short answer</title><p>When everyone is calm, I discuss what happened, its impact and what needs to change, then support the student's return to learning.</p></paragraphs><paragraphs xml:id="revision-long-cm-8"><title>Extended answer</title><p>I wait until the student and I are calm enough to talk. I describe what happened without labelling the student, listen to their perspective and explain the impact on others and on learning. I make space for the student to take responsibility without humiliating them.</p><p>We agree what needs to happen next, which may include repairing harm, practising a routine or making a plan to handle a similar situation differently. I apply any school follow-through consistently and make clear that the relationship can continue.</p><p>I check in afterwards and support the student’s return to learning. Restoring a relationship does not mean ignoring the behaviour; it means combining accountability with a clear path back into the class community.</p></paragraphs>
+          
+          
         </section>
       </chapter>
       <chapter xml:id="interview-management">
         <title>Classroom Culture and Management</title>
         <section xml:id="interview-culture"><title>Positive Classroom Culture</title>
         <p><em>How do you establish positive relationships, rapport and a classroom culture conducive to learning?</em></p>
-        <paragraphs xml:id="revision-cues-interview-culture"><title>Touchpoints</title>
-          <p>Door, names, care, routines, high expectations, variety, progress</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-culture"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-culture"><p>Welcome students</p><p>Learn names</p><p>Show care</p><p>Set clear routines</p><p>Maintain high expectations</p><p>Notice progress</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-culture"><title>Short answer</title>
+          <p>I build a respectful, predictable classroom through care, clear routines and high expectations. I learn students’ names, use varied teaching approaches and check progress so students feel safe to ask for help and learn from mistakes.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-culture"><title>Extended answer</title>
           <p>I establish a classroom culture based on care, mutual respect and high expectations. I greet students at the door every day, learn their names quickly and take a genuine interest in their progress. I establish clear routines and model the respect I expect in return. I provide variety through visual demonstrations, questioning, practical activities and structured collaborative learning. For example, I have used individual assessment graphs to discuss progress privately with students. Ultimately, I want students to feel valued and safe enough to ask questions, make mistakes and seek help.</p>
         </paragraphs>
         </section>
         <section xml:id="interview-behaviour"><title>Low-Level Disruption</title>
         <p><em>How do you manage disengagement and low-level disruptive behaviour?</em></p>
-        <paragraphs xml:id="revision-cues-interview-behaviour"><title>Touchpoints</title>
-          <p>Proactive, read the room, discreet intervention, support needs, consistent consequences, restore</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-behaviour"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-behaviour"><p>Preventive routines</p><p>Read the room</p><p>Discreet intervention</p><p>Understand support needs</p><p>Consistent consequences</p><p>Restore relationships</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-behaviour"><title>Short answer</title>
+          <p>I prevent difficulties through clear expectations, routines and positive relationships. I notice early signs and use discreet, proportionate support, then follow the school’s code if behaviour persists, protecting each student’s dignity and right to learn.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-behaviour"><title>Extended answer</title>
           <p>My approach is proactive rather than reactive. I establish clear expectations, consistent routines and positive relationships from the beginning. I read the room, identify disengagement early and use the least intrusive effective intervention: eye contact, proximity or a discreet reminder. For a student with ADHD who struggles to initiate a task, I may use a quiet prompt, chunking or a timer. I avoid unnecessary public confrontations while protecting every student’s right to learn. If behaviour persists, I follow the school’s code of behaviour consistently and proportionately, and work to restore the relationship.</p>
         </paragraphs>
         </section>
@@ -820,9 +800,7 @@
       <chapter xml:id="access-1">
         <title>ADHD</title>
         <p><em>How do you support a student with ADHD in mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-access-1"><title>Touchpoints</title>
-          <p>Clear steps, visible task, useful prompts, active participation, high expectations, check and adjust.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-access-1"><p>Clear steps</p><p>Visible task</p><p>Helpful prompts</p><p>Active participation</p><p>High expectations</p><p>Check and adjust</p></paragraphs>
         <paragraphs xml:id="revision-short-access-1"><title>Short answer</title>
           <p>I make the next task clear, break work into manageable steps and use discreet prompts, timers or seating adjustments as appropriate. I vary activities, monitor progress and redirect calmly, while keeping the mathematical challenge high.</p>
         </paragraphs>
@@ -835,9 +813,7 @@
       <chapter xml:id="access-4">
         <title>Dyscalculia</title>
         <p><em>How do you support a student with persistent difficulty in mathematics and number?</em></p>
-        <paragraphs xml:id="revision-cues-access-4"><title>Touchpoints</title>
-          <p>Make number visible, connect patterns, model and practise, revisit, use tools purposefully, check progress.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-access-4"><p>Visible number</p><p>Connect patterns</p><p>Model and practise</p><p>Revisit ideas</p><p>Purposeful tools</p><p>Check progress</p></paragraphs>
         <paragraphs xml:id="revision-short-access-4"><title>Short answer</title>
           <p>I make number relationships visible through dots, arrays, number lines and patterns. I model one step at a time, provide supported practice and revisit concepts regularly. I use tools and short checks of understanding to adapt support.</p>
         </paragraphs>
@@ -851,37 +827,37 @@
         <title>Accessibility and Inclusion</title>
         <section xml:id="interview-literacy"><title>Literacy Support</title>
         <p><em>How would you support a small group of second-year students with difficulties in reading, comprehension, spelling and writing?</em></p>
-        <paragraphs xml:id="revision-cues-interview-literacy"><title>Touchpoints</title>
-          <p>Identify, vocabulary, reading, spelling, writing, assessment, independence</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-literacy"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-literacy"><p>Teach vocabulary</p><p>Support reading</p><p>Practise spelling</p><p>Structure writing</p><p>Assess accessibly</p><p>Build independence</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-literacy"><title>Short answer</title>
+          <p>I identify students’ literacy needs, teach vocabulary explicitly and scaffold reading, spelling and writing. I use clear resources and appropriate audio or text-to-speech support, check progress against targets and maintain the mathematical challenge.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-literacy"><title>Extended answer</title>
           <p>I begin by identifying each student’s literacy needs using their support plan and assessment information. I explicitly teach vocabulary through word walls, word banks and retrieval activities. I model reading strategies, break texts into manageable sections and check comprehension through questioning and retelling. For spelling and writing, I use structured word practice, oral rehearsal and sentence starters. My resources use clear layouts and provide audiovisual or text-to-speech support where appropriate. I monitor progress against agreed targets. My aim is to remove unnecessary literacy barriers without lowering the intellectual challenge.</p>
         </paragraphs>
         </section>
         <section xml:id="interview-autism-anxiety"><title>Autism and Anxiety</title>
         <p><em>How would you support an academically capable autistic student who experiences anxiety in mainstream classes?</em></p>
-        <paragraphs xml:id="revision-cues-interview-autism-anxiety"><title>Touchpoints</title>
-          <p>Individual learner, predictable environment, transitions, regulation, supported participation, collaboration</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-autism-anxiety"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-autism-anxiety"><p>Know the learner</p><p>Predictable environment</p><p>Prepare transitions</p><p>Support regulation</p><p>Enable participation</p><p>Work collaboratively</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-autism-anxiety"><title>Short answer</title>
+          <p>I learn how the individual student experiences the classroom, then provide predictable routines, clear transition warnings and agreed regulation support. I work with the student and support team, offering ways to participate that build belonging and independence.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-autism-anxiety"><title>Extended answer</title>
           <p>Academic success does not necessarily mean a student is coping emotionally or socially. I begin by understanding the individual learner. I establish a calm, predictable classroom with consistent routines and positive relationships. I signpost transitions, for example by giving a two- or three-minute warning before changing activities. I work with the student and support team to identify sensory needs and helpful regulation strategies. I select learning partners carefully and offer alternative ways to participate when appropriate. Through collaboration with families and colleagues, I aim to develop belonging, confidence and independence.</p>
         </paragraphs>
         </section>
         <section xml:id="interview-dcd"><title>Dyspraxia and Organisation</title>
         <p><em>How would you support a student with DCD who struggles with organisation, handwriting and using a device?</em></p>
-        <paragraphs xml:id="revision-cues-interview-dcd"><title>Touchpoints</title>
-          <p>Organisation, checklist, reduce copying, make notes, assistive technology, independence</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-dcd"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-dcd"><p>Organise materials</p><p>Use checklists</p><p>Reduce copying</p><p>Provide notes</p><p>Teach assistive technology</p><p>Build independence</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-dcd"><title>Short answer</title>
+          <p>I reduce practical barriers through checklists, clear layouts and less copying, while teaching the use of assistive technology. I provide lesson materials when useful and maintain high expectations, aiming to build independence.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-dcd"><title>Extended answer</title>
           <p>I identify the practical barriers with the student. I would teach consistent organisational routines using checklists, labelled folders and a simple system for managing their schoolbag and locker. I design spacious worksheets with clear instructions and minimal copying. I tell students that they do not have to take notes; they have to make notes. Providing lesson materials afterwards allows them to concentrate on understanding. I also explicitly teach the use of assistive technology rather than assuming a device alone solves the problem. My aim is increasing independence while maintaining high expectations.</p>
         </paragraphs>
         </section>
         <section xml:id="interview-support-plan"><title>Student Support Plans</title>
         <p><em>How would you contribute to a Student Support Plan and Student Support File?</em></p>
-        <paragraphs xml:id="revision-cues-interview-support-plan"><title>Touchpoints</title>
-          <p>Strengths and needs, targets, implement, monitor, record, review, collaborate</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-support-plan"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-support-plan"><p>Strengths and needs</p><p>Set clear targets</p><p>Implement supports</p><p>Monitor progress</p><p>Record evidence</p><p>Review collaboratively</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-support-plan"><title>Short answer</title>
+          <p>I contribute to a living support plan by identifying strengths and needs, agreeing measurable targets, implementing adjustments and checking evidence. I record, review and collaborate with the student, family, subject teachers and support team.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-support-plan"><title>Extended answer</title>
           <p>I see the Student Support Plan as a living document that informs teaching. Working with the student, parents, subject teachers and SEN team, I contribute to identifying strengths, priority needs, measurable targets and suitable interventions. I implement the interventions and gather evidence through observation, questioning, quizzes and samples of work. I ask two questions: is the intervention being delivered, and is it making a difference? I record relevant evidence, contribute to reviews and recommend adjustments. For example, I have discussed different approaches to percentages with mathematics and business colleagues to reduce confusion.</p>
         </paragraphs>
           <p>See also <xref ref="interview-mixed-ability"/> for the related interview question.</p>
@@ -889,9 +865,7 @@
       
         <section xml:id="interview-sna-shared-support"><title>Supporting Students with Shared SNA Support</title>
         <p><em>How would you support inclusion when SNA support is shared or available for only part of the timetable?</em></p>
-        <paragraphs xml:id="revision-cues-interview-sna-shared-support"><title>Touchpoints</title>
-          <p>Student and plan, coordinate, plan across lessons, do not replace care support, record and raise gaps.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-interview-sna-shared-support"><p>Know the plan</p><p>Coordinate support</p><p>Plan across lessons</p><p>Preserve care provision</p><p>Record concerns</p><p>Raise unmet needs</p></paragraphs>
         <paragraphs xml:id="revision-short-interview-sna-shared-support"><title>Short answer</title>
           <p>I do not assume an SNA can be beside one student in every lesson, and I do not treat classroom adjustments as a substitute for required care support. I work with the student and support team, plan accessible routines and learning, communicate clearly about transitions, and raise unmet care needs through school procedures.</p>
         </paragraphs>
@@ -921,10 +895,10 @@
         <title>Safeguarding and Child Protection</title>
         <section xml:id="interview-safeguarding"><title>Child Protection</title>
         <p><em>How would you respond to a student who discloses a concern and asks you to keep it secret?</em></p>
-        <paragraphs xml:id="revision-cues-interview-safeguarding"><title>Touchpoints</title>
-          <p>Listen, reassure, no secrecy, record, DLP/DDLP, mandated duty, immediate safety</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-safeguarding"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-safeguarding"><p>Listen calmly</p><p>Reassure the student</p><p>Promise no secrecy</p><p>Record facts accurately</p><p>Report promptly</p><p>Meet mandated duties</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-safeguarding"><title>Short answer</title>
+          <p>I listen calmly, reassure the student and explain I cannot promise secrecy. I record their words accurately and report promptly to the DLP or Deputy DLP, meeting my individual mandated duty where the threshold is met and seeking urgent help if safety is at risk.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-safeguarding"><title>Extended answer</title>
           <p>My first priority is the safety and welfare of the child. I listen calmly, reassure the student and explain in child-friendly language that I cannot promise secrecy. I listen without leading questions or attempting to investigate. I make an accurate, dated record, using the student’s own words as far as possible, and report without delay to the DLP or Deputy DLP. As a mandated person, I also have an individual statutory duty to report to Tusla where the threshold is met. In an emergency, I seek immediate assistance from Tusla or An Garda Síochána as appropriate.</p>
         </paragraphs>
           <p><url href="https://www.gov.ie/en/department-of-education/policy-information/child-protection-procedures-in-schools/">Department of Education and Youth: current child protection procedures</url></p>
@@ -936,9 +910,7 @@
       <chapter xml:id="domain-6-2">
         <title>Managing a Difference of Opinion in a Subject Department</title>
         <p><em>How would you manage a difference of opinion with a colleague in your subject department?</em></p>
-        <paragraphs xml:id="revision-cues-domain-6-2"><title>Touchpoints</title>
-          <p>Timing, Trust, Evidence, Listen, Agree, Review</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-domain-6-2"><p>Choose the timing</p><p>Build trust</p><p>Use evidence</p><p>Listen carefully</p><p>Agree next steps</p><p>Review together</p></paragraphs>
         <paragraphs xml:id="revision-short-domain-6-2"><title>Short answer</title>
           <p>I would choose an appropriate private moment, listen carefully and explain my perspective calmly and fairly. I would look for a constructive solution, keeping students’ learning at the centre and preserving our professional relationship.</p>
         </paragraphs>
@@ -955,19 +927,17 @@
         <title>Professional Responsibilities</title>
         <section xml:id="interview-data-security"><title>Daily Data Protection</title>
         <p><em>How do you keep students’ personal information secure in everyday teaching?</em></p>
-        <paragraphs xml:id="revision-cues-interview-data-security"><title>Touchpoints</title>
-          <p>Screen, storage, approved systems, minimum necessary, AI, report</p>
-        </paragraphs>
-        <paragraphs xml:id="revision-short-interview-data-security"><title>Answer</title>
+        <paragraphs xml:id="revision-cues-interview-data-security"><p>Approved systems</p><p>Lock screens</p><p>Check projection</p><p>Share sparingly</p><p>No identifiable profiles</p><p>Report suspected breaches</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-data-security"><title>Short answer</title>
+          <p>I use approved school systems, lock my screen and check what is visible before projecting. I share only necessary information, keep names and identifying pupil profiles out of public or unapproved AI tools, and report suspected breaches promptly.</p>
+        </paragraphs><paragraphs xml:id="revision-long-interview-data-security"><title>Extended answer</title>
           <p>Data protection is part of my duty of care. I lock my computer whenever I step away, close confidential tabs before projecting and keep the visualiser off when it is not needed. I use school-approved systems for storing and sharing student information, and restrict access to authorised people who need it. Because I develop websites and AI-assisted teaching resources, I keep identifiable student information out of public resources and unapproved AI tools. I follow school procedures and report suspected data breaches promptly.</p>
         </paragraphs>
           <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: toolkit for schools</url></p>
         </section>
         <section xml:id="interview-policy-practice"><title>Using School Policies</title>
         <p><em>How would you make sure your practice follows a school’s policies and procedures?</em></p>
-        <paragraphs xml:id="revision-cues-interview-policy-practice"><title>Touchpoints</title>
-          <p>Read the current version, know who to contact, follow the procedure, record accurately, review updates.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-interview-policy-practice"><p>Read current policies</p><p>Know reporting contacts</p><p>Follow procedures</p><p>Record accurately</p><p>Review updates</p></paragraphs>
         <paragraphs xml:id="revision-short-interview-policy-practice"><title>Short answer</title>
           <p>I read the school’s current policies, understand the reporting routes relevant to my role and follow them consistently. I keep accurate, secure records and ask the appropriate lead or principal if a situation is unclear. I treat policies as part of daily professional practice, not just documents to read for an interview.</p>
         </paragraphs>
@@ -981,9 +951,7 @@
         <title>Reflecting on and Developing My Practice</title>
         <p>For the interview question and answer on evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you continue to develop as a mathematics teacher?</em></p>
-        <paragraphs xml:id="revision-cues-reflective-practice"><title>Touchpoints</title>
-          <p>Observe learning, identify a need, refine teaching or resources, seek feedback, review the effect.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-reflective-practice"><p>Observe learning</p><p>Identify a need</p><p>Refine teaching</p><p>Seek feedback</p><p>Review the effect</p></paragraphs>
         <paragraphs xml:id="revision-short-reflective-practice"><title>Short answer</title>
           <p>I reflect on evidence of students’ learning, identify what needs improvement and adapt my teaching and resources. I learn from colleagues and professional development, then review whether the changes improve understanding.</p>
         </paragraphs>
@@ -996,7 +964,7 @@
       <chapter xml:id="professional-evaluation">
         <title>Evaluating My Teaching</title>
         <section xml:id="interview-teaching-self-evaluation"><title>How do you assess the effectiveness of your own teaching?</title>
-          <paragraphs xml:id="revision-cues-interview-teaching-self-evaluation"><title>Touchpoints</title><p>Evidence, reflection, adaptation, reassessment</p></paragraphs>
+          <paragraphs xml:id="revision-cues-interview-teaching-self-evaluation"><p>Gather evidence</p><p>Reflect honestly</p><p>Adapt teaching</p><p>Reassess learning</p></paragraphs>
           <paragraphs xml:id="revision-short-interview-teaching-self-evaluation"><title>Short answer</title><p>I evaluate my teaching primarily through evidence of student learning. If students continue to struggle with a particular concept, I reflect on my explanations, representations, scaffolding and pacing, adapt my approach and then reassess their understanding.</p></paragraphs>
           <paragraphs xml:id="revision-long-interview-teaching-self-evaluation"><title>Extended answer and example</title><p>I evaluate my teaching primarily through evidence of student learning. If students continue to struggle with a particular concept, I reflect on my explanations, representations, scaffolding and pacing, adapt my approach and then reassess their understanding.</p><p>For example, if students can imitate a worked example but cannot solve a similar equation independently, I consider whether I removed the scaffolding too quickly or failed to make the reasoning clear. I adjust the explanation and give a fresh task to see whether understanding has improved. I also draw on student feedback and professional dialogue with colleagues.</p></paragraphs>
           <paragraphs><title>Question variants</title><p>How do you know your teaching is effective? • How do you evaluate your lessons? • How do you reflect on and improve your teaching?</p></paragraphs>
@@ -1009,9 +977,7 @@
       <chapter xml:id="etb">
         <title>ETB Ethos and Core Values</title>
         <p><em>How does your teaching practice reflect the ethos of ETB schools?</em></p>
-        <paragraphs xml:id="revision-cues-etb"><title>Touchpoints</title>
-          <p>Learning first, Safe to learn, Respect and expectations, Access for all, Working together, Values in daily practice.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-etb"><p>Student learning</p><p>Safe to learn</p><p>Respectful expectations</p><p>Equal access</p><p>Work together</p><p>Live the values</p></paragraphs>
         <paragraphs xml:id="revision-short-etb"><title>Short answer</title>
           <p>My teaching reflects the ETB ethos by putting students’ learning first. I establish a safe, respectful classroom with high expectations, make learning accessible through clear explanations and scaffolding, and work with colleagues, families and the wider school community.</p>
         </paragraphs>
@@ -1026,9 +992,8 @@
       <chapter xml:id="school-contribution">
         <title>Contributing to the School Community</title>
         <p><em>How would you contribute to the wider life of a school?</em></p>
-        <paragraphs xml:id="revision-cues-school-contribution"><title>Touchpoints</title>
-          <p>Rugby, Underage blitzes, STEM competition, Research labs, Parents, Industry, Mutual benefit.</p>
-        </paragraphs>
+        
+        <paragraphs xml:id="revision-cues-school-contribution"><p>Sport and belonging</p><p>STEM and agency</p><p>Research and relevance</p><p>Family career conversations</p><p>Reciprocal industry links</p></paragraphs>
         <paragraphs xml:id="revision-short-school-contribution"><title>Short answer</title>
           <p>In the past, I have coached rugby, brought underage teams to blitzes and entered students in the BT STEM competition. Sport builds teamwork and belonging, while STEM projects develop curiosity, independent research and problem-solving. I would also like to strengthen links with universities and industry, bringing students and their parents into research laboratories to see where their learning can lead.</p>
         </paragraphs>
@@ -1037,17 +1002,13 @@
           <p>STEM competitions give students ownership of a project, encouraging them to investigate questions, solve problems and communicate their findings. I would like to extend this by connecting schools with universities, research laboratories and industry, particularly through Transition Year. Bringing students and their parents into a research laboratory can make career pathways more tangible and show families how mathematics and science are used beyond school.</p>
           <p>These relationships should work both ways. Students benefit from authentic learning and exposure to careers; universities and businesses benefit from engaging with young people, explaining their work and developing future talent. Within the school, I would also share resources, collaborate with colleagues and support activities aligned with its ethos and students' needs, following agreed procedures and respecting confidentiality.</p>
         </paragraphs>
-        <paragraphs><title>Touchpoints</title>
-          <p>Sport: teamwork and belonging. STEM: inquiry and agency. Research visits: aspiration and relevance. Parents: informed career conversations. Industry: reciprocal partnerships.</p>
-          <p>See <xref ref="education-industry-partnerships"/>.</p>
-        </paragraphs>
+        
+        <p>Related: <xref ref="education-industry-partnerships"/>.</p>
       </chapter>
       <chapter xml:id="education-industry-partnerships">
         <title>Education, Industry and Third-Level Partnerships</title>
         <p><em>How would you develop meaningful links between the school, universities and industry?</em></p>
-        <paragraphs xml:id="revision-cues-education-industry-partnerships"><title>Touchpoints</title>
-          <p>Curriculum, Real applications, Research laboratories, Parents, TY projects, Two-way benefit, Evaluate.</p>
-        </paragraphs>
+        <paragraphs xml:id="revision-cues-education-industry-partnerships"><p>Curriculum links</p><p>Real applications</p><p>Research partnerships</p><p>Family involvement</p><p>TY projects</p><p>Shared benefit</p></paragraphs>
         <paragraphs><title>Why partnerships matter</title>
           <p>Connecting education to industry and third-level research helps students understand why they are learning mathematics and science, discover unfamiliar careers and develop aspirations. Including parents in research laboratory visits can support informed conversations at home about subject choices and future pathways.</p>
           <p>The relationship is reciprocal: schools gain authentic learning experiences and expertise; researchers and employers gain opportunities to communicate their work, engage with young people and understand how schools prepare future learners and employees.</p>
