@@ -834,9 +834,9 @@
       <chapter xml:id="access-1">
         <title>ADHD</title>
         <p><em>How do you support a student with ADHD in mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-access-1"><p>Clear steps</p><p>Visible task</p><p>Helpful prompts</p><p>Active participation</p><p>High expectations</p><p>Check and adjust</p></paragraphs>
+        <paragraphs xml:id="revision-cues-access-1"><p xml:id="adhd-cue-steps">Clear steps</p><p xml:id="adhd-cue-tasks">Visible tasks</p><p xml:id="adhd-cue-check">Check for</p><p xml:id="adhd-cue-access">Access</p><p xml:id="adhd-cue-progress">Progress</p></paragraphs>
         <paragraphs xml:id="revision-short-access-1"><title>Short answer</title>
-          <p>I make the next task clear, break work into manageable steps and use discreet prompts, timers or seating adjustments as appropriate. I vary activities, monitor progress and redirect calmly, while keeping the mathematical challenge high.</p>
+          <p>I make the next task clear, break work into manageable steps and use discreet prompts, timers or seating adjustments as appropriate. I vary activities and check both that the student can get started and that they’re making progress. I redirect calmly and keep the mathematical challenge high.</p>
         </paragraphs>
         <paragraphs xml:id="revision-long-access-1"><title>Extended answer</title>
           <p>I break maths work into clear, manageable steps and make the next task visible. A suitable seat, brief timer prompts and discreet reminders can help a student stay on track without drawing attention to them.</p>
