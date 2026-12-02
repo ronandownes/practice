@@ -8,7 +8,8 @@ const links=[
 ['Well Connected Official Formula Tables','https://ronandownes.github.io/ft/'],
 ['Well Connected Formulas (Extending Our Learning)','https://ronandownes.github.io/formulas/'],
 ['Well Connected YouTube Channel (Ronan Downes)','https://www.youtube.com/@ronandownes3699'],
-['Well Connected Teacher Practice','https://ronandownes.github.io/practice/'],
+['Teacher Practice — Landing page','https://ronandownes.github.io/practice/'],
+['Teacher Practice — Open book','https://ronandownes.github.io/practice/book.html'],
 ['Well Connected LinkedIn (Ronan Downes)','https://www.linkedin.com/in/ronandownes/'],
 ['Desmos','https://www.desmos.com/calculator']
 ];
@@ -27,9 +28,9 @@ const style=document.createElement('style');style.textContent=`
 const details=document.createElement('details');details.className='wc-resources';
 const summary=document.createElement('summary');summary.setAttribute('aria-label','Well Connected resources');summary.title='Well Connected resources';summary.innerHTML=svg;
 const nav=document.createElement('nav');nav.setAttribute('aria-label','Well Connected resources');
-for(const [label,href] of links){const a=document.createElement('a');a.textContent=label;a.href=href;if(href===location.origin+'/practice/')a.setAttribute('aria-current','page');nav.append(a)}
+for(const [label,href] of links){const a=document.createElement('a');a.textContent=label;a.href=href;if(new URL(href).href===location.href.split('#')[0])a.setAttribute('aria-current','page');nav.append(a)}
 details.append(summary,nav);
-const banner=document.querySelector('.ptx-masthead .ptx-banner, .ptx-masthead .banner, .ptx-banner, .ptx-masthead, header');
+const banner=document.querySelector('.wc-landing-brand, .ptx-masthead .ptx-banner, .ptx-masthead .banner, .ptx-banner, .ptx-masthead, header');
 if(banner){banner.prepend(details)}else{document.body.prepend(details)}
 document.addEventListener('click',e=>{if(!details.contains(e.target))details.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){details.open=false;summary.focus()}});
