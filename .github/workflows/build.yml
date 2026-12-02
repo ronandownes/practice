@@ -24,6 +24,7 @@ jobs:
       - name: Install Well Connected navigation
         run: |
           cp assets/wc-navigation.js output/html/wc-navigation.js
+          cp assets/book-editor.html output/html/book-editor.html
           cp external/images/well-connected-teacher-practice-cover.png output/html/well-connected-teacher-practice-cover.png
           test -s output/html/well-connected-teacher-practice-cover.png
           python - <<'PY'
@@ -67,6 +68,27 @@ jobs:
           out = Path('output/html')
           assert (out/'practice.html').is_file(), 'Missing stable book contents'
           (out/'book.html').write_text((out/'practice.html').read_text(encoding='utf-8'), encoding='utf-8')
+          import xml.etree.ElementTree as ET
+          tree = ET.parse('source/main.ptx')
+          xml_id = '{http://www.w3.org/XML/1998/namespace}id'
+          for chapter in tree.getroot().iter('chapter'):
+              chapter_id = chapter.get(xml_id)
+              if not chapter_id:
+                  continue
+              for section in chapter.iter('section'):
+                  section_id = section.get(xml_id)
+                  if not section_id:
+                      continue
+                  alias = out / f'{section_id}.html'
+                  if alias.exists():
+                      continue
+                  target = f'{chapter_id}.html#{section_id}'
+                  page = ('<!doctype html><html lang="en-IE"><head><meta charset="utf-8">'
+                          f'<meta http-equiv="refresh" content="0;url={target}">'
+                          f'<title>Moved section</title></head><body>'
+                          f'<p>This section has moved. <a href="{target}">Open it here</a>.</p>'
+                          f'<script>location.replace("{target}")</script></body></html>')
+                  alias.write_text(page, encoding='utf-8')
           for page in out.glob('*.html'):
               html = page.read_text(encoding='utf-8')
               html = re.sub(r'(href=["\'])(?:\./)?index\.html(?=[#?"\'])',r'\1book.html',html)
@@ -83,14 +105,21 @@ jobs:
           test -s output/html/index.html
           test -s output/html/book.html
           grep -q 'Open book' output/html/index.html
-          test -s output/html/etb.html
-          grep -q 'revision-short-etb' output/html/etb.html
-          grep -q 'revision-long-etb' output/html/etb.html
-          grep -q 'revision-cues-etb' output/html/etb.html
-          test -s output/html/interview-pedagogy.html
-          test -s output/html/interview-management.html
-          test -s output/html/question-bank-1.html
-          grep -q 'bank-1-q1' output/html/question-bank-1.html
+          test -s output/html/about-me.html
+          grep -q 'Early teaching' output/html/about-me.html
+          test -s output/html/domain-6.html
+          grep -q 'revision-short-etb' output/html/domain-6.html
+          grep -q 'revision-long-etb' output/html/domain-6.html
+          grep -q 'revision-cues-etb' output/html/domain-6.html
+          test -s output/html/domain-2.html
+          test -s output/html/domain-4.html
+          test -s output/html/question-banks-1-2.html
+          test -s output/html/question-banks-3-4.html
+          grep -q 'bank-1-q1' output/html/question-banks-1-2.html
+          test -s output/html/question-index.html
+          test -s output/html/book-editor.html
+          grep -q 'question-banks-1-2.html#question-bank-1' output/html/question-bank-1.html
+          grep -q 'domain-6.html#etb' output/html/etb.html
           test -s output/html/interview-preparation.html
           test -s output/html/start-here.html
           ! grep -Rqi 'wc-print-answer' output/html
