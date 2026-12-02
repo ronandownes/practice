@@ -710,13 +710,12 @@
         <title>Professional Responsibilities</title>
         <section xml:id="interview-data-security"><title>Daily Data Protection</title>
         <p><em>How do you keep students’ personal information secure in everyday teaching?</em></p>
-        <paragraphs xml:id="revision-cues-interview-data-security"><p>Approved systems</p><p>Lock screens</p><p>Check projection</p><p>Share sparingly</p><p>No identifiable profiles</p><p>Report suspected breaches</p></paragraphs>
-        <paragraphs xml:id="revision-short-interview-data-security"><title>Short answer</title>
-          <p>I use approved school systems, lock my screen and check what is visible before projecting. I share only necessary information, keep names and identifying pupil profiles out of public or unapproved AI tools, and report suspected breaches promptly.</p>
-        </paragraphs><paragraphs xml:id="revision-long-interview-data-security"><title>Extended answer</title>
-          <p>Data protection is part of my duty of care. I lock my computer whenever I step away, close confidential tabs before projecting and keep the visualiser off when it is not needed. I use school-approved systems for storing and sharing student information, and restrict access to authorised people who need it. Because I develop websites and AI-assisted teaching resources, I keep identifiable student information out of public resources and unapproved AI tools. I follow school procedures and report suspected data breaches promptly.</p>
+        <paragraphs xml:id="revision-cues-interview-data-security"><p>Duty of care</p><p>CAT4 and learning needs</p><p>Approved systems</p><p>Blank the projector</p><p>Need-to-know sharing</p><p>Privacy and dignity</p><p>Report suspected breaches</p></paragraphs>
+        <paragraphs xml:id="revision-short-interview-data-security"><title>My answer</title>
+          <p>Data protection is part of my duty of care. To plan my teaching, I may need to see a student’s CAT4 results, previous assessments, transition information or details of a diagnosis. I use approved school systems, keep those records secure and share relevant information only with colleagues who need it to support the student.</p>
+          <p>I’m particularly careful before projecting my screen. Even a star beside a student’s name might make him ask, “Why is that there?” in front of the class. I blank the projector before opening records and check what’s visible before showing my screen again. I also keep identifiable student information out of public resources and unapproved AI tools. These are small, deliberate habits that protect a student’s privacy and dignity. If I suspect a breach, I report it through the school’s procedure.</p>
         </paragraphs>
-          <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: toolkit for schools</url></p>
+        <p><url href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Data Protection Commission: toolkit for schools</url></p>
         </section>
         <section xml:id="interview-policy-practice"><title>Using School Policies</title>
         <p><em>How would you make sure your practice follows a school’s policies and procedures?</em></p>
