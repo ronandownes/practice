@@ -102,3 +102,17 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 
 (()=>{const run=()=>{for(const el of document.querySelectorAll('.paragraphs > .heading, .paragraphs > header .heading, section.paragraphs > h5, section.paragraphs > h6, [id^="revision-short-"] > .heading, [id^="revision-long-"] > .heading')){if(/^(short answer|extended answer(?: and example)?)$/i.test(el.textContent.trim()))el.style.display='none'}const css=document.createElement('style');css.textContent='.wc-domain-band[aria-current="page"],.wc-domain-band.active{background:var(--wc-band)!important;color:#25313c!important}.wc-domain-band-row{color:#25313c!important}';document.head.append(css)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
+
+/* Interview revision cards: calm, print-friendly, accessible. */
+(()=>{const css=document.createElement('style');css.textContent=`
+.wc-touchpoints,.wc-short-answer{margin:1rem 0!important;padding:.8rem 1rem!important;border-radius:6px;border:1px solid #dfe5e8!important;color:#26333b!important;line-height:1.55}
+.wc-touchpoints{background:#f4f6f7!important}
+.wc-short-answer{background:#f0f5ef!important;border-color:#dbe5d8!important}
+.wc-touchpoints .heading,.wc-touchpoints .title{font-size:.9em!important;font-weight:600!important;color:#52606b!important}
+.wc-answer-heading-hidden{display:none!important}
+@media print{.wc-touchpoints,.wc-short-answer{background:transparent!important;border:1px solid #d4d4d4!important;break-inside:avoid}}
+`;document.head.append(css);
+function paint(){for(const el of document.querySelectorAll('[id^="revision-cues-"],[id^="revision-short-"],[id^="revision-long-"]')){if(el.id.startsWith('revision-cues-'))el.classList.add('wc-touchpoints');if(el.id.startsWith('revision-short-'))el.classList.add('wc-short-answer');if(!el.id.startsWith('revision-cues-'))for(const h of el.querySelectorAll(':scope > .heading,:scope > header > .heading,:scope > h5,:scope > h6'))if(/^(short answer|extended answer(?: and example)?)\.?$/i.test(h.textContent.trim()))h.classList.add('wc-answer-heading-hidden')}
+for(const h of document.querySelectorAll('.paragraphs > .heading,.paragraphs > header > .heading,.paragraphs > h5,.paragraphs > h6')){const t=h.textContent.trim().replace(/\.$/,'');const p=h.closest('.paragraphs')||h.parentElement;if(/^(retrieval cues|touchpoints)$/i.test(t))p.classList.add('wc-touchpoints');if(/^short answer$/i.test(t)){p.classList.add('wc-short-answer');h.classList.add('wc-answer-heading-hidden')}if(/^extended answer(?: and example)?$/i.test(t))h.classList.add('wc-answer-heading-hidden')}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',paint,{once:true});else paint();
+})();
