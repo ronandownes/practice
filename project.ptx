@@ -2,6 +2,6 @@
 <project ptx-version="2">
   <targets>
     <target name="html" format="html"/>
-    <target name="print" format="pdf" output-filename="well-connected-teacher-practice.pdf" deploy-dir="downloads"/>
+    <target name="print" format="pdf" publication="print.ptx" output-filename="well-connected-teacher-practice.pdf" deploy-dir="downloads"/>
   </targets>
 </project>

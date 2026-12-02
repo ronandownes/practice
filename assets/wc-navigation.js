@@ -124,8 +124,5 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .wc-touchpoints .heading,.wc-touchpoints .title{font-weight:600!important;font-size:.92em!important}
 .wc-answer-heading-hidden{display:none!important}
 `;document.head.append(css);
-const start=document.getElementById('start-here');const page=location.pathname.split('/').pop();
-const main=document.querySelector('main, .ptx-content');
-if((start||page===''||page==='index.html'||page==='start-here.html')&&(start||main)&&!document.querySelector('.wc-front-cover')){const f=document.createElement('figure');f.className='wc-front-cover';const img=document.createElement('img');img.src='well-connected-teacher-practice-cover.png';img.alt='Well Connected Teacher Practice book cover';f.append(img);(start||main).prepend(f)}
 for(const el of document.querySelectorAll('h1,h2,h3,h4,h5,h6,.heading,.heading .title,.paragraphs .title')){const t=el.textContent.trim().replace(/\.$/,'');if(/^short answer$|^extended answer(?: and example)?$/i.test(t)){const holder=el.closest('[id^="revision-short-"],[id^="revision-long-"],.paragraphs');if(holder){if(/^short answer$/i.test(t))holder.classList.add('wc-short-answer');(el.closest('.heading')||el).classList.add('wc-answer-heading-hidden')}}if(/^touchpoints$|^retrieval cues$/i.test(t)){const holder=el.closest('[id^="revision-cues-"],.paragraphs');if(holder)holder.classList.add('wc-touchpoints');if(/^retrieval cues$/i.test(t))el.textContent='Touchpoints'}}
 };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
