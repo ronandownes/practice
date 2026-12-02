@@ -1,6 +1,6 @@
-# Briefly walk us through your CV
+# About Me
 
-**Placement:** Preface → About the Author (interview answer; no separate chapter)
+**Placement:** Immediately after Preface, before Contents (front matter; no separate chapter)
 
 ## Keywords
 
@@ -12,7 +12,7 @@ Student learning
 
 ## Answer
 
-Certainly. I began my career teaching Maths and Science in the 1990s before moving into telecommunications engineering and subsequently self-employment.
+I began my career teaching Maths and Science in the 1990s before moving into telecommunications engineering and subsequently self-employment.
 
 I returned to teaching in 2017, and since then I've taught across a wide range of schools and programmes, including Junior Cycle, TY, Leaving Cert and LCA. I've worked with students of widely varying abilities and educational needs.
 
