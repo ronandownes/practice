@@ -138,6 +138,25 @@ css.textContent=`
 .wc-touchpoints .para+.para,.wc-short-answer .para+.para,.wc-short-answer p+p{margin-top:.65em!important}
 .wc-touchpoints .heading .title{display:inline!important;background:transparent!important;border:0!important;padding:0!important}
 .wc-answer-heading-hidden{display:none!important}
+#revision-cues-access-1.wc-touchpoints{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));
+ grid-template-areas:"steps tasks" "check check" "access progress";
+ gap:.65rem clamp(.5rem,5vw,3rem);justify-items:center;align-items:center;
+ max-width:32rem;margin-inline:auto!important;padding:1rem!important;
+}
+#adhd-cue-steps{grid-area:steps}
+#adhd-cue-tasks{grid-area:tasks}
+#adhd-cue-check{grid-area:check;text-align:center;font-weight:650}
+#adhd-cue-access{grid-area:access}
+#adhd-cue-progress{grid-area:progress}
+#revision-cues-access-1 :is(#adhd-cue-steps,#adhd-cue-tasks,#adhd-cue-access,#adhd-cue-progress){
+ box-sizing:border-box!important;display:grid!important;place-items:center;
+ width:min(100%,7.5rem);aspect-ratio:1;border-radius:50%;
+ border:1px solid #b9c9d4!important;background:#fff!important;
+ text-align:center;font-size:clamp(.85rem,2.4vw,1.05rem);font-weight:650;
+ padding:.35rem!important;margin:0!important;
+}
+
 @media print{.wc-touchpoints,.wc-short-answer{background:transparent!important;border:1px solid #d4d4d4!important;break-inside:avoid}}
 `;
 document.head.append(css);
