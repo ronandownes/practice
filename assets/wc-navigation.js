@@ -116,3 +116,16 @@ function paint(){for(const el of document.querySelectorAll('[id^="revision-cues-
 for(const h of document.querySelectorAll('.paragraphs > .heading,.paragraphs > header > .heading,.paragraphs > h5,.paragraphs > h6')){const t=h.textContent.trim().replace(/\.$/,'');const p=h.closest('.paragraphs')||h.parentElement;if(/^(retrieval cues|touchpoints)$/i.test(t))p.classList.add('wc-touchpoints');if(/^short answer$/i.test(t)){p.classList.add('wc-short-answer');h.classList.add('wc-answer-heading-hidden')}if(/^extended answer(?: and example)?$/i.test(t))h.classList.add('wc-answer-heading-hidden')}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',paint,{once:true});else paint();
 })();
+
+/* Front cover and consistent answer environments */
+(()=>{const run=()=>{const css=document.createElement('style');css.textContent=`
+.wc-front-cover{margin:0 auto 1.5rem!important;text-align:center;max-width:390px}
+.wc-front-cover img{display:block;width:100%;height:auto;border-radius:4px;margin:auto}
+.wc-touchpoints .heading,.wc-touchpoints .title{font-weight:600!important;font-size:.92em!important}
+.wc-answer-heading-hidden{display:none!important}
+`;document.head.append(css);
+const start=document.getElementById('start-here');const page=location.pathname.split('/').pop();
+const main=document.querySelector('main, .ptx-content');
+if((start||page===''||page==='index.html'||page==='start-here.html')&&(start||main)&&!document.querySelector('.wc-front-cover')){const f=document.createElement('figure');f.className='wc-front-cover';const img=document.createElement('img');img.src='well-connected-teacher-practice-cover.png';img.alt='Well Connected Teacher Practice book cover';f.append(img);(start||main).prepend(f)}
+for(const el of document.querySelectorAll('h1,h2,h3,h4,h5,h6,.heading,.heading .title,.paragraphs .title')){const t=el.textContent.trim().replace(/\.$/,'');if(/^short answer$|^extended answer(?: and example)?$/i.test(t)){const holder=el.closest('[id^="revision-short-"],[id^="revision-long-"],.paragraphs');if(holder){if(/^short answer$/i.test(t))holder.classList.add('wc-short-answer');(el.closest('.heading')||el).classList.add('wc-answer-heading-hidden')}}if(/^touchpoints$|^retrieval cues$/i.test(t)){const holder=el.closest('[id^="revision-cues-"],.paragraphs');if(holder)holder.classList.add('wc-touchpoints');if(/^retrieval cues$/i.test(t))el.textContent='Touchpoints'}}
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();

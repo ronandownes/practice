@@ -6,7 +6,7 @@
       <titlepage><author><personname>Ronan Downes</personname></author></titlepage>
       <preface xml:id="start-here">
         <title>Interview Answer Practice</title>
-        <p>This site is for preparing spoken answers for post-primary teaching interviews. Use the retrieval cues to practise a single concise spoken answer. The nine core interview questions each have one answer; some other topics retain alternative versions for reference. Examples are grounded in my own teaching experience.</p>
+        <p>This site is for preparing spoken answers for post-primary teaching interviews. Use the touchpoints to practise a single concise spoken answer. The nine core interview questions each have one answer; some other topics retain alternative versions for reference. Examples are grounded in my own teaching experience.</p>
         <p>Start with the four numbered question banks below, then prepare for the school and practise the ten interview domains.</p>
         <ul><li><p><xref ref="question-bank-1" text="title"/></p></li><li><p><xref ref="question-bank-2" text="title"/></p></li><li><p><xref ref="question-bank-3" text="title"/></p></li><li><p><xref ref="question-bank-4" text="title"/></p></li></ul>
         <p><xref ref="knowing-the-school" text="title"/></p><p><xref ref="deis-student-support" text="title"/></p><p><xref ref="question-index" text="title"/></p>
@@ -284,12 +284,19 @@
         </ol>
       
 </paragraphs></preface>
-      <preface xml:id="knowing-the-school"><title>Knowing the School — Context, Ethos, DEIS and Student Support</title>
-        <p><em>What do you know about our school, and why do you want to teach here?</em></p>
-        <paragraphs><title>Retrieval cues</title><p>Ethos, context, student needs, school priorities, relevant experience, contribution.</p></paragraphs>
-        <paragraphs><title>School-specific preparation</title><p>Research the school’s patronage, ethos, mission, enrolment, programmes, inspection reports, improvement priorities, student support structures, extracurricular activities and community links. Confirm DEIS status and any specialist provision before discussing them. Where relevant, examine the DEIS action plan, attendance, retention, literacy, numeracy, attainment, transitions, parental engagement, HSCL and the School Completion Programme. Never assume a particular student's needs from their background.</p></paragraphs>
-        <paragraphs><title>Answer structure</title><p>Identify two or three verified features of the school. Explain how your teaching and experience align with its priorities and describe a specific contribution you could make. Keep the answer focused on students’ learning and wellbeing.</p></paragraphs>
-      </preface>
+      <preface xml:id="knowing-the-school"><title>What do you know about our school, and why do you want to teach here?</title>
+<paragraphs xml:id="revision-cues-knowing-the-school"><title>Touchpoints</title><p>ETB ethos, DEIS, inclusion, student support, community.</p></paragraphs>
+<paragraphs xml:id="revision-short-knowing-the-school"><title>Short answer</title><p>I know that the school is a co-educational, multidenominational ETB school with a strong emphasis on inclusion and student support. Its DEIS status and commitment to educational equality particularly interest me. I would welcome the opportunity to contribute my experience in Mathematics teaching, learning support and differentiated resource development to that school community.</p></paragraphs>
+<paragraphs xml:id="revision-long-knowing-the-school"><title>Extended answer</title><p>I am particularly interested in the school's coordinated approach to student support, including its Student Support Team, HSCL, School Completion Programme and First Year transition arrangements. These complement my own emphasis on positive relationships, early intervention and making mathematics accessible to all students.</p><p>I also value the ETB core values of excellence in education, care, equality, community and respect. I see these values as something to demonstrate through classroom practice, high expectations and collaboration with colleagues and families.</p></paragraphs>
+<paragraphs xml:id="school-facts-to-learn"><title>School knowledge</title><ul>
+<li><p><em>Ethos:</em> excellence in education, care, equality, community and respect. Co-educational, multidenominational, ETB.</p></li>
+<li><p><em>DEIS:</em> educational equity, attendance, participation, retention, literacy and numeracy.</p></li>
+<li><p><em>Student support:</em> subject teachers, tutors, year heads, management, guidance, AEN, HSCL and SCP. The published support model also describes Behaviour for Learning and collaborative interventions.</p></li>
+<li><p><em>First Year transition:</em> primary-school links, AEN transition planning, parental information, orientation, routines and tutor and year head support.</p></li>
+<li><p><em>Wellbeing:</em> relationships, belonging, pastoral care, SPHE, PE, CSPE, guidance, extracurricular participation and resilience.</p></li>
+<li><p><em>Practical supports:</em> homework club and supervised study; links with families and community services.</p></li>
+<li><p><em>Curriculum:</em> Junior Cycle, Senior Cycle, Transition Year, practical and creative learning, science and technology, sport and pathways beyond school.</p></li>
+</ul><p>These are anonymised study notes based on a published school support model. Exact staffing, allocations and internal support-mapping figures are not assumed.</p><p><xref ref="deis-student-support" text="title"/></p></paragraphs></preface>
     
       <preface xml:id="deis-student-support"><title>DEIS and Student Support — Nine Priority Questions</title><p>Interview practice for a fictional composite ETB post-primary school. These are proposed responses, not claims about individual pupils.</p><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol><paragraphs xml:id="deis-educational-disadvantage"><title>What is your understanding of educational disadvantage?</title><p xml:id="revision-cues-deis-educational-disadvantage"><em>Touchpoints:</em> Barriers, equity, participation, attendance, attainment, opportunity.</p><p xml:id="revision-short-deis-educational-disadvantage">Educational disadvantage arises when social, economic or personal circumstances create barriers to participation and achievement in education. My responsibility is to maintain high expectations while recognising that students may require different levels of support. Equity means providing students with the support they need rather than necessarily giving everyone identical support.</p></paragraphs>
 <paragraphs xml:id="deis-deis-contribution"><title>How would you contribute to the objectives of a DEIS school?</title><p xml:id="revision-cues-deis-deis-contribution"><em>Touchpoints:</em> Literacy, numeracy, attendance, retention, attainment, partnership.</p><p xml:id="revision-short-deis-deis-contribution">As a Mathematics teacher, I would contribute through explicit numeracy and literacy development, differentiated teaching, early intervention and positive relationships. I would collaborate with the Student Support Team and relevant colleagues to improve student engagement, attendance and attainment, and use assessment evidence to evaluate interventions.</p></paragraphs>
@@ -301,7 +308,7 @@
 <paragraphs xml:id="deis-hscl-scp"><title>What are the roles of HSCL and the School Completion Programme?</title><p xml:id="revision-cues-deis-hscl-scp"><em>Touchpoints:</em> Home, school, community, attendance, participation, retention.</p><p xml:id="revision-short-deis-hscl-scp">HSCL builds relationships between families, school and community and helps address barriers to engagement. The School Completion Programme provides targeted supports to improve attendance, participation and retention. I would work through established school procedures, contribute evidence and reinforce agreed interventions in my classroom.</p></paragraphs>
 <paragraphs xml:id="deis-wellbeing-transition"><title>How would you promote wellbeing and a successful transition into First Year?</title><p xml:id="revision-cues-deis-wellbeing-transition"><em>Touchpoints:</em> Relationships, routines, belonging, student voice, early identification, collaboration.</p><p xml:id="revision-short-deis-wellbeing-transition">I would help students feel known, safe and included by establishing predictable routines, building relationships and providing achievable challenges. I would identify emerging concerns early and liaise with tutors, year heads, guidance and the support team. In Mathematics I would build confidence from prior knowledge and avoid allowing early gaps to become barriers to participation.</p></paragraphs>
 <paragraphs xml:id="deis-support-glossary"><title>Student Support Glossary</title><p>DEIS: Delivering Equality of Opportunity in Schools. SST: Student Support Team. HSCL: Home School Community Liaison. SCP: School Completion Programme. TESS: Tusla Education Support Service. EWO: Educational Welfare Officer. AEN: Additional Educational Needs. SET: Special Education Teacher. SNA: Special Needs Assistant. NEPS: National Educational Psychological Service. BfL: Behaviour for Learning. SSP: Student Support Plan. SSF: Student Support File. RACE: Reasonable Accommodations at Certificate Examinations.</p><p>Emot: emotional concern; Acad: academic concern; Att: attendance concern (illustrative local codes; verify the coding key). Continuum of Support: support for all, targeted support for some, individualised support for a few.</p></paragraphs>
-<paragraphs xml:id="school-enrolment-example"><title>Illustrative School Enrolment Profile</title><p>For private interview preparation, use the actual published school statistics separately. This composite example uses rounded, illustrative numbers rather than identifying a particular school: First Year 140, Second Year 135, Third Year 90, Transition Year 50, Fifth Year 110, Sixth Year 95. Total approximately 620. A relatively large junior cycle intake makes effective transitions, early identification and continuity particularly relevant. Enrolment alone does not establish support needs or retention rates.</p></paragraphs><paragraphs xml:id="deis-school-profile"><title>School Context and Interview Research</title><p>A composite school profile: mixed, multidenominational, ETB, DEIS, with broad subject pathways and Transition Year. Support structures to investigate include tutors, year heads, management, guidance, AEN, HSCL and SCP. Transition support may include orientation, primary-school liaison, parental information and support planning. Wellbeing is embedded in classroom relationships, pastoral care, SPHE, PE, CSPE, guidance and extracurricular participation. Inclusive teaching, small-group interventions, assistive technology and reasonable accommodations may support access to learning. Bí Cineálta addresses bullying prevention and response. Check specific provision before asserting it at interview.</p><p>Further questions to research: curriculum pathways, school improvement priorities, attendance and family engagement, student leadership, community partnerships, homework support, school meals, progression to further and higher education and apprenticeships.</p><p>Official background: <url href="https://www.gov.ie/en/department-of-education/">Department of Education and Youth</url>.</p></paragraphs></preface>
+<paragraphs xml:id="school-enrolment-example"><title>Illustrative School Enrolment Profile</title><p>The school profile below is illustrative and rounded. This composite example uses rounded, illustrative numbers rather than identifying a particular school: First Year 140, Second Year 135, Third Year 90, Transition Year 50, Fifth Year 110, Sixth Year 95. Total approximately 620. A relatively large junior cycle intake makes effective transitions, early identification and continuity particularly relevant. Enrolment alone does not establish support needs or retention rates.</p></paragraphs><paragraphs xml:id="deis-school-profile"><title>School Support in Practice</title><p>Subject teachers, tutors, year heads, guidance, AEN, HSCL, SCP and management work together to support learning, attendance and wellbeing. Transition arrangements include links with primary schools, family communication, orientation and appropriate support planning. Homework club, supervised study and extracurricular activities help students engage with the school community. Guidance supports subject choices, career exploration and progression. The school-wide Bí Cineálta approach promotes respectful relationships and responds to bullying.</p><p>At interview, I would connect these provisions with my teaching: diagnostic assessment, scaffolded tasks, predictable routines, early intervention, collaboration and monitoring progress.</p></paragraphs></preface>
 <preface xml:id="question-index"><title>Question Index — Direct Answer Links</title><p>Choose any entry to jump directly to the relevant answer or practice section. Historical question banks are listed separately.</p><paragraphs><title>DEIS and Student Support</title><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol></paragraphs><paragraphs><title>Teaching and Learning — Pedagogy</title><ol><li><p><xref ref="teaching-approach" text="title"/></p></li><li><p><xref ref="real-life-connections" text="title"/></p></li><li><p><xref ref="mathematical-literacy" text="title"/></p></li><li><p><xref ref="student-voice-and-collaboration" text="title"/></p></li><li><p><xref ref="technology-and-visual-resources" text="title"/></p></li><li><p><xref ref="interview-ict" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Curriculum and Subject Knowledge</title><ol><li><p><xref ref="curriculum-planning" text="title"/></p></li><li><p><xref ref="connections-within-mathematics" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Planning and Sequencing</title><ol><li><p><xref ref="interview-lesson-planning" text="title"/></p></li><li><p><xref ref="interview-materials-planning" text="title"/></p></li><li><p><xref ref="interview-annual-planning" text="title"/></p></li><li><p><xref ref="interview-midyear-planning" text="title"/></p></li><li><p><xref ref="interview-cover-planning" text="title"/></p></li><li><p><xref ref="interview-sequence-planning" text="title"/></p></li><li><p><xref ref="scaffolded-resources" text="title"/></p></li></ol></paragraphs>
@@ -318,7 +325,7 @@
       <chapter xml:id="teaching-approach">
         <title>How I Teach Mathematics</title>
         <p><em>How do you help students learn mathematics and manage abstraction?</em></p>
-        <paragraphs xml:id="revision-cues-teaching-approach"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-teaching-approach"><title>Touchpoints</title>
           <p>Prior knowledge, purpose, representation, worked example, guided practice, independent thinking, check and respond.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-teaching-approach"><title>Short answer</title>
@@ -333,7 +340,7 @@
       <chapter xml:id="methodologies">
         <title>Methodologies</title>
         <section xml:id="real-life-connections"><title>Connecting Mathematics to Real Life</title>
-        <paragraphs xml:id="revision-cues-real-life-connections"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-real-life-connections"><title>Touchpoints</title>
           <p>Relevance, Purpose, Engagement, Application, Transfer of learning.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-real-life-connections"><title>Short answer</title>
@@ -344,7 +351,7 @@
         </paragraphs>
         </section>
         <section xml:id="mathematical-literacy"><title>Language, Notation and Mathematical Meaning</title>
-        <paragraphs xml:id="revision-cues-mathematical-literacy"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-mathematical-literacy"><title>Touchpoints</title>
           <p>Name the idea, read the notation, connect words, symbols and diagrams, explain in your own words.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-mathematical-literacy"><title>Short answer</title>
@@ -356,7 +363,7 @@
         </paragraphs>
         </section>
         <section xml:id="student-voice-and-collaboration"><title>Student Thinking and Collaboration</title>
-        <paragraphs xml:id="revision-cues-student-voice-and-collaboration"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-student-voice-and-collaboration"><title>Touchpoints</title>
           <p>Explain, compare, check together, create a question, reflect on the method.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-student-voice-and-collaboration"><title>Short answer</title>
@@ -368,7 +375,7 @@
         </paragraphs>
         </section>
         <section xml:id="technology-and-visual-resources"><title>Using Technology and Visual Resources</title>
-        <paragraphs xml:id="revision-cues-technology-and-visual-resources"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-technology-and-visual-resources"><title>Touchpoints</title>
           <p>Choose a purpose, predict, explore, explain the pattern, connect it to written mathematics.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-technology-and-visual-resources"><title>Short answer</title>
@@ -384,7 +391,7 @@
         <title>Teaching and Learning</title>
         <section xml:id="interview-ict"><title>ICT in Teaching and Learning</title>
         <p><em>What would I see if I walked into your mathematics classroom? How do you use ICT?</em></p>
-        <paragraphs xml:id="revision-cues-interview-ict"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-ict"><title>Touchpoints</title>
           <p>Pedagogy, visual, symbolic, guided, accessibility, fade scaffolding, independent learning</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-ict"><title>Answer</title>
@@ -398,7 +405,7 @@
       <chapter xml:id="curriculum-planning">
         <title>Curriculum Planning: Designing a TY Mathematics Scheme</title>
         <p><em>Given free rein, how would you design a TY Mathematics scheme of work?</em></p>
-        <paragraphs xml:id="revision-cues-curriculum-planning"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-curriculum-planning"><title>Touchpoints</title>
           <p>Listen, Purpose, Modules, SOLO, Evidence, Review.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-curriculum-planning"><title>Short answer</title>
@@ -453,7 +460,7 @@
       <chapter xml:id="curriculum-connections">
         <title>Subject Knowledge and Connections</title>
         <section xml:id="connections-within-mathematics"><title>Connecting Mathematics to Itself</title>
-        <paragraphs xml:id="revision-cues-connections-within-mathematics"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-connections-within-mathematics"><title>Touchpoints</title>
           <p>Notice a pattern, connect topics, explain why, create a question, test and generalise.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-connections-within-mathematics"><title>Short answer</title>
@@ -525,7 +532,7 @@
           </paragraphs>
         </section>
         <section xml:id="scaffolded-resources"><title>Designing Worksheets and Other Resources</title>
-        <paragraphs xml:id="revision-cues-scaffolded-resources"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-scaffolded-resources"><title>Touchpoints</title>
           <p>Purpose, clear layout, worked example, scaffold, independent practice, review.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-scaffolded-resources"><title>Short answer</title>
@@ -547,7 +554,7 @@
         <p>For the overall assessment strategy, see <xref ref="interview-assessment-strategy"/>.</p>
         <p>Interview question families: <xref ref="interview-student-learning"/>, <xref ref="interview-formative-assessment"/>, <xref ref="interview-summative-assessment"/>, <xref ref="interview-effective-feedback"/>, <xref ref="interview-assessment-data"/>, <xref ref="interview-inclusive-assessment"/> and <xref ref="interview-self-peer-assessment"/>. For evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you assess students and give useful feedback in mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-assessment-feedback"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-assessment-feedback"><title>Touchpoints</title>
           <p>Learning intention, evidence during learning, identify the gap, specific next step, student acts on feedback, adapt teaching.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-assessment-feedback"><title>Short answer</title>
@@ -630,7 +637,7 @@
         <introduction><p>Use the preceding chapters to develop concise spoken answers. Practise genuine examples using Situation, Task, Action, Result and Reflection (STAR/R).</p></introduction>
         <section xml:id="cm-interview-positive"><title>Creating a Positive Environment</title>
         <p><em>How do you create a positive environment for learning mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-positive-maths-classroom"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-positive-maths-classroom"><title>Touchpoints</title>
           <p>Safe relationships, clear routines, planned seating, calm reminders, consistent expectations, purposeful learning.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-positive-maths-classroom"><title>Short answer</title>
@@ -679,7 +686,7 @@
         <title>Classroom Culture and Management</title>
         <section xml:id="interview-culture"><title>Positive Classroom Culture</title>
         <p><em>How do you establish positive relationships, rapport and a classroom culture conducive to learning?</em></p>
-        <paragraphs xml:id="revision-cues-interview-culture"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-culture"><title>Touchpoints</title>
           <p>Door, names, care, routines, high expectations, variety, progress</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-culture"><title>Answer</title>
@@ -688,7 +695,7 @@
         </section>
         <section xml:id="interview-behaviour"><title>Low-Level Disruption</title>
         <p><em>How do you manage disengagement and low-level disruptive behaviour?</em></p>
-        <paragraphs xml:id="revision-cues-interview-behaviour"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-behaviour"><title>Touchpoints</title>
           <p>Proactive, read the room, discreet intervention, support needs, consistent consequences, restore</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-behaviour"><title>Answer</title>
@@ -702,7 +709,7 @@
       <chapter xml:id="access-1">
         <title>ADHD</title>
         <p><em>How do you support a student with ADHD in mathematics?</em></p>
-        <paragraphs xml:id="revision-cues-access-1"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-access-1"><title>Touchpoints</title>
           <p>Clear steps, visible task, useful prompts, active participation, high expectations, check and adjust.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-access-1"><title>Short answer</title>
@@ -717,7 +724,7 @@
       <chapter xml:id="access-4">
         <title>Dyscalculia</title>
         <p><em>How do you support a student with persistent difficulty in mathematics and number?</em></p>
-        <paragraphs xml:id="revision-cues-access-4"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-access-4"><title>Touchpoints</title>
           <p>Make number visible, connect patterns, model and practise, revisit, use tools purposefully, check progress.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-access-4"><title>Short answer</title>
@@ -733,7 +740,7 @@
         <title>Accessibility and Inclusion</title>
         <section xml:id="interview-literacy"><title>Literacy Support</title>
         <p><em>How would you support a small group of second-year students with difficulties in reading, comprehension, spelling and writing?</em></p>
-        <paragraphs xml:id="revision-cues-interview-literacy"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-literacy"><title>Touchpoints</title>
           <p>Identify, vocabulary, reading, spelling, writing, assessment, independence</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-literacy"><title>Answer</title>
@@ -742,7 +749,7 @@
         </section>
         <section xml:id="interview-autism-anxiety"><title>Autism and Anxiety</title>
         <p><em>How would you support an academically capable autistic student who experiences anxiety in mainstream classes?</em></p>
-        <paragraphs xml:id="revision-cues-interview-autism-anxiety"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-autism-anxiety"><title>Touchpoints</title>
           <p>Individual learner, predictable environment, transitions, regulation, supported participation, collaboration</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-autism-anxiety"><title>Answer</title>
@@ -751,7 +758,7 @@
         </section>
         <section xml:id="interview-dcd"><title>Dyspraxia and Organisation</title>
         <p><em>How would you support a student with DCD who struggles with organisation, handwriting and using a device?</em></p>
-        <paragraphs xml:id="revision-cues-interview-dcd"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-dcd"><title>Touchpoints</title>
           <p>Organisation, checklist, reduce copying, make notes, assistive technology, independence</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-dcd"><title>Answer</title>
@@ -760,7 +767,7 @@
         </section>
         <section xml:id="interview-support-plan"><title>Student Support Plans</title>
         <p><em>How would you contribute to a Student Support Plan and Student Support File?</em></p>
-        <paragraphs xml:id="revision-cues-interview-support-plan"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-support-plan"><title>Touchpoints</title>
           <p>Strengths and needs, targets, implement, monitor, record, review, collaborate</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-support-plan"><title>Answer</title>
@@ -771,7 +778,7 @@
       
         <section xml:id="interview-sna-shared-support"><title>Supporting Students with Shared SNA Support</title>
         <p><em>How would you support inclusion when SNA support is shared or available for only part of the timetable?</em></p>
-        <paragraphs xml:id="revision-cues-interview-sna-shared-support"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-sna-shared-support"><title>Touchpoints</title>
           <p>Student and plan, coordinate, plan across lessons, do not replace care support, record and raise gaps.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-sna-shared-support"><title>Short answer</title>
@@ -803,7 +810,7 @@
         <title>Safeguarding and Child Protection</title>
         <section xml:id="interview-safeguarding"><title>Child Protection</title>
         <p><em>How would you respond to a student who discloses a concern and asks you to keep it secret?</em></p>
-        <paragraphs xml:id="revision-cues-interview-safeguarding"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-safeguarding"><title>Touchpoints</title>
           <p>Listen, reassure, no secrecy, record, DLP/DDLP, mandated duty, immediate safety</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-safeguarding"><title>Answer</title>
@@ -818,7 +825,7 @@
       <chapter xml:id="domain-6-2">
         <title>Managing a Difference of Opinion in a Subject Department</title>
         <p><em>How would you manage a difference of opinion with a colleague in your subject department?</em></p>
-        <paragraphs xml:id="revision-cues-domain-6-2"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-domain-6-2"><title>Touchpoints</title>
           <p>Timing, Trust, Evidence, Listen, Agree, Review</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-domain-6-2"><title>Short answer</title>
@@ -837,7 +844,7 @@
         <title>Professional Responsibilities</title>
         <section xml:id="interview-data-security"><title>Daily Data Protection</title>
         <p><em>How do you keep students’ personal information secure in everyday teaching?</em></p>
-        <paragraphs xml:id="revision-cues-interview-data-security"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-data-security"><title>Touchpoints</title>
           <p>Screen, storage, approved systems, minimum necessary, AI, report</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-data-security"><title>Answer</title>
@@ -847,7 +854,7 @@
         </section>
         <section xml:id="interview-policy-practice"><title>Using School Policies</title>
         <p><em>How would you make sure your practice follows a school’s policies and procedures?</em></p>
-        <paragraphs xml:id="revision-cues-interview-policy-practice"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-interview-policy-practice"><title>Touchpoints</title>
           <p>Read the current version, know who to contact, follow the procedure, record accurately, review updates.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-interview-policy-practice"><title>Short answer</title>
@@ -863,7 +870,7 @@
         <title>Reflecting on and Developing My Practice</title>
         <p>For the interview question and answer on evaluating your own teaching, see <xref ref="interview-teaching-self-evaluation"/>.</p>
         <p><em>How do you continue to develop as a mathematics teacher?</em></p>
-        <paragraphs xml:id="revision-cues-reflective-practice"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-reflective-practice"><title>Touchpoints</title>
           <p>Observe learning, identify a need, refine teaching or resources, seek feedback, review the effect.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-reflective-practice"><title>Short answer</title>
@@ -891,7 +898,7 @@
       <chapter xml:id="etb">
         <title>ETB Ethos and Core Values</title>
         <p><em>How does your teaching practice reflect the ethos of ETB schools?</em></p>
-        <paragraphs xml:id="revision-cues-etb"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-etb"><title>Touchpoints</title>
           <p>Learning first, Safe to learn, Respect and expectations, Access for all, Working together, Values in daily practice.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-etb"><title>Short answer</title>
@@ -908,7 +915,7 @@
       <chapter xml:id="school-contribution">
         <title>Contributing to the School Community</title>
         <p><em>How would you contribute to the wider life of a school?</em></p>
-        <paragraphs xml:id="revision-cues-school-contribution"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-school-contribution"><title>Touchpoints</title>
           <p>Rugby, Underage blitzes, STEM competition, Research labs, Parents, Industry, Mutual benefit.</p>
         </paragraphs>
         <paragraphs xml:id="revision-short-school-contribution"><title>Short answer</title>
@@ -927,7 +934,7 @@
       <chapter xml:id="education-industry-partnerships">
         <title>Education, Industry and Third-Level Partnerships</title>
         <p><em>How would you develop meaningful links between the school, universities and industry?</em></p>
-        <paragraphs xml:id="revision-cues-education-industry-partnerships"><title>Retrieval cues</title>
+        <paragraphs xml:id="revision-cues-education-industry-partnerships"><title>Touchpoints</title>
           <p>Curriculum, Real applications, Research laboratories, Parents, TY projects, Two-way benefit, Evaluate.</p>
         </paragraphs>
         <paragraphs><title>Why partnerships matter</title>

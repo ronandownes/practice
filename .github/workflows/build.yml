@@ -24,6 +24,8 @@ jobs:
       - name: Install Well Connected navigation
         run: |
           cp assets/wc-navigation.js output/html/wc-navigation.js
+          cp external/images/well-connected-teacher-practice-cover.png output/html/well-connected-teacher-practice-cover.png
+          test -s output/html/well-connected-teacher-practice-cover.png
           python - <<'PY'
           from pathlib import Path
           pages = list(Path('output/html').glob('*.html'))
