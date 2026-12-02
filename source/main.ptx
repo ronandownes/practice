@@ -39,50 +39,50 @@
         <p>Historical question entries; original numbering retained, including split entries and shorthand notes.</p>
         <p>Refer to any entry as Bank 1, Question N. The numbers are fixed for retrieval practice.</p>
         <ol>
-          <li xml:id="bank-1-q1"><p>Introduction and welcome</p></li>
-          <li xml:id="bank-1-q2"><p>If a child makes a disclosure to you what would you do?</p></li>
-          <li xml:id="bank-1-q3"><p>What is the greatest effect the new data protection laws will have on schools?</p></li>
-          <li xml:id="bank-1-q4"><p>How do you plan a lesson? What factors do you consider when preparing materials?</p></li>
-          <li xml:id="bank-1-q5"><p>Tell me about the teaching methods you use in teaching a practical maths</p></li>
-          <li xml:id="bank-1-q6"><p>class. What different methods do you use in a theory class?</p></li>
-          <li xml:id="bank-1-q7"><p>How do you identify the educational needs of your students and successfully develop a way to teach them?</p></li>
-          <li xml:id="bank-1-q8"><p>What is the key to success when communicating with your student?</p></li>
-          <li xml:id="bank-1-q9"><p>Share an experience you had in dealing with a difficult student / Parent and how you handled the situation.</p></li>
-          <li xml:id="bank-1-q10"><p>Students gather information from multiple sources. How did you teach them to determine which information is relevant or correct?</p></li>
-          <li xml:id="bank-1-q11"><p>Tell me about a time when you went above and beyond the "call of duty" for your students.</p></li>
-          <li xml:id="bank-1-q12"><p>Give me an example of a time when you showed self-motivation.</p></li>
-          <li xml:id="bank-1-q13"><p>How do you evaluate your own teaching as distinct from students learning?</p></li>
-          <li xml:id="bank-1-q14"><p>How do you apply new technology or information in your teaching? How did it help your student?</p></li>
-          <li xml:id="bank-1-q15"><p>Share an effective method you have used to assign and grade class work and homework.</p></li>
-          <li xml:id="bank-1-q16"><p>How do you adapt your teaching methods or instructional materials to meet your students’ varying needs and interests?</p></li>
-          <li xml:id="bank-1-q17"><p>Tell me about a time when you willingly took on additional responsibilities or challenges. How did you successfully meet all the demands of these responsibilities?</p></li>
-          <li xml:id="bank-1-q18"><p>Share an example of when you established and accomplished a goal that was personally challenging. What helped you succeed?</p></li>
-          <li xml:id="bank-1-q19"><p>Describe a time when you successfully provided personal assistance to a co-worker or patron.</p></li>
-          <li xml:id="bank-1-q20"><p>How do you ensure that your class promotes physical, mental, and/or social development?</p></li>
-          <li xml:id="bank-1-q21"><p>How do you ensure that your students achieve their full potential?</p></li>
-          <li xml:id="bank-1-q22"><p>How do you go about ensuring that health and safety are maintained in your class?</p></li>
-          <li xml:id="bank-1-q23"><p>Please share a class activity that you are exceptionally proud of. What made it exceptional?</p></li>
-          <li xml:id="bank-1-q24"><p>Please share an experience in which you successfully taught a difficult principle or concept. How were you able to be successful?</p></li>
-          <li xml:id="bank-1-q25"><p>If it becomes clear that a student needs extra help. What did you do? (Did the candidate prepare and implement an appropriate plan or program for the student?)</p></li>
-          <li xml:id="bank-1-q26"><p>In a full practical class when you are giving a demonstration how do you ensure that (A) All students can see what you are doing and (B) All students remain engaged in your demonstration.</p></li>
-          <li xml:id="bank-1-q27"><p>Provide an example of when you were persistent in the face of obstacles.</p></li>
-          <li xml:id="bank-1-q28"><p>Provide an experience in which conferring with other teachers helped you to plan an effective lesson promoting learning and development.</p></li>
-          <li xml:id="bank-1-q29"><p>How would you promote the school and promote your subject on an open night?</p></li>
-          <li xml:id="bank-1-q30"><p>Have you ever been involved in the development of subject department plans. What was your role? Who determined the roles of those in the department?</p></li>
-          <li xml:id="bank-1-q31"><p>How do you improve and keep up to date with your professional competence?</p></li>
-          <li xml:id="bank-1-q32"><p>What is your experience of teaching Leaving Certificate Applied students, how do your teaching methods vary from teaching traditional Leaving Certificate classes?</p></li>
-          <li xml:id="bank-1-q33"><p>Question about something on their personal statement</p></li>
-          <li xml:id="bank-1-q34"><p>What is your current employment status?</p></li>
-          <li xml:id="bank-1-q35"><p>If successful which school would you prefer? Tell me something about the school.</p></li>
-          <li xml:id="bank-1-q36"><p>How do you build up relationships in schools? a. With Students b. With Staff c. With Parents</p></li>
-          <li xml:id="bank-1-q37"><p>Building relationships outside the classroom</p></li>
-          <li xml:id="bank-1-q38"><p>Prepare for a parent / teacher meeting</p></li>
-          <li xml:id="bank-1-q39"><p>How do you engage shy students or those who won’t put up their hands?</p></li>
-          <li xml:id="bank-1-q40"><p>Domain 1 Learner outcomes enjoy-motivate-expect—–ksa-ss-ksa-curiculum—-lo</p></li>
-          <li xml:id="bank-1-q41"><p>Domain 2 Student experiences— meaningful-purooseful—grow by experiences that are suppoted and cahallenged—reflect- own—lifelong</p></li>
-          <li xml:id="bank-1-q42"><p>Teacher individual</p></li>
-          <li xml:id="bank-1-q43"><p>Teacher collective and collaborative</p></li>
-          <li xml:id="bank-1-q44"><p>Mungret Ethos</p></li>
+          <li xml:id="bank-1-q1"><p><xref ref="interview-personal-introduction" text="custom">Introduction and welcome</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-1-q2"><p><xref ref="interview-safeguarding" text="custom">If a child makes a disclosure to you what would you do?</xref> <xref ref="domain-safeguarding" text="custom">[CP]</xref></p></li>
+          <li xml:id="bank-1-q3"><p><xref ref="interview-data-security" text="custom">What is the greatest effect the new data protection laws will have on schools?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q4"><p><xref ref="interview-lesson-planning" text="custom">How do you plan a lesson? What factors do you consider when preparing materials?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-1-q5"><p><xref ref="teaching-approach" text="custom">Tell me about the teaching methods you use in teaching a practical maths</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q6"><p><xref ref="teaching-approach" text="custom">class. What different methods do you use in a theory class?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q7"><p><xref ref="interview-mixed-ability" text="custom">How do you identify the educational needs of your students and successfully develop a way to teach them?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-1-q8"><p><xref ref="interview-culture" text="custom">What is the key to success when communicating with your student?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q9"><p><xref ref="school-contribution" text="custom">Share an experience you had in dealing with a difficult student / Parent and how you handled the situation.</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q10"><p><xref ref="mathematical-literacy" text="custom">Students gather information from multiple sources. How did you teach them to determine which information is relevant or correct?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q11"><p><xref ref="school-contribution" text="custom">Tell me about a time when you went above and beyond the "call of duty" for your students.</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-1-q12"><p><xref ref="reflective-practice" text="custom">Give me an example of a time when you showed self-motivation.</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q13"><p><xref ref="interview-teaching-self-evaluation" text="custom">How do you evaluate your own teaching as distinct from students learning?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q14"><p><xref ref="interview-ict" text="custom">How do you apply new technology or information in your teaching? How did it help your student?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q15"><p><xref ref="assessment-feedback" text="custom">Share an effective method you have used to assign and grade class work and homework.</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-1-q16"><p><xref ref="interview-mixed-ability" text="custom">How do you adapt your teaching methods or instructional materials to meet your students’ varying needs and interests?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-1-q17"><p><xref ref="school-contribution" text="custom">Tell me about a time when you willingly took on additional responsibilities or challenges. How did you successfully meet all the demands of these responsibilities?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-1-q18"><p><xref ref="reflective-practice" text="custom">Share an example of when you established and accomplished a goal that was personally challenging. What helped you succeed?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q19"><p><xref ref="domain-6-2" text="custom">Describe a time when you successfully provided personal assistance to a co-worker or patron.</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q20"><p><xref ref="deis-wellbeing-transition" text="custom">How do you ensure that your class promotes physical, mental, and/or social development?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q21"><p><xref ref="teaching-approach" text="custom">How do you ensure that your students achieve their full potential?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q22"><p><xref ref="cm-interview-6" text="custom">How do you go about ensuring that health and safety are maintained in your class?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-1-q23"><p><xref ref="teaching-approach" text="custom">Please share a class activity that you are exceptionally proud of. What made it exceptional?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q24"><p><xref ref="teaching-approach" text="custom">Please share an experience in which you successfully taught a difficult principle or concept. How were you able to be successful?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q25"><p><xref ref="interview-support-plan" text="custom">If it becomes clear that a student needs extra help. What did you do? (Did the candidate prepare and implement an appropriate plan or program for the student?)</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-1-q26"><p><xref ref="technology-and-visual-resources" text="custom">In a full practical class when you are giving a demonstration how do you ensure that (A) All students can see what you are doing and (B) All students remain engaged in your demonstration.</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q27"><p><xref ref="reflective-practice" text="custom">Provide an example of when you were persistent in the face of obstacles.</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q28"><p><xref ref="interview-lesson-planning" text="custom">Provide an experience in which conferring with other teachers helped you to plan an effective lesson promoting learning and development.</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-1-q29"><p><xref ref="school-contribution" text="custom">How would you promote the school and promote your subject on an open night?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-1-q30"><p><xref ref="domain-6-2" text="custom">Have you ever been involved in the development of subject department plans. What was your role? Who determined the roles of those in the department?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q31"><p><xref ref="reflective-practice" text="custom">How do you improve and keep up to date with your professional competence?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q32"><p><xref ref="curriculum-connections" text="custom">What is your experience of teaching Leaving Certificate Applied students, how do your teaching methods vary from teaching traditional Leaving Certificate classes?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-1-q33"><p><xref ref="interview-personal-introduction" text="custom">Question about something on their personal statement</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q34"><p><xref ref="interview-personal-introduction" text="custom">What is your current employment status?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q35"><p><xref ref="knowing-the-school" text="custom">If successful which school would you prefer? Tell me something about the school.</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-1-q36"><p><xref ref="school-contribution" text="custom">How do you build up relationships in schools? a. With Students b. With Staff c. With Parents</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q37"><p><xref ref="school-contribution" text="custom">Building relationships outside the classroom</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q38"><p><xref ref="school-contribution" text="custom">Prepare for a parent / teacher meeting</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-1-q39"><p><xref ref="student-voice-and-collaboration" text="custom">How do you engage shy students or those who won’t put up their hands?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q40"><p><xref ref="jc-real-world-curriculum" text="custom">Domain 1 Learner outcomes enjoy-motivate-expect—–ksa-ss-ksa-curiculum—-lo</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-1-q41"><p><xref ref="student-voice-and-collaboration" text="custom">Domain 2 Student experiences— meaningful-purooseful—grow by experiences that are suppoted and cahallenged—reflect- own—lifelong</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-1-q42"><p><xref ref="reflective-practice" text="custom">Teacher individual</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q43"><p><xref ref="domain-6-2" text="custom">Teacher collective and collaborative</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-1-q44"><p><xref ref="etb" text="custom">Mungret Ethos</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
         </ol>
       </chapter>
 <chapter xml:id="question-bank-2">
@@ -90,39 +90,39 @@
         <p>Preparation questions and topic headings; not a verified interview transcript.</p>
         <p>Refer to any entry as Bank 2, Question N. The numbers are fixed for retrieval practice.</p>
         <ol>
-          <li xml:id="bank-2-q1"><p>Why did you become a teacher?</p></li>
-          <li xml:id="bank-2-q2"><p>Describe your journey to date.</p></li>
-          <li xml:id="bank-2-q3"><p>Teacher registration / CPD / Upskilling</p></li>
-          <li xml:id="bank-2-q4"><p>How often do you engage in CPD?</p></li>
-          <li xml:id="bank-2-q5"><p>A student arrives to class repeatedly without homework completed. What</p></li>
-          <li xml:id="bank-2-q6"><p>would you do?</p></li>
-          <li xml:id="bank-2-q7"><p>How do you promote positive behaviour?</p></li>
-          <li xml:id="bank-2-q8"><p>What would I see if I walked into your classroom?</p></li>
-          <li xml:id="bank-2-q9"><p>How do you deal with challenging behaviour?</p></li>
-          <li xml:id="bank-2-q10"><p>How do you build relationships with students?</p></li>
-          <li xml:id="bank-2-q11"><p>What would you do if a child made a disclosure?</p></li>
-          <li xml:id="bank-2-q12"><p>How do you integrate ICT into teaching and learning?</p></li>
-          <li xml:id="bank-2-q13"><p>Experience of online teaching</p></li>
-          <li xml:id="bank-2-q14"><p>What is your understanding of Assessment for Learning (AfL)?</p></li>
-          <li xml:id="bank-2-q15"><p>How do you assess students?</p></li>
-          <li xml:id="bank-2-q16"><p>What does effective feedback look like?</p></li>
-          <li xml:id="bank-2-q17"><p>How do you assign homework?</p></li>
-          <li xml:id="bank-2-q18"><p>What methodologies do you use in Junior Cycle?</p></li>
-          <li xml:id="bank-2-q19"><p>What are the advantages of CBAs?</p></li>
-          <li xml:id="bank-2-q20"><p>What key skills are important in Junior Cycle?</p></li>
-          <li xml:id="bank-2-q21"><p>How do you unpack learning outcomes?</p></li>
-          <li xml:id="bank-2-q22"><p>How do you support students with SEN?</p></li>
-          <li xml:id="bank-2-q23"><p>How do you cater for mixed ability classes?</p></li>
-          <li xml:id="bank-2-q24"><p>How do you know students are learning?</p></li>
-          <li xml:id="bank-2-q25"><p>How would you contribute to the school community?</p></li>
-          <li xml:id="bank-2-q26"><p>Describe your reflective practice.</p></li>
-          <li xml:id="bank-2-q27"><p>How has sport/extracurricular activity influenced your teaching?</p></li>
-          <li xml:id="bank-2-q28"><p>What are you most proud of in your teaching?</p></li>
-          <li xml:id="bank-2-q29"><p>How do you motivate students?</p></li>
-          <li xml:id="bank-2-q30"><p>How do you encourage student participation?</p></li>
-          <li xml:id="bank-2-q31"><p>What would students say about your classes?</p></li>
-          <li xml:id="bank-2-q32"><p>How would you respond to inspection recommendations?</p></li>
-          <li xml:id="bank-2-q33"><p>What role does SSE play?</p></li>
+          <li xml:id="bank-2-q1"><p><xref ref="interview-personal-introduction" text="custom">Why did you become a teacher?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-2-q2"><p><xref ref="interview-personal-introduction" text="custom">Describe your journey to date.</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-2-q3"><p><xref ref="reflective-practice" text="custom">Teacher registration / CPD / Upskilling</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-2-q4"><p><xref ref="reflective-practice" text="custom">How often do you engage in CPD?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-2-q5"><p><xref ref="cm-interview-3" text="custom">A student arrives to class repeatedly without homework completed. What</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q6"><p><xref ref="cm-interview-3" text="custom">would you do?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q7"><p><xref ref="cm-interview-positive" text="custom">How do you promote positive behaviour?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q8"><p><xref ref="interview-culture" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q9"><p><xref ref="cm-interview-3" text="custom">How do you deal with challenging behaviour?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-2-q10"><p><xref ref="interview-culture" text="custom">How do you build relationships with students?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-2-q11"><p><xref ref="interview-safeguarding" text="custom">What would you do if a child made a disclosure?</xref> <xref ref="domain-safeguarding" text="custom">[CP]</xref></p></li>
+          <li xml:id="bank-2-q12"><p><xref ref="interview-ict" text="custom">How do you integrate ICT into teaching and learning?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-2-q13"><p><xref ref="interview-ict" text="custom">Experience of online teaching</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-2-q14"><p><xref ref="interview-formative-assessment" text="custom">What is your understanding of Assessment for Learning (AfL)?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-2-q15"><p><xref ref="interview-student-learning" text="custom">How do you assess students?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-2-q16"><p><xref ref="interview-effective-feedback" text="custom">What does effective feedback look like?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-2-q17"><p><xref ref="interview-lesson-planning" text="custom">How do you assign homework?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-2-q18"><p><xref ref="jc-real-world-curriculum" text="custom">What methodologies do you use in Junior Cycle?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-2-q19"><p><xref ref="assessment-feedback" text="custom">What are the advantages of CBAs?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-2-q20"><p><xref ref="jc-real-world-curriculum" text="custom">What key skills are important in Junior Cycle?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-2-q21"><p><xref ref="curriculum-planning" text="custom">How do you unpack learning outcomes?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-2-q22"><p><xref ref="interview-support-plan" text="custom">How do you support students with SEN?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-2-q23"><p><xref ref="interview-mixed-ability" text="custom">How do you cater for mixed ability classes?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-2-q24"><p><xref ref="interview-student-learning" text="custom">How do you know students are learning?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-2-q25"><p><xref ref="school-contribution" text="custom">How would you contribute to the school community?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-2-q26"><p><xref ref="reflective-practice" text="custom">Describe your reflective practice.</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-2-q27"><p><xref ref="school-contribution" text="custom">How has sport/extracurricular activity influenced your teaching?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-2-q28"><p><xref ref="interview-personal-introduction" text="custom">What are you most proud of in your teaching?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-2-q29"><p><xref ref="teaching-approach" text="custom">How do you motivate students?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-2-q30"><p><xref ref="student-voice-and-collaboration" text="custom">How do you encourage student participation?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-2-q31"><p><xref ref="interview-culture" text="custom">What would students say about your classes?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-2-q32"><p><xref ref="interview-policy-practice" text="custom">How would you respond to inspection recommendations?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-2-q33"><p><xref ref="interview-policy-practice" text="custom">What role does SSE play?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
         </ol>
       </chapter>
 <chapter xml:id="question-bank-3">
@@ -130,106 +130,106 @@
         <p>Practice questions; original order retained.</p>
         <p>Refer to any entry as Bank 3, Question N. The numbers are fixed for retrieval practice.</p>
         <ol>
-          <li xml:id="bank-3-q1"><p>How do you assess student learning in your subject?</p></li>
-          <li xml:id="bank-3-q2"><p>What is the difference between formative and summative assessment?</p></li>
-          <li xml:id="bank-3-q3"><p>How do you use assessment data to inform your teaching?</p></li>
-          <li xml:id="bank-3-q4"><p>How do you provide effective feedback to students?</p></li>
-          <li xml:id="bank-3-q5"><p>Can you describe an assessment strategy that improved student outcomes?</p></li>
-          <li xml:id="bank-3-q6"><p>How do you differentiate assessment for mixed-ability classes?</p></li>
-          <li xml:id="bank-3-q7"><p>What role does self-assessment play in your classroom?</p></li>
-          <li xml:id="bank-3-q8"><p>How do you ensure assessments are fair and inclusive?</p></li>
-          <li xml:id="bank-3-q9"><p>How do you assess students with additional educational needs?</p></li>
-          <li xml:id="bank-3-q10"><p>How do you prepare students for state examinations?</p></li>
-          <li xml:id="bank-3-q11"><p>What digital tools have you used for assessment?</p></li>
-          <li xml:id="bank-3-q12"><p>How do you track student progress over time?</p></li>
-          <li xml:id="bank-3-q13"><p>How do you give feedback that motivates students?</p></li>
-          <li xml:id="bank-3-q14"><p>How do you handle underperformance in assessments?</p></li>
-          <li xml:id="bank-3-q15"><p>How do you align assessment with learning intentions and success criteria?</p></li>
-          <li xml:id="bank-3-q16"><p>How do you establish a positive classroom environment?</p></li>
-          <li xml:id="bank-3-q17"><p>How do you deal with disruptive behaviour?</p></li>
-          <li xml:id="bank-3-q18"><p>Can you give an example of a challenging behaviour situation you handled?</p></li>
-          <li xml:id="bank-3-q19"><p>How do you build relationships with students?</p></li>
-          <li xml:id="bank-3-q20"><p>How do you promote student engagement in lessons?</p></li>
-          <li xml:id="bank-3-q21"><p>What strategies do you use to maintain discipline?</p></li>
-          <li xml:id="bank-3-q22"><p>How do you support reluctant learners?</p></li>
-          <li xml:id="bank-3-q23"><p>How do you manage transitions during lessons?</p></li>
-          <li xml:id="bank-3-q24"><p>How do you ensure all students are on task?</p></li>
-          <li xml:id="bank-3-q25"><p>How do you create an inclusive classroom environment?</p></li>
-          <li xml:id="bank-3-q26"><p>What is your approach to behaviour management?</p></li>
-          <li xml:id="bank-3-q27"><p>How do you use positive reinforcement?</p></li>
-          <li xml:id="bank-3-q28"><p>How do you manage group work effectively?</p></li>
-          <li xml:id="bank-3-q29"><p>How do you support student wellbeing in your classroom?</p></li>
-          <li xml:id="bank-3-q30"><p>How do you respond to conflict between students?</p></li>
-          <li xml:id="bank-3-q31"><p>How do you communicate complex concepts clearly?</p></li>
-          <li xml:id="bank-3-q32"><p>How do you build rapport with students?</p></li>
-          <li xml:id="bank-3-q33"><p>How do you communicate with parents/guardians?</p></li>
-          <li xml:id="bank-3-q34"><p>Describe a time you handled a difficult conversation.</p></li>
-          <li xml:id="bank-3-q35"><p>How do you communicate effectively with colleagues?</p></li>
-          <li xml:id="bank-3-q36"><p>How do you adapt your communication for different audiences?</p></li>
-          <li xml:id="bank-3-q37"><p>How do you give constructive feedback to students?</p></li>
-          <li xml:id="bank-3-q38"><p>How do you ensure students understand instructions?</p></li>
-          <li xml:id="bank-3-q39"><p>How do you communicate with students with additional needs?</p></li>
-          <li xml:id="bank-3-q40"><p>How do you contribute to a positive school culture through communication?</p></li>
-          <li xml:id="bank-3-q41"><p>How do you plan a typical lesson?</p></li>
-          <li xml:id="bank-3-q42"><p>What elements are essential in a lesson plan?</p></li>
-          <li xml:id="bank-3-q43"><p>How do you align your lessons with the curriculum?</p></li>
-          <li xml:id="bank-3-q44"><p>How do you differentiate (inclusion) your lessons?</p></li>
-          <li xml:id="bank-3-q45"><p>How do you incorporate assessment into planning?</p></li>
-          <li xml:id="bank-3-q46"><p>How do you plan for mixed-ability classes?</p></li>
-          <li xml:id="bank-3-q47"><p>How do you use learning intentions and success criteria?</p></li>
-          <li xml:id="bank-3-q48"><p>How do you plan for student engagement?</p></li>
-          <li xml:id="bank-3-q49"><p>How do you reflect on and improve your planning?</p></li>
-          <li xml:id="bank-3-q50"><p>How do you plan for literacy and numeracy?</p></li>
-          <li xml:id="bank-3-q51"><p>How do you integrate digital technology into planning?</p></li>
-          <li xml:id="bank-3-q52"><p>How do you plan for students with SEN?</p></li>
-          <li xml:id="bank-3-q53"><p>How do you structure a scheme of work?</p></li>
-          <li xml:id="bank-3-q54"><p>How do you ensure continuity and progression in learning?</p></li>
-          <li xml:id="bank-3-q55"><p>How do you adapt plans when lessons don’t go as expected?</p></li>
-          <li xml:id="bank-3-q56"><p>What extra-curricular activity do you feel you can contribute to and why? (What are the benefits of this).</p></li>
-          <li xml:id="bank-3-q57"><p>What are your strengths as a teacher?</p></li>
-          <li xml:id="bank-3-q58"><p>What areas are you working to improve?</p></li>
-          <li xml:id="bank-3-q59"><p>How do you reflect on your teaching practice?</p></li>
-          <li xml:id="bank-3-q60"><p>What CPD have you engaged in?</p></li>
-          <li xml:id="bank-3-q61"><p>How do you stay up to date with educational developments?</p></li>
-          <li xml:id="bank-3-q62"><p>How do you contribute to school life beyond the classroom?</p></li>
-          <li xml:id="bank-3-q63"><p>How do you handle feedback from colleagues or management?</p></li>
-          <li xml:id="bank-3-q64"><p>How do you manage workload and stress?</p></li>
-          <li xml:id="bank-3-q65"><p>How do you ensure professionalism in your role?</p></li>
-          <li xml:id="bank-3-q66"><p>What does (school in question) Ethos mean to you?</p></li>
-          <li xml:id="bank-3-q67"><p>How do you promote inclusion and equality in your practice?</p></li>
-          <li xml:id="bank-3-q68"><p>How do you collaborate with colleagues to support student learning?</p></li>
-          <li xml:id="bank-3-q69"><p>Can you give an example of when you collaborated as part of a team in a school setting?</p></li>
-          <li xml:id="bank-3-q70"><p>How do you collaborate with SEN teams, parents, and school staff to support student wellbeing and progress?</p></li>
-          <li xml:id="bank-3-q71"><p>What is your teaching philosophy?</p></li>
-          <li xml:id="bank-3-q72"><p>How do students learn best in your subject?</p></li>
-          <li xml:id="bank-3-q73"><p>How do you differentiate instruction?</p></li>
-          <li xml:id="bank-3-q74"><p>How do you engage students in active learning?</p></li>
-          <li xml:id="bank-3-q75"><p>How do you use questioning effectively?</p></li>
-          <li xml:id="bank-3-q76"><p>How do you check for understanding during lessons?</p></li>
-          <li xml:id="bank-3-q77"><p>How do you support higher-order thinking?</p></li>
-          <li xml:id="bank-3-q78"><p>How do you scaffold learning?</p></li>
-          <li xml:id="bank-3-q79"><p>How do you motivate students?</p></li>
-          <li xml:id="bank-3-q80"><p>How do you adapt teaching for different learning styles?</p></li>
-          <li xml:id="bank-3-q81"><p>How do you incorporate literacy strategies?</p></li>
-          <li xml:id="bank-3-q82"><p>How do you integrate numeracy where appropriate?</p></li>
-          <li xml:id="bank-3-q83"><p>How do you use digital tools to enhance learning?</p></li>
-          <li xml:id="bank-3-q84"><p>How do you ensure all students achieve learning outcomes?</p></li>
-          <li xml:id="bank-3-q85"><p>How do you reflect on the effectiveness of your teaching?</p></li>
-          <li xml:id="bank-3-q86"><p>How familiar are you with the current curriculum in your subject?</p></li>
-          <li xml:id="bank-3-q87"><p>How do you keep your subject knowledge up to date?</p></li>
-          <li xml:id="bank-3-q88"><p>How do you prepare students for state examinations?</p></li>
-          <li xml:id="bank-3-q89"><p>How do you differentiate content for different ability levels?</p></li>
-          <li xml:id="bank-3-q90"><p>How do you make your subject engaging and relevant?</p></li>
-          <li xml:id="bank-3-q91"><p>How do you incorporate real-world applications into your subject?</p></li>
-          <li xml:id="bank-3-q92"><p>How do you teach key skills in your subject area?</p></li>
-          <li xml:id="bank-3-q93"><p>How do you approach difficult topics (give an example) in your subject?</p></li>
-          <li xml:id="bank-3-q94"><p>How do you support students struggling with your subject?</p></li>
-          <li xml:id="bank-3-q95"><p>How do you challenge high-achieving students?</p></li>
-          <li xml:id="bank-3-q96"><p>How do you integrate cross-curricular links?</p></li>
-          <li xml:id="bank-3-q97"><p>How do you use assessment within your subject area?</p></li>
-          <li xml:id="bank-3-q98"><p>How do you structure a unit e.g., 5th Year Subject (SOW)?</p></li>
-          <li xml:id="bank-3-q99"><p>How do you ensure progression in subject learning?</p></li>
-          <li xml:id="bank-3-q100"><p>What makes you a strong teacher of your subject?</p></li>
+          <li xml:id="bank-3-q1"><p><xref ref="interview-student-learning" text="custom">How do you assess student learning in your subject?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q2"><p><xref ref="assessment-feedback" text="custom">What is the difference between formative and summative assessment?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q3"><p><xref ref="interview-assessment-data" text="custom">How do you use assessment data to inform your teaching?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q4"><p><xref ref="interview-effective-feedback" text="custom">How do you provide effective feedback to students?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q5"><p><xref ref="interview-assessment-strategy" text="custom">Can you describe an assessment strategy that improved student outcomes?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q6"><p><xref ref="interview-inclusive-assessment" text="custom">How do you differentiate assessment for mixed-ability classes?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q7"><p><xref ref="interview-self-peer-assessment" text="custom">What role does self-assessment play in your classroom?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q8"><p><xref ref="interview-inclusive-assessment" text="custom">How do you ensure assessments are fair and inclusive?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q9"><p><xref ref="interview-inclusive-assessment" text="custom">How do you assess students with additional educational needs?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q10"><p><xref ref="assessment-feedback" text="custom">How do you prepare students for state examinations?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q11"><p><xref ref="interview-ict" text="custom">What digital tools have you used for assessment?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q12"><p><xref ref="interview-assessment-data" text="custom">How do you track student progress over time?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q13"><p><xref ref="interview-effective-feedback" text="custom">How do you give feedback that motivates students?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q14"><p><xref ref="interview-assessment-data" text="custom">How do you handle underperformance in assessments?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q15"><p><xref ref="interview-assessment-strategy" text="custom">How do you align assessment with learning intentions and success criteria?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q16"><p><xref ref="cm-interview-positive" text="custom">How do you establish a positive classroom environment?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q17"><p><xref ref="cm-interview-3" text="custom">How do you deal with disruptive behaviour?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q18"><p><xref ref="cm-interview-5" text="custom">Can you give an example of a challenging behaviour situation you handled?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q19"><p><xref ref="interview-culture" text="custom">How do you build relationships with students?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q20"><p><xref ref="student-voice-and-collaboration" text="custom">How do you promote student engagement in lessons?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q21"><p><xref ref="cm-interview-1" text="custom">What strategies do you use to maintain discipline?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q22"><p><xref ref="teaching-approach" text="custom">How do you support reluctant learners?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q23"><p><xref ref="cm-interview-2" text="custom">How do you manage transitions during lessons?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q24"><p><xref ref="cm-interview-3" text="custom">How do you ensure all students are on task?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q25"><p><xref ref="interview-mixed-ability" text="custom">How do you create an inclusive classroom environment?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q26"><p><xref ref="cm-interview-1" text="custom">What is your approach to behaviour management?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q27"><p><xref ref="cm-interview-positive" text="custom">How do you use positive reinforcement?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q28"><p><xref ref="student-voice-and-collaboration" text="custom">How do you manage group work effectively?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q29"><p><xref ref="deis-wellbeing-transition" text="custom">How do you support student wellbeing in your classroom?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q30"><p><xref ref="cm-interview-8" text="custom">How do you respond to conflict between students?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-3-q31"><p><xref ref="mathematical-literacy" text="custom">How do you communicate complex concepts clearly?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q32"><p><xref ref="interview-culture" text="custom">How do you build rapport with students?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q33"><p><xref ref="school-contribution" text="custom">How do you communicate with parents/guardians?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q34"><p><xref ref="domain-6-2" text="custom">Describe a time you handled a difficult conversation.</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q35"><p><xref ref="domain-6-2" text="custom">How do you communicate effectively with colleagues?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q36"><p><xref ref="school-contribution" text="custom">How do you adapt your communication for different audiences?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-3-q37"><p><xref ref="interview-effective-feedback" text="custom">How do you give constructive feedback to students?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q38"><p><xref ref="mathematical-literacy" text="custom">How do you ensure students understand instructions?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q39"><p><xref ref="interview-support-plan" text="custom">How do you communicate with students with additional needs?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q40"><p><xref ref="school-contribution" text="custom">How do you contribute to a positive school culture through communication?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-3-q41"><p><xref ref="interview-lesson-planning" text="custom">How do you plan a typical lesson?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q42"><p><xref ref="interview-lesson-planning" text="custom">What elements are essential in a lesson plan?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q43"><p><xref ref="jc-real-world-curriculum" text="custom">How do you align your lessons with the curriculum?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-3-q44"><p><xref ref="interview-mixed-ability" text="custom">How do you differentiate (inclusion) your lessons?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q45"><p><xref ref="interview-assessment-strategy" text="custom">How do you incorporate assessment into planning?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q46"><p><xref ref="interview-mixed-ability" text="custom">How do you plan for mixed-ability classes?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q47"><p><xref ref="interview-lesson-planning" text="custom">How do you use learning intentions and success criteria?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q48"><p><xref ref="teaching-approach" text="custom">How do you plan for student engagement?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q49"><p><xref ref="reflective-practice" text="custom">How do you reflect on and improve your planning?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q50"><p><xref ref="mathematical-literacy" text="custom">How do you plan for literacy and numeracy?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q51"><p><xref ref="interview-ict" text="custom">How do you integrate digital technology into planning?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q52"><p><xref ref="interview-support-plan" text="custom">How do you plan for students with SEN?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q53"><p><xref ref="curriculum-planning" text="custom">How do you structure a scheme of work?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q54"><p><xref ref="curriculum-planning" text="custom">How do you ensure continuity and progression in learning?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q55"><p><xref ref="interview-lesson-planning" text="custom">How do you adapt plans when lessons don’t go as expected?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q56"><p><xref ref="school-contribution" text="custom">What extra-curricular activity do you feel you can contribute to and why? (What are the benefits of this).</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-3-q57"><p><xref ref="interview-personal-introduction" text="custom">What are your strengths as a teacher?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-3-q58"><p><xref ref="reflective-practice" text="custom">What areas are you working to improve?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q59"><p><xref ref="interview-teaching-self-evaluation" text="custom">How do you reflect on your teaching practice?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q60"><p><xref ref="reflective-practice" text="custom">What CPD have you engaged in?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q61"><p><xref ref="reflective-practice" text="custom">How do you stay up to date with educational developments?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q62"><p><xref ref="school-contribution" text="custom">How do you contribute to school life beyond the classroom?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-3-q63"><p><xref ref="reflective-practice" text="custom">How do you handle feedback from colleagues or management?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q64"><p><xref ref="reflective-practice" text="custom">How do you manage workload and stress?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q65"><p><xref ref="interview-professional" text="custom">How do you ensure professionalism in your role?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q66"><p><xref ref="etb" text="custom">What does (school in question) Ethos mean to you?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-3-q67"><p><xref ref="interview-mixed-ability" text="custom">How do you promote inclusion and equality in your practice?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q68"><p><xref ref="domain-6-2" text="custom">How do you collaborate with colleagues to support student learning?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q69"><p><xref ref="domain-6-2" text="custom">Can you give an example of when you collaborated as part of a team in a school setting?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q70"><p><xref ref="deis-support-team" text="custom">How do you collaborate with SEN teams, parents, and school staff to support student wellbeing and progress?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q71"><p><xref ref="teaching-approach" text="custom">What is your teaching philosophy?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q72"><p><xref ref="teaching-approach" text="custom">How do students learn best in your subject?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q73"><p><xref ref="interview-mixed-ability" text="custom">How do you differentiate instruction?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q74"><p><xref ref="teaching-approach" text="custom">How do you engage students in active learning?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q75"><p><xref ref="student-voice-and-collaboration" text="custom">How do you use questioning effectively?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q76"><p><xref ref="interview-student-learning" text="custom">How do you check for understanding during lessons?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q77"><p><xref ref="student-voice-and-collaboration" text="custom">How do you support higher-order thinking?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q78"><p><xref ref="teaching-approach" text="custom">How do you scaffold learning?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q79"><p><xref ref="teaching-approach" text="custom">How do you motivate students?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q80"><p><xref ref="teaching-approach" text="custom">How do you adapt teaching for different learning styles?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q81"><p><xref ref="mathematical-literacy" text="custom">How do you incorporate literacy strategies?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q82"><p><xref ref="jc-number" text="custom">How do you integrate numeracy where appropriate?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-3-q83"><p><xref ref="interview-ict" text="custom">How do you use digital tools to enhance learning?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q84"><p><xref ref="teaching-approach" text="custom">How do you ensure all students achieve learning outcomes?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q85"><p><xref ref="interview-teaching-self-evaluation" text="custom">How do you reflect on the effectiveness of your teaching?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q86"><p><xref ref="jc-real-world-curriculum" text="custom">How familiar are you with the current curriculum in your subject?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-3-q87"><p><xref ref="connections-within-mathematics" text="custom">How do you keep your subject knowledge up to date?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-3-q88"><p><xref ref="assessment-feedback" text="custom">How do you prepare students for state examinations?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q89"><p><xref ref="interview-mixed-ability" text="custom">How do you differentiate content for different ability levels?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q90"><p><xref ref="real-life-connections" text="custom">How do you make your subject engaging and relevant?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q91"><p><xref ref="real-life-connections" text="custom">How do you incorporate real-world applications into your subject?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q92"><p><xref ref="jc-real-world-curriculum" text="custom">How do you teach key skills in your subject area?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-3-q93"><p><xref ref="mathematical-literacy" text="custom">How do you approach difficult topics (give an example) in your subject?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-3-q94"><p><xref ref="interview-support-plan" text="custom">How do you support students struggling with your subject?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q95"><p><xref ref="interview-mixed-ability" text="custom">How do you challenge high-achieving students?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-3-q96"><p><xref ref="curriculum-connections" text="custom">How do you integrate cross-curricular links?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-3-q97"><p><xref ref="assessment-feedback" text="custom">How do you use assessment within your subject area?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-3-q98"><p><xref ref="curriculum-planning" text="custom">How do you structure a unit e.g., 5th Year Subject (SOW)?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q99"><p><xref ref="curriculum-planning" text="custom">How do you ensure progression in subject learning?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-3-q100"><p><xref ref="teaching-approach" text="custom">What makes you a strong teacher of your subject?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
         </ol>
       </chapter>
 <chapter xml:id="question-bank-4">
@@ -237,63 +237,63 @@
         <p>Preparation headings and likely interview questions; not a transcript.</p>
         <p>Refer to any entry as Bank 4, Question N. The numbers are fixed for retrieval practice.</p>
         <ol>
-          <li xml:id="bank-4-q1"><p>“Tell Me About Yourself” — <xref ref="interview-personal-introduction" text="title"/>.</p></li>
-          <li xml:id="bank-4-q2"><p>My Teaching Philosophy</p></li>
-          <li xml:id="bank-4-q3"><p>Describe Your Teaching Style</p></li>
-          <li xml:id="bank-4-q4"><p>Differentiation and Inclusion</p></li>
-          <li xml:id="bank-4-q5"><p>Supporting Students with SEN/AEN</p></li>
-          <li xml:id="bank-4-q6"><p>Assessment for Learning (AfL)</p></li>
-          <li xml:id="bank-4-q7"><p>Literacy in Mathematics</p></li>
-          <li xml:id="bank-4-q8"><p>Classroom Management</p></li>
-          <li xml:id="bank-4-q9"><p>Restorative Practice</p></li>
-          <li xml:id="bank-4-q10"><p>Use of ICT and Technology</p></li>
-          <li xml:id="bank-4-q11"><p>Reflective Practice</p></li>
-          <li xml:id="bank-4-q12"><p>Why Should We Hire You?</p></li>
-          <li xml:id="bank-4-q13"><p>How do you support weaker students?</p></li>
-          <li xml:id="bank-4-q14"><p>How do you challenge stronger students?</p></li>
-          <li xml:id="bank-4-q15"><p>What would I see if I walked into your classroom?</p></li>
-          <li xml:id="bank-4-q16"><p>How do you motivate disengaged students?</p></li>
+          <li xml:id="bank-4-q1"><p><xref ref="interview-personal-introduction" text="custom">“Tell Me About Yourself” — <xref ref="interview-personal-introduction" text="title"/>.</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-4-q2"><p><xref ref="teaching-approach" text="custom">My Teaching Philosophy</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-4-q3"><p><xref ref="teaching-approach" text="custom">Describe Your Teaching Style</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-4-q4"><p><xref ref="interview-mixed-ability" text="custom">Differentiation and Inclusion</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-4-q5"><p><xref ref="interview-support-plan" text="custom">Supporting Students with SEN/AEN</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-4-q6"><p><xref ref="interview-formative-assessment" text="custom">Assessment for Learning (AfL)</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-4-q7"><p><xref ref="mathematical-literacy" text="custom">Literacy in Mathematics</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-4-q8"><p><xref ref="cm-interview-1" text="custom">Classroom Management</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-4-q9"><p><xref ref="cm-interview-8" text="custom">Restorative Practice</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-4-q10"><p><xref ref="interview-ict" text="custom">Use of ICT and Technology</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-4-q11"><p><xref ref="reflective-practice" text="custom">Reflective Practice</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-4-q12"><p><xref ref="interview-personal-introduction" text="custom">Why Should We Hire You?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-4-q13"><p><xref ref="interview-mixed-ability" text="custom">How do you support weaker students?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-4-q14"><p><xref ref="interview-mixed-ability" text="custom">How do you challenge stronger students?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-4-q15"><p><xref ref="interview-culture" text="custom">What would I see if I walked into your classroom?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-4-q16"><p><xref ref="teaching-approach" text="custom">How do you motivate disengaged students?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
         </ol>
       <paragraphs xml:id="question-bank-5"><title>Supplementary competency-based questions</title>
 
         <p>Competency-based practice questions; original order retained.</p>
         <p>These supplementary questions retain their former Bank 5 numbering for existing references. The numbers are fixed for retrieval practice.</p>
         <ol>
-          <li xml:id="bank-5-q1"><p>What do you think are the key features of good teaching?</p></li>
-          <li xml:id="bank-5-q2"><p>Describe the kind of learning environment you will create for your students in this school. How can you support student learning?</p></li>
-          <li xml:id="bank-5-q3"><p>What was the most influential area of your studies as part of the PME?</p></li>
-          <li xml:id="bank-5-q4"><p>What theorists have influenced your development as a teacher thus far? Why?</p></li>
-          <li xml:id="bank-5-q5"><p>What are the national priorities in Education?</p></li>
-          <li xml:id="bank-5-q6"><p>If I asked you to pick the 5 most important policies in the school, what would you pick?</p></li>
-          <li xml:id="bank-5-q7"><p>Describe your understanding of the role of assessment in supporting student learning? (Summative/Formative/etc.) What AFL strategies do you use?</p></li>
-          <li xml:id="bank-5-q8"><p>What methods of differentiation do you use?</p></li>
-          <li xml:id="bank-5-q9"><p>Choose a topic of your choice and describe how you would introduce it to a group of our 1st Year students?</p></li>
-          <li xml:id="bank-5-q10"><p>What is your favourite area/theme/topic to teach in (SUBJECT)?</p></li>
-          <li xml:id="bank-5-q11"><p>How do you prepare to teach a lesson/new class/topic with which you are not familiar?</p></li>
-          <li xml:id="bank-5-q12"><p>How do you plan your lessons so that all students are appropriately supported and challenged?</p></li>
-          <li xml:id="bank-5-q13"><p>How would you describe your classroom management style?</p></li>
-          <li xml:id="bank-5-q14"><p>How do you deal with disruptive behaviour in a class?</p></li>
-          <li xml:id="bank-5-q15"><p>Talk us through a lesson that didn’t go particularly well – why? What did you learn? What would you do differently?</p></li>
-          <li xml:id="bank-5-q16"><p>As a student teacher, you have had, on average, 10 hours per week. What challenges will a 22-hour timetable pose for you and how will you address them?</p></li>
-          <li xml:id="bank-5-q17"><p>Child Protection concern – who do you contact?</p></li>
-          <li xml:id="bank-5-q18"><p>Describe the impact of the recent Junior Cycle reforms on your teaching?</p></li>
-          <li xml:id="bank-5-q19"><p>Why is CPD important?</p></li>
-          <li xml:id="bank-5-q20"><p>What are your professional targets for improvement going forward?</p></li>
-          <li xml:id="bank-5-q21"><p>What are your targeted areas for further development in the next year / 5 years?</p></li>
-          <li xml:id="bank-5-q22"><p>Give an example of how you have worked as part of a team.</p></li>
-          <li xml:id="bank-5-q23"><p>How would you contribute to a subject department meeting?</p></li>
-          <li xml:id="bank-5-q24"><p>How would you resolve conflict with a colleague?</p></li>
-          <li xml:id="bank-5-q25"><p>How do you promote a sense of wellbeing for yourself and your students?</p></li>
-          <li xml:id="bank-5-q26"><p>How did you prepare for this interview? What do you know about the school?</p></li>
-          <li xml:id="bank-5-q27"><p>What particularly attracted you to teaching in this school?</p></li>
-          <li xml:id="bank-5-q28"><p>This is a school with a Catholic ethos / students of all different faiths. How would you be mindful of that in your teaching?</p></li>
-          <li xml:id="bank-5-q29"><p>What initiative would you like to lead in this school or tell us about a project you were previously involved in?</p></li>
-          <li xml:id="bank-5-q30"><p>What role do you see extra-curricular and co-curricular activities playing in students’ educational experience?</p></li>
-          <li xml:id="bank-5-q31"><p>Are there any extra-curricular activities with which you would be interested in becoming involved?</p></li>
+          <li xml:id="bank-5-q1"><p><xref ref="teaching-approach" text="custom">What do you think are the key features of good teaching?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-5-q2"><p><xref ref="teaching-approach" text="custom">Describe the kind of learning environment you will create for your students in this school. How can you support student learning?</xref> <xref ref="domain-2" text="custom">[TL]</xref></p></li>
+          <li xml:id="bank-5-q3"><p><xref ref="reflective-practice" text="custom">What was the most influential area of your studies as part of the PME?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q4"><p><xref ref="reflective-practice" text="custom">What theorists have influenced your development as a teacher thus far? Why?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q5"><p><xref ref="jc-real-world-curriculum" text="custom">What are the national priorities in Education?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-5-q6"><p><xref ref="interview-policy-practice" text="custom">If I asked you to pick the 5 most important policies in the school, what would you pick?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q7"><p><xref ref="assessment-feedback" text="custom">Describe your understanding of the role of assessment in supporting student learning? (Summative/Formative/etc.) What AFL strategies do you use?</xref> <xref ref="domain-assessment" text="custom">[AF]</xref></p></li>
+          <li xml:id="bank-5-q8"><p><xref ref="interview-mixed-ability" text="custom">What methods of differentiation do you use?</xref> <xref ref="domain-3" text="custom">[AI]</xref></p></li>
+          <li xml:id="bank-5-q9"><p><xref ref="interview-lesson-planning" text="custom">Choose a topic of your choice and describe how you would introduce it to a group of our 1st Year students?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-5-q10"><p><xref ref="connections-within-mathematics" text="custom">What is your favourite area/theme/topic to teach in (SUBJECT)?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-5-q11"><p><xref ref="interview-lesson-planning" text="custom">How do you prepare to teach a lesson/new class/topic with which you are not familiar?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-5-q12"><p><xref ref="interview-lesson-planning" text="custom">How do you plan your lessons so that all students are appropriately supported and challenged?</xref> <xref ref="domain-planning" text="custom">[PL]</xref></p></li>
+          <li xml:id="bank-5-q13"><p><xref ref="cm-interview-1" text="custom">How would you describe your classroom management style?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-5-q14"><p><xref ref="cm-interview-3" text="custom">How do you deal with disruptive behaviour in a class?</xref> <xref ref="domain-4" text="custom">[CM]</xref></p></li>
+          <li xml:id="bank-5-q15"><p><xref ref="reflective-practice" text="custom">Talk us through a lesson that didn’t go particularly well – why? What did you learn? What would you do differently?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q16"><p><xref ref="reflective-practice" text="custom">As a student teacher, you have had, on average, 10 hours per week. What challenges will a 22-hour timetable pose for you and how will you address them?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q17"><p><xref ref="interview-safeguarding" text="custom">Child Protection concern – who do you contact?</xref> <xref ref="domain-safeguarding" text="custom">[CP]</xref></p></li>
+          <li xml:id="bank-5-q18"><p><xref ref="jc-real-world-curriculum" text="custom">Describe the impact of the recent Junior Cycle reforms on your teaching?</xref> <xref ref="domain-curriculum" text="custom">[CS]</xref></p></li>
+          <li xml:id="bank-5-q19"><p><xref ref="reflective-practice" text="custom">Why is CPD important?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q20"><p><xref ref="reflective-practice" text="custom">What are your professional targets for improvement going forward?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q21"><p><xref ref="reflective-practice" text="custom">What are your targeted areas for further development in the next year / 5 years?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q22"><p><xref ref="domain-6-2" text="custom">Give an example of how you have worked as part of a team.</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q23"><p><xref ref="domain-6-2" text="custom">How would you contribute to a subject department meeting?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q24"><p><xref ref="domain-6-2" text="custom">How would you resolve conflict with a colleague?</xref> <xref ref="domain-6" text="custom">[PR]</xref></p></li>
+          <li xml:id="bank-5-q25"><p><xref ref="deis-wellbeing-transition" text="custom">How do you promote a sense of wellbeing for yourself and your students?</xref> <xref ref="domain-5" text="custom">[PW]</xref></p></li>
+          <li xml:id="bank-5-q26"><p><xref ref="knowing-the-school" text="custom">How did you prepare for this interview? What do you know about the school?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-5-q27"><p><xref ref="knowing-the-school" text="custom">What particularly attracted you to teaching in this school?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-5-q28"><p><xref ref="etb" text="custom">This is a school with a Catholic ethos / students of all different faiths. How would you be mindful of that in your teaching?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-5-q29"><p><xref ref="school-contribution" text="custom">What initiative would you like to lead in this school or tell us about a project you were previously involved in?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-5-q30"><p><xref ref="school-contribution" text="custom">What role do you see extra-curricular and co-curricular activities playing in students’ educational experience?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
+          <li xml:id="bank-5-q31"><p><xref ref="school-contribution" text="custom">Are there any extra-curricular activities with which you would be interested in becoming involved?</xref> <xref ref="domain-1" text="custom">[VW]</xref></p></li>
         </ol>
       
 </paragraphs></chapter>
-<chapter xml:id="question-index"><title>Question Index — Direct Answer Links</title><p>Choose any entry to jump directly to the relevant answer or practice section. Historical question banks are listed separately.</p><paragraphs><title>Personal Introduction and Industry Experience</title><ol><li><p><xref ref="interview-personal-introduction" text="title"/></p></li><li><p><xref ref="interview-industry-experience" text="title"/></p></li></ol></paragraphs><paragraphs><title>DEIS and Student Support</title><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol></paragraphs><paragraphs><title>Teaching and Learning — Pedagogy</title><ol><li><p><xref ref="teaching-approach" text="title"/></p></li><li><p><xref ref="real-life-connections" text="title"/></p></li><li><p><xref ref="mathematical-literacy" text="title"/></p></li><li><p><xref ref="student-voice-and-collaboration" text="title"/></p></li><li><p><xref ref="technology-and-visual-resources" text="title"/></p></li><li><p><xref ref="interview-ict" text="title"/></p></li></ol></paragraphs>
+<chapter xml:id="question-index"><title>Question Index — Direct Answer Links</title><p>Choose any entry to jump directly to the relevant answer or practice section. Historical question banks are listed separately.</p><p>Each question in the historical banks links directly to the most relevant answer or practice entry. Its bracketed code marks the primary interview domain: <xref ref="domain-2" text="custom">[TL] Teaching and Learning — Pedagogy</xref>; <xref ref="domain-curriculum" text="custom">[CS] Curriculum and Subject Knowledge</xref>; <xref ref="domain-planning" text="custom">[PL] Planning and Sequencing</xref>; <xref ref="domain-assessment" text="custom">[AF] Assessment and Feedback</xref>; <xref ref="domain-4" text="custom">[CM] Classroom Management and Behaviour</xref>; <xref ref="domain-3" text="custom">[AI] Adaptive Teaching, SEN and Inclusion</xref>; <xref ref="domain-safeguarding" text="custom">[CP] Safeguarding and Child Protection</xref>; <xref ref="domain-5" text="custom">[PW] Pastoral Care, Wellbeing and Relationships</xref>; <xref ref="domain-6" text="custom">[PR] Professional Responsibilities and School Systems</xref>; <xref ref="domain-1" text="custom">[VW] Values, Ethos and Wider Contribution</xref>.</p><paragraphs><title>Personal Introduction and Industry Experience</title><ol><li><p><xref ref="interview-personal-introduction" text="title"/></p></li><li><p><xref ref="interview-industry-experience" text="title"/></p></li></ol></paragraphs><paragraphs><title>DEIS and Student Support</title><ol><li><p><xref ref="deis-educational-disadvantage" text="title"/></p></li><li><p><xref ref="deis-deis-contribution" text="title"/></p></li><li><p><xref ref="deis-poor-attendance" text="title"/></p></li><li><p><xref ref="deis-student-support-mapping" text="title"/></p></li><li><p><xref ref="deis-emotional-concern" text="title"/></p></li><li><p><xref ref="deis-academic-concern" text="title"/></p></li><li><p><xref ref="deis-support-team" text="title"/></p></li><li><p><xref ref="deis-hscl-scp" text="title"/></p></li><li><p><xref ref="deis-wellbeing-transition" text="title"/></p></li></ol></paragraphs><paragraphs><title>Teaching and Learning — Pedagogy</title><ol><li><p><xref ref="teaching-approach" text="title"/></p></li><li><p><xref ref="real-life-connections" text="title"/></p></li><li><p><xref ref="mathematical-literacy" text="title"/></p></li><li><p><xref ref="student-voice-and-collaboration" text="title"/></p></li><li><p><xref ref="technology-and-visual-resources" text="title"/></p></li><li><p><xref ref="interview-ict" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Curriculum and Subject Knowledge</title><ol><li><p><xref ref="jc-real-world-curriculum" text="title"/></p></li><li><p><xref ref="jc-linear-applications" text="title"/></p></li><li><p><xref ref="jc-simultaneous-applications" text="title"/></p></li><li><p><xref ref="curriculum-planning" text="title"/></p></li><li><p><xref ref="connections-within-mathematics" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Planning and Sequencing</title><ol><li><p><xref ref="interview-lesson-planning" text="title"/></p></li><li><p><xref ref="interview-materials-planning" text="title"/></p></li><li><p><xref ref="interview-annual-planning" text="title"/></p></li><li><p><xref ref="interview-midyear-planning" text="title"/></p></li><li><p><xref ref="interview-cover-planning" text="title"/></p></li><li><p><xref ref="interview-sequence-planning" text="title"/></p></li><li><p><xref ref="scaffolded-resources" text="title"/></p></li></ol></paragraphs>
 <paragraphs><title>Assessment and Feedback</title><ol><li><p><xref ref="assessment-feedback" text="title"/></p></li><li><p><xref ref="interview-assessment-strategy" text="title"/></p></li><li><p><xref ref="interview-student-learning" text="title"/></p></li><li><p><xref ref="interview-formative-assessment" text="title"/></p></li><li><p><xref ref="interview-summative-assessment" text="title"/></p></li><li><p><xref ref="interview-effective-feedback" text="title"/></p></li><li><p><xref ref="interview-assessment-data" text="title"/></p></li><li><p><xref ref="interview-inclusive-assessment" text="title"/></p></li><li><p><xref ref="interview-self-peer-assessment" text="title"/></p></li></ol></paragraphs>
