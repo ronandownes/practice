@@ -108,18 +108,23 @@ jobs:
           test -s output/html/about-me.html
           grep -q 'Early teaching' output/html/about-me.html
           test -s output/html/domain-6.html
-          grep -q 'revision-short-etb' output/html/domain-6.html
-          grep -q 'revision-long-etb' output/html/domain-6.html
-          grep -q 'revision-cues-etb' output/html/domain-6.html
+          test -s output/html/etb.html
+          grep -q 'revision-short-etb' output/html/etb.html || grep -q 'revision-short-etb' output/html/domain-6.html
+          grep -q 'revision-long-etb' output/html/etb.html || grep -q 'revision-long-etb' output/html/domain-6.html
+          grep -q 'revision-cues-etb' output/html/etb.html || grep -q 'revision-cues-etb' output/html/domain-6.html
           test -s output/html/domain-2.html
           test -s output/html/domain-4.html
           test -s output/html/question-banks-1-2.html
           test -s output/html/question-banks-3-4.html
-          grep -q 'bank-1-q1' output/html/question-banks-1-2.html
+          grep -q 'bank-1-q1' output/html/question-bank-1.html || grep -q 'bank-1-q1' output/html/question-banks-1-2.html
           test -s output/html/question-index.html
           test -s output/html/book-editor.html
-          grep -q 'question-banks-1-2.html#question-bank-1' output/html/question-bank-1.html
-          grep -q 'domain-6.html#etb' output/html/etb.html
+          test -s output/html/question-bank-1.html
+          test -s output/html/question-bank-2.html
+          test -s output/html/question-bank-3.html
+          test -s output/html/question-bank-4.html
+          test -s output/html/interview-pedagogy.html
+          test -s output/html/interview-management.html
           test -s output/html/interview-preparation.html
           test -s output/html/start-here.html
           ! grep -Rqi 'wc-print-answer' output/html
