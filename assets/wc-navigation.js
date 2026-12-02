@@ -102,28 +102,78 @@ function init(){paint();const toc=document.querySelector(tocSelector);if(toc)new
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
 
-(()=>{const run=()=>{for(const el of document.querySelectorAll('.paragraphs > .heading, .paragraphs > header .heading, section.paragraphs > h5, section.paragraphs > h6, [id^="revision-short-"] > .heading, [id^="revision-long-"] > .heading')){if(/^(short answer|extended answer(?: and example)?)$/i.test(el.textContent.trim()))el.style.display='none'}const css=document.createElement('style');css.textContent='.wc-domain-band[aria-current="page"],.wc-domain-band.active{background:var(--wc-band)!important;color:#25313c!important}.wc-domain-band-row{color:#25313c!important}';document.head.append(css)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
-
-/* Interview revision cards: calm, print-friendly, accessible. */
-(()=>{const css=document.createElement('style');css.textContent=`
-.wc-touchpoints,.wc-short-answer{margin:1rem 0!important;padding:.8rem 1rem!important;border-radius:6px;border:1px solid #dfe5e8!important;color:#26333b!important;line-height:1.55}
+/* Block-level answer cards, with a single styling pass. */
+(()=>{
+"use strict";
+const css=document.createElement("style");
+css.id="wc-answer-cards";
+css.textContent=`
+.wc-touchpoints,.wc-short-answer{
+ display:block!important;box-sizing:border-box!important;position:relative!important;
+ float:none!important;clear:both!important;overflow:visible!important;
+ width:auto!important;height:auto!important;max-height:none!important;
+ white-space:normal!important;margin:1.05rem 0!important;padding:.8rem 1rem!important;
+ border:1px solid #dfe5e8!important;border-radius:6px!important;
+ color:#26333b!important;line-height:1.55!important;
+}
 .wc-touchpoints{background:#f4f6f7!important}
 .wc-short-answer{background:#f0f5ef!important;border-color:#dbe5d8!important}
-.wc-touchpoints .heading,.wc-touchpoints .title{font-size:.9em!important;font-weight:600!important;color:#52606b!important}
+.wc-touchpoints .heading,.wc-touchpoints .title,.wc-touchpoints .wc-card-label{
+ font-size:.9em!important;font-weight:600!important;color:#52606b!important;
+}
+.wc-touchpoints .heading,.wc-touchpoints .wc-card-label{
+ display:block!important;position:static!important;float:none!important;margin:0 0 .4em!important;padding:0!important;
+}
+.wc-touchpoints .para,.wc-short-answer .para,.wc-touchpoints p,.wc-short-answer p{
+ display:block!important;position:static!important;float:none!important;
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ padding:0!important;margin:0!important;line-height:inherit!important;height:auto!important;
+ overflow:visible!important;white-space:normal!important;
+}
+.wc-touchpoints .para+.para,.wc-short-answer .para+.para,.wc-short-answer p+p{margin-top:.65em!important}
+.wc-touchpoints .heading .title{display:inline!important;background:transparent!important;border:0!important;padding:0!important}
 .wc-answer-heading-hidden{display:none!important}
 @media print{.wc-touchpoints,.wc-short-answer{background:transparent!important;border:1px solid #d4d4d4!important;break-inside:avoid}}
-`;document.head.append(css);
-function paint(){for(const el of document.querySelectorAll('[id^="revision-cues-"],[id^="revision-short-"],[id^="revision-long-"]')){if(el.id.startsWith('revision-cues-'))el.classList.add('wc-touchpoints');if(el.id.startsWith('revision-short-'))el.classList.add('wc-short-answer');if(!el.id.startsWith('revision-cues-'))for(const h of el.querySelectorAll(':scope > .heading,:scope > header > .heading,:scope > h5,:scope > h6'))if(/^(short answer|extended answer(?: and example)?)\.?$/i.test(h.textContent.trim()))h.classList.add('wc-answer-heading-hidden')}
-for(const h of document.querySelectorAll('.paragraphs > .heading,.paragraphs > header > .heading,.paragraphs > h5,.paragraphs > h6')){const t=h.textContent.trim().replace(/\.$/,'');const p=h.closest('.paragraphs')||h.parentElement;if(/^(retrieval cues|touchpoints)$/i.test(t))p.classList.add('wc-touchpoints');if(/^short answer$/i.test(t)){p.classList.add('wc-short-answer');h.classList.add('wc-answer-heading-hidden')}if(/^extended answer(?: and example)?$/i.test(t))h.classList.add('wc-answer-heading-hidden')}}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',paint,{once:true});else paint();
+`;
+document.head.append(css);
+function block(el){
+ if(el.matches("section,article,div,p,aside"))return el;
+ const parent=el.closest("p,.para");
+ if(parent)return parent;
+ return el;
+}
+function addCard(el,cls){
+ const b=block(el);
+ if(b.closest("."+cls)||b.querySelector("."+cls))return;
+ b.classList.add(cls);
+}
+function headingLabel(h){return h.textContent.trim().replace(/\.$/,"");}
+function paint(){
+ const roots=document.querySelectorAll("main,.ptx-content");
+ const root=roots[0]||document.body;
+ // Identify titled paragraph groups first, so nested anchors never receive a second box.
+ for(const h of root.querySelectorAll(".heading,h4,h5,h6")){
+  const t=headingLabel(h);
+  if(!/^(touchpoints|retrieval cues|short answer|extended answer(?: and example)?)$/i.test(t))continue;
+  const group=h.closest(".paragraphs,[id^='revision-cues-'],[id^='revision-short-'],[id^='revision-long-']");
+  if(!group)continue;
+  if(/^(touchpoints|retrieval cues)$/i.test(t)){addCard(group,"wc-touchpoints");}
+  if(/^short answer$/i.test(t)){addCard(group,"wc-short-answer");h.classList.add("wc-answer-heading-hidden");}
+  if(/^extended answer/i.test(t))h.classList.add("wc-answer-heading-hidden");
+ }
+ for(const el of root.querySelectorAll("[id^='revision-cues-'],[id^='revision-short-']")){
+  const cls=el.id.startsWith("revision-cues-")?"wc-touchpoints":"wc-short-answer";
+  // A span inside a paragraph must not acquire padding on each wrapped line.
+  const b=block(el);
+  if(b.closest("."+cls)||b.querySelector("."+cls))continue;
+  if(b.matches("span,a")&&!b.closest("p,.para")){
+   const wrap=document.createElement("div");wrap.className=cls;b.before(wrap);wrap.append(b);
+  }else addCard(b,cls);
+ }
+ // Enforce exactly one box per group, even when generated HTML nests anchors.
+ for(const cls of ["wc-touchpoints","wc-short-answer"]){
+  for(const el of root.querySelectorAll("."+cls+" ."+cls))el.classList.remove(cls);
+ }
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",paint,{once:true});else paint();
 })();
-
-/* Front cover and consistent answer environments */
-(()=>{const run=()=>{const css=document.createElement('style');css.textContent=`
-.wc-front-cover{margin:0 auto 1.5rem!important;text-align:center;max-width:390px}
-.wc-front-cover img{display:block;width:100%;height:auto;border-radius:4px;margin:auto}
-.wc-touchpoints .heading,.wc-touchpoints .title{font-weight:600!important;font-size:.92em!important}
-.wc-answer-heading-hidden{display:none!important}
-`;document.head.append(css);
-for(const el of document.querySelectorAll('h1,h2,h3,h4,h5,h6,.heading,.heading .title,.paragraphs .title')){const t=el.textContent.trim().replace(/\.$/,'');if(/^short answer$|^extended answer(?: and example)?$/i.test(t)){const holder=el.closest('[id^="revision-short-"],[id^="revision-long-"],.paragraphs');if(holder){if(/^short answer$/i.test(t))holder.classList.add('wc-short-answer');(el.closest('.heading')||el).classList.add('wc-answer-heading-hidden')}}if(/^touchpoints$|^retrieval cues$/i.test(t)){const holder=el.closest('[id^="revision-cues-"],.paragraphs');if(holder)holder.classList.add('wc-touchpoints');if(/^retrieval cues$/i.test(t))el.textContent='Touchpoints'}}
-};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
