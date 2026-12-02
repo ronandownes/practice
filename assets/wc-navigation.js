@@ -8,6 +8,7 @@ const links=[
 ['Well Connected Official Formula Tables','https://ronandownes.github.io/ft/'],
 ['Well Connected Formulas (Extending Our Learning)','https://ronandownes.github.io/formulas/'],
 ['Well Connected YouTube Channel (Ronan Downes)','https://www.youtube.com/@ronandownes3699'],
+['Well Connected Physics Book','https://ronandownes.github.io/physicsbook/'],
 ['Teacher Practice — Landing page','https://ronandownes.github.io/practice/'],
 ['Teacher Practice — Open book','https://ronandownes.github.io/practice/book.html'],
 ['Well Connected LinkedIn (Ronan Downes)','https://www.linkedin.com/in/ronandownes/'],
@@ -189,3 +190,6 @@ const row=link?.closest('.summary-link, .summary, .child-link, li')||link?.paren
 if(row&&row!==main&&row.parentElement)row.before(figure);else main.prepend(figure);
 };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
 
+
+/* Permanent direct link to this book's landing page. */
+(()=>{function init(){if(document.querySelector('[data-wc-landing-link]'))return;const root=location.pathname.replace(/[^/]*$/,'');if(location.pathname.endsWith('/practice/')||location.pathname.endsWith('/practice/index.html'))return;const a=document.createElement('a');a.href='https://ronandownes.github.io/practice/';a.textContent='Landing page';a.dataset.wcLandingLink='true';a.title='Return to the book cover and PDF download';a.style.cssText='display:inline-flex;align-items:center;flex:none;margin:.25rem .65rem;padding:.3rem .6rem;border:1px solid #c9d4de;border-radius:4px;color:#174b68;background:white;font:600 .85rem/1.3 system-ui,sans-serif;text-decoration:none;white-space:nowrap';const banner=document.querySelector('.ptx-masthead .ptx-banner,.ptx-masthead .banner,.ptx-banner,.ptx-masthead,header');const logo=document.querySelector('.wc-resources,.wcm-trigger');if(logo&&logo.parentElement===banner)logo.after(a);else if(banner)banner.prepend(a);else document.body.prepend(a);const s=document.createElement('style');s.textContent='@media print{[data-wc-landing-link]{display:none!important}}';document.head.append(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
