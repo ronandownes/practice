@@ -77,14 +77,6 @@ jobs:
           assert (out/'book.html').stat().st_size>0
           assert (out/'well-connected-teacher-practice-cover.png').stat().st_size>0
           PY
-      - name: Keep the old Question Bank 1 URL working
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          Path('output/html/question-bank-1.html').write_text("""<!doctype html>
-          <html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./book.html"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Interview answers</title><script>location.replace('./book.html');</script></head><body><p><a href="./book.html">Open the interview answers</a></p></body></html>
-          """, encoding="utf-8")
-          PY
       - name: Verify interview answer pages
         run: |
           test -s output/html/index.html
@@ -97,7 +89,9 @@ jobs:
           test -s output/html/interview-pedagogy.html
           test -s output/html/interview-management.html
           test -s output/html/question-bank-1.html
-          grep -q "location.replace('./book.html')" output/html/question-bank-1.html
+          grep -q 'bank-1-q1' output/html/question-bank-1.html
+          test -s output/html/interview-preparation.html
+          test -s output/html/start-here.html
           ! grep -Rqi 'wc-print-answer' output/html
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -119,4 +113,4 @@ jobs:
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/' -o /tmp/index.html
           grep -qi 'Interview Answer Practice' /tmp/index.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
-          grep -q "location.replace('./book.html')" /tmp/qb.html
+          grep -q 'bank-1-q1' /tmp/qb.html
