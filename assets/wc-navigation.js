@@ -1,21 +1,47 @@
-(()=>{'use strict';
-if(document.querySelector('[data-wc-home]'))return;
-const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.25" fill="#E63329"/><circle cx="24.5" cy="7.5" r="5.25" fill="#3FAE49"/><circle cx="7.5" cy="24.5" r="5.25" fill="#2D7DD2"/><circle cx="24.5" cy="24.5" r="5.25" fill="#1A1A1A"/><circle cx="16" cy="16" r="5.25" fill="#858585"/></svg>';
-const style=document.createElement('style');style.textContent=`
-.wc-resources{display:inline-flex;align-items:center;gap:8px;flex:none;align-self:center;min-height:44px;margin:0 12px 0 0;padding:4px 6px;border-radius:4px;color:inherit;font:600 16px/1.3 system-ui,sans-serif;text-align:left;text-decoration:none;white-space:nowrap}
-.wc-resources svg{display:block;width:36px;height:36px;flex:none}
-.wc-resources:hover{background:#edf3f8;text-decoration:none}
-.wc-resources:focus-visible{outline:3px solid #337ab7;outline-offset:2px}
-@media print{.wc-resources{display:none!important}}
-`;document.head.append(style);
-const home=document.createElement('a');home.className='wc-resources';home.dataset.wcHome='true';
-home.href='https://ronandownes.github.io/';home.title='Well Connected home';home.setAttribute('aria-label','Well Connected home');
-if(window.parent!==window)home.target='_top';
-const banner=document.querySelector('.wc-landing-brand, .ptx-masthead .ptx-banner, .ptx-masthead .banner, .ptx-banner, .ptx-masthead, header');
-if(banner?.classList.contains('wc-landing-brand')){home.innerHTML=svg+'<span>Well Connected Education</span>';banner.replaceChildren(home);}
-else{home.innerHTML=svg+'<span>Well Connected</span>';if(banner)banner.prepend(home);else document.body.prepend(home);}
-for(const old of document.querySelectorAll('link[rel~="icon"]'))old.remove();
-const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='data:image/svg+xml,'+encodeURIComponent(svg);document.head.append(icon);
+/* Book cover is the reader's one route back to its own landing page. */
+(function bookNavigation(){
+  function init(){
+    if(document.querySelector('[data-wc-book-navigation]'))return;
+    const banner=document.querySelector('.ptx-masthead .ptx-banner, .ptx-masthead .banner, .ptx-banner');
+    if(!banner)return;
+    const contents='practice.html';
+    const home=document.createElement('a');
+    home.className='wc-resources';home.dataset.wcHome='true';home.dataset.wcBookNavigation='true';
+    home.href='https://ronandownes.github.io/practice/';
+    home.title='Return to the book cover and downloads';
+    home.setAttribute('aria-label','Book cover');
+    if(window.parent!==window)home.target='_top';
+    home.innerHTML='<svg class="wc-nav-arrow" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M19 12H5m7-7-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 40 40" aria-hidden="true" width="32" height="32"><circle cx="7" cy="7" r="5.5" fill="#E63329"/><circle cx="33" cy="7" r="5.5" fill="#3FAE49"/><circle cx="7" cy="33" r="5.5" fill="#2D7DD2"/><circle cx="33" cy="33" r="5.5" fill="#1A1A1A"/><circle cx="20" cy="20" r="5.5" fill="#858585"/></svg><span>Book cover</span>';
+    const oldLogo=banner.querySelector('img[src*="four-dots.svg"],img[src*="maths-logo.svg"],img[src*="brand-inline.svg"]');
+    if(oldLogo)(oldLogo.closest('a')||oldLogo).remove();
+    banner.prepend(home);banner.classList.add('wc-book-masthead');
+    const heading=banner.querySelector('.ptx-banner-heading a,.heading a');
+    if(heading){heading.href=contents;heading.title='Book contents';heading.setAttribute('aria-label','Interview Answer Practice: book contents');const name=heading.querySelector('.title');if(name)name.textContent='Interview Answer Practice';}
+    for(const link of document.querySelectorAll('.ptx-navbar a,.ptx-sidebar a,.ptx-toc a')){
+      if(link.textContent.trim()!=='Home')continue;
+      link.href=contents;link.title='Book contents';link.setAttribute('aria-label','Book contents');
+      const name=link.querySelector('.name');if(name)name.textContent='Contents';else link.textContent='Contents';
+    }
+    for(const label of document.querySelectorAll('.treebuttons .previous-button .name'))label.textContent='Previous';
+    const style=document.createElement('style');
+    style.textContent=`
+      .book-abcd-quick-links,.wc-quick-links,[data-wc-landing-link]{display:none!important}
+      .wc-book-masthead{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:.35rem 1.1rem}
+      .wc-book-masthead .title-container{min-width:0}
+      .wc-book-masthead .subtitle{display:none}
+      .wc-book-masthead .byline{margin:0;font-size:.85rem}
+      .wc-resources{display:inline-flex!important;align-items:center!important;gap:.45rem;flex:none;min-height:44px;padding:.3rem .5rem;margin:0!important;border-radius:5px;color:inherit;font:600 1rem/1.3 system-ui,sans-serif;text-decoration:none!important;white-space:nowrap}
+      .wc-resources svg{display:block;flex:none;width:32px;height:32px}
+      .wc-resources .wc-nav-arrow{width:20px;height:20px}
+      .wc-resources:hover{background:#edf3f8}
+      .wc-resources:focus-visible{outline:3px solid #337ab7;outline-offset:3px}
+      @media print{.wc-resources{display:none!important}}
+    `;
+    document.head.append(style);
+    for(const old of document.querySelectorAll('link[rel~="icon"]'))old.remove();
+    const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='https://ronandownes.github.io/favicon.svg';document.head.append(icon);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
 
 
@@ -167,8 +193,3 @@ const img=document.createElement('img');img.src='well-connected-teacher-practice
 const row=link?.closest('.summary-link, .summary, .child-link, li')||link?.parentElement;
 if(row&&row!==main&&row.parentElement)row.before(figure);else main.prepend(figure);
 };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
-
-
-/* Permanent direct link to this book's landing page. */
-(()=>{function init(){if(document.querySelector('[data-wc-landing-link]'))return;const root=location.pathname.replace(/[^/]*$/,'');if(location.pathname.endsWith('/practice/')||location.pathname.endsWith('/practice/index.html'))return;const a=document.createElement('a');a.href='https://ronandownes.github.io/practice/';a.textContent='Landing page';a.dataset.wcLandingLink='true';a.title='Return to the book cover and PDF download';a.style.cssText='display:inline-flex;align-items:center;flex:none;margin:.25rem .65rem;padding:.3rem .6rem;border:1px solid #c9d4de;border-radius:4px;color:#174b68;background:white;font:600 .85rem/1.3 system-ui,sans-serif;text-decoration:none;white-space:nowrap';const banner=document.querySelector('.ptx-masthead .ptx-banner,.ptx-masthead .banner,.ptx-banner,.ptx-masthead,header');const logo=document.querySelector('.wc-resources,.wcm-trigger');if(logo&&logo.parentElement===banner)logo.after(a);else if(banner)banner.prepend(a);else document.body.prepend(a);const s=document.createElement('style');s.textContent='@media print{[data-wc-landing-link]{display:none!important}}';document.head.append(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
-

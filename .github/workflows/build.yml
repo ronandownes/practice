@@ -33,7 +33,7 @@ jobs:
           for page in pages:
               html = page.read_text(encoding='utf-8')
               if '</head>' in html:
-                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js"></script>\\n</head>', 1), encoding='utf-8')
+                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js?v=cover-contents-20261202"></script>\n</head>', 1), encoding='utf-8')
           assert 'wc-navigation.js' in Path('output/html/etb.html').read_text(encoding='utf-8')
           PY
       - name: Build covered PDF
@@ -65,23 +65,24 @@ jobs:
           import re
           from pathlib import Path
           out = Path('output/html')
-          (out/'index.html').rename(out/'book.html')
+          assert (out/'practice.html').is_file(), 'Missing stable book contents'
+          (out/'book.html').write_text((out/'practice.html').read_text(encoding='utf-8'), encoding='utf-8')
           for page in out.glob('*.html'):
               html = page.read_text(encoding='utf-8')
               html = re.sub(r'(href=["\'])(?:\./)?index\.html(?=[#?"\'])',r'\1book.html',html)
               page.write_text(html,encoding='utf-8')
           landing = Path('assets/landing.html').read_text(encoding='utf-8')
           pdf = out/'downloads/well-connected-teacher-practice.pdf'
-          action = '<a class="action secondary" href="downloads/well-connected-teacher-practice.pdf" download>Download PDF</a>' if pdf.is_file() else '<span class="action secondary unavailable">PDF not yet available</span>'
+          action = '<a class="button secondary" href="downloads/well-connected-teacher-practice.pdf" download>Download PDF</a>' if pdf.is_file() else '<span class="pdf-note">PDF not yet available</span>'
           (out/'index.html').write_text(landing.replace('<!--PDF_ACTION-->',action),encoding='utf-8')
-          assert (out/'book.html').stat().st_size>0
+          assert (out/'book.html').stat().st_size>5000, 'Reader alias must contain the book contents'
           assert (out/'well-connected-teacher-practice-cover.png').stat().st_size>0
           PY
       - name: Verify interview answer pages
         run: |
           test -s output/html/index.html
           test -s output/html/book.html
-          grep -q 'Open interactive book' output/html/index.html
+          grep -q 'Open book' output/html/index.html
           test -s output/html/etb.html
           grep -q 'revision-short-etb' output/html/etb.html
           grep -q 'revision-long-etb' output/html/etb.html
