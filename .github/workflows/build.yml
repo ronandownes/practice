@@ -25,6 +25,8 @@ jobs:
         run: |
           cp assets/wc-navigation.js output/html/wc-navigation.js
           cp assets/book-editor.html output/html/book-editor.html
+          cp assets/flat-practice.html output/html/flat-practice.html
+          cp source/main.ptx output/html/interview-source.xml
           cp external/images/well-connected-teacher-practice-cover.png output/html/well-connected-teacher-practice-cover.png
           test -s output/html/well-connected-teacher-practice-cover.png
           python - <<'PY'
@@ -119,6 +121,8 @@ jobs:
           grep -q 'bank-1-q1' output/html/question-bank-1.html || grep -q 'bank-1-q1' output/html/question-banks-1-2.html
           test -s output/html/question-index.html
           test -s output/html/book-editor.html
+          test -s output/html/flat-practice.html
+          test -s output/html/interview-source.xml
           test -s output/html/question-bank-1.html
           test -s output/html/question-bank-2.html
           test -s output/html/question-bank-3.html
