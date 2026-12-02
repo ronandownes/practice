@@ -213,3 +213,18 @@ const row=link?.closest('.summary-link, .summary, .child-link, li')||link?.paren
 if(row&&row!==main&&row.parentElement)row.before(figure);else main.prepend(figure);
 };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run()})();
 
+
+/* DEIS interview retrieval cards: preserve the existing knowl toggle. */
+(()=>{
+ const css=document.createElement('style');css.textContent=`
+ .wc-deis-cues{background:#e5f2e7!important;color:#205c35!important;border:1px solid #c6dfcc!important;border-radius:8px;padding:.85rem 1rem!important;display:block!important;line-height:1.55!important}
+ .wc-deis-cues span{display:block;font-weight:600}
+ .wc-deis-answer{background:#f1f3f5!important;color:#26333b!important;border:1px solid #dfe5e8!important;border-radius:8px;padding:.85rem 1rem!important;display:block!important}
+ `;document.head.append(css);
+ function paint(){for(const el of document.querySelectorAll('[id^="revision-cues-deis-"]')){
+ const p=el.closest('p,.para')||el;if(p.classList.contains('wc-deis-cues'))continue;
+ const t=p.textContent.trim().replace(/^Touchpoints:\s*/i,'');const items=t.split(t.includes(';')?';':',').map(x=>x.trim().replace(/\.$/,'')).filter(Boolean);if(items.length<2)continue;
+ p.replaceChildren(...items.map(x=>{const span=document.createElement('span');span.textContent=x.charAt(0).toUpperCase()+x.slice(1);return span}));p.classList.remove('wc-touchpoints');p.classList.add('wc-deis-cues');
+ }for(const el of document.querySelectorAll('[id^="revision-short-deis-"]')){const p=el.closest('p,.para')||el;p.classList.remove('wc-short-answer');p.classList.add('wc-deis-answer');}}
+ const start=()=>{paint();new MutationObserver(paint).observe(document.body,{childList:true,subtree:true});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
