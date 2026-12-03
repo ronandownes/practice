@@ -228,3 +228,162 @@ if(row&&row!==main&&row.parentElement)row.before(figure);else main.prepend(figur
  }for(const el of document.querySelectorAll('[id^="revision-short-deis-"]')){const p=el.closest('p,.para')||el;p.classList.remove('wc-short-answer');p.classList.add('wc-deis-answer');}}
  const start=()=>{paint();new MutationObserver(paint).observe(document.body,{childList:true,subtree:true});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
+
+
+/* wc-question-focus-v1: one-click disclosure and explicit full-screen reading. */
+(()=>{
+"use strict";
+const css=document.createElement("style");
+css.id="wc-question-focus-styles";
+css.textContent=[
+'.wc-question-clickable{cursor:pointer!important}',
+'.wc-question-clickable:focus-visible{outline:3px solid #1976a4!important;outline-offset:3px}',
+'.wc-question-controls{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin:.45rem 0 1rem!important}',
+'.wc-question-controls button{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.45rem .8rem;font:600 .94rem/1.3 system-ui,sans-serif;cursor:pointer;border:1px solid #aeb9c4;border-radius:7px;background:#fff;color:#24384a}',
+'.wc-question-controls button:hover{background:#e8eff4}',
+'.wc-question-controls button:focus-visible{outline:3px solid #1976a4;outline-offset:2px}',
+'.wc-question-controls .wc-fullscreen-button{background:#e9f1fb;border-color:#94b1ca}',
+'.wc-question-body[hidden]{display:none!important}',
+'.wc-question-body{min-width:0}',
+'html.wc-focus-active,html.wc-focus-active body{overflow:hidden!important}',
+'.wc-question-focused,.wc-question-focused:fullscreen{position:fixed!important;inset:0!important;z-index:2147483000!important;display:block!important;box-sizing:border-box!important;width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;margin:0!important;padding:clamp(1rem,3vw,2.4rem)!important;background:#fff!important;color:#1b2731!important;overflow:auto!important;overscroll-behavior:contain}',
+'.wc-question-focused > .wc-question-controls{position:sticky!important;top:-.5rem!important;z-index:5!important;background:#fff!important;border-bottom:1px solid #dae2e8;padding:.45rem 0 .7rem!important;margin:.2rem 0 1.1rem!important}',
+'.wc-question-focused > .wc-question-body{max-width:980px!important;margin:0 auto!important}',
+'.wc-question-focused > .heading,.wc-question-focused > h1,.wc-question-focused > h2,.wc-question-focused > h3{max-width:980px!important;margin-left:auto!important;margin-right:auto!important}',
+'.wc-question-focused .wc-fullscreen-button{background:#163d5c!important;color:white!important;border-color:#163d5c!important}',
+'@media print{html.wc-focus-active,html.wc-focus-active body{overflow:visible!important}.wc-question-body[hidden]{display:block!important}.wc-question-controls{display:none!important}.wc-question-focused{position:static!important;height:auto!important;overflow:visible!important;padding:0!important}}'
+].join("\n");
+document.head.append(css);
+
+let focused=null;
+function leaveFocus(){
+  if(!focused)return;
+  const section=focused;focused=null;
+  section.classList.remove("wc-question-focused");
+  document.documentElement.classList.remove("wc-focus-active");
+  const button=section.querySelector(":scope > .wc-question-controls .wc-fullscreen-button");
+  if(button){button.textContent="Full screen";button.setAttribute("aria-pressed","false");button.focus({preventScroll:true})}
+  if(document.fullscreenElement===section && document.exitFullscreen){
+    const p=document.exitFullscreen();if(p&&p.catch)p.catch(()=>{});
+  }
+}
+function enterFocus(section,setOpen,button){
+  if(focused && focused!==section)leaveFocus();
+  setOpen(true);
+  focused=section;
+  section.classList.add("wc-question-focused");
+  document.documentElement.classList.add("wc-focus-active");
+  button.textContent="Exit full screen";
+  button.setAttribute("aria-pressed","true");
+  section.scrollTop=0;
+  button.focus({preventScroll:true});
+  if(section.requestFullscreen){
+    try{const p=section.requestFullscreen();if(p&&p.catch)p.catch(()=>{});}catch(_e){/* CSS focus mode remains available */ }
+  }
+}
+function findHeader(section){
+  for(const child of section.children){
+    if(child.matches("h1,h2,h3,h4,h5,h6,.heading"))return {heading:child,pivot:child};
+    if(child.matches("header")){
+      const h=child.querySelector("h1,h2,h3,h4,h5,h6,.heading");
+      if(h)return {heading:h,pivot:child};
+    }
+  }
+  return null;
+}
+function directQuestion(section){
+  for(const child of section.children){
+    if(!child.matches("p,.para"))continue;
+    const em=child.querySelector("em");
+    if(em&&em.textContent.includes("?"))return child;
+  }
+  return null;
+}
+const questionStart=/^(what|why|how|when|where|who|which|describe|explain|tell us|give an example|can you|do you|have you|would you|if a |if you )\b/i;
+function init(){
+  const root=document.querySelector(".ptx-content")||document.querySelector("main");
+  if(!root)return;
+  const page=decodeURIComponent(location.pathname.split("/").pop().replace(/\.html$/,""));
+  const hash=decodeURIComponent(location.hash.slice(1));
+  const destination=hash?document.getElementById(hash):null;
+  const sections=[...root.querySelectorAll("section[id],article[id],div.chapter[id],div.section[id],div.paragraphs[id]")];
+  for(const section of sections){
+    if(section.classList.contains("wc-question-ready"))continue;
+    const hdr=findHeader(section);
+    if(!hdr)continue;
+    const title=(hdr.heading.querySelector(".title")||hdr.heading).textContent.replace(/\s+/g," ").trim();
+    const isHeadingQuestion=title.includes("?")||questionStart.test(title);
+    const prompt=isHeadingQuestion?null:directQuestion(section);
+    if(!isHeadingQuestion&&!prompt)continue;
+    const pivot=isHeadingQuestion?hdr.pivot:prompt;
+    if(!pivot.nextSibling)continue;
+
+    const body=document.createElement("div");
+    body.className="wc-question-body";
+    body.id="wc-answer-body-"+section.id;
+    let sibling=pivot.nextSibling;
+    while(sibling){const next=sibling.nextSibling;body.appendChild(sibling);sibling=next;}
+    if(!body.textContent.trim() && !body.querySelector("img,table,svg,video")) {
+      while(body.firstChild)section.appendChild(body.firstChild);
+      continue;
+    }
+
+    const controls=document.createElement("div");
+    controls.className="wc-question-controls";
+    const disclosure=document.createElement("button");
+    disclosure.type="button";disclosure.className="wc-disclosure-button";
+    disclosure.setAttribute("aria-controls",body.id);
+    const fullscreen=document.createElement("button");
+    fullscreen.type="button";fullscreen.className="wc-fullscreen-button";
+    fullscreen.textContent="Full screen";
+    fullscreen.setAttribute("aria-pressed","false");
+    controls.append(disclosure,fullscreen);
+    pivot.after(controls,body);
+
+    let isOpen=false;
+    const trigger=isHeadingQuestion?hdr.heading:prompt;
+    trigger.classList.add("wc-question-clickable");
+    trigger.tabIndex=0;
+    trigger.title="Click to open or close the answer";
+    trigger.setAttribute("aria-controls",body.id);
+    function setOpen(open){
+      isOpen=Boolean(open);
+      body.hidden=!isOpen;
+      disclosure.textContent=isOpen?"Close answer":"Open answer";
+      disclosure.setAttribute("aria-expanded",String(isOpen));
+      trigger.setAttribute("aria-expanded",String(isOpen));
+    }
+    setOpen(page===section.id || (destination && section.contains(destination)));
+    disclosure.addEventListener("click",()=>setOpen(!isOpen));
+    trigger.addEventListener("click",event=>{
+      if(event.target.closest("a,button"))return;
+      setOpen(!isOpen);
+    });
+    trigger.addEventListener("keydown",event=>{
+      if(event.key!=="Enter"&&event.key!==" ")return;
+      if(event.target.closest("a,button"))return;
+      event.preventDefault();setOpen(!isOpen);
+    });
+    fullscreen.addEventListener("click",()=>{
+      if(focused===section)leaveFocus();
+      else enterFocus(section,setOpen,fullscreen);
+    });
+    section.classList.add("wc-question-ready");
+  }
+  document.addEventListener("keydown",event=>{if(event.key==="Escape" && focused)leaveFocus()});
+  document.addEventListener("fullscreenchange",()=>{
+    if(focused && document.fullscreenElement!==focused)leaveFocus();
+  });
+  window.addEventListener("hashchange",()=>{
+    const id=decodeURIComponent(location.hash.slice(1));
+    const target=document.getElementById(id);
+    if(!target)return;
+    const ancestor=target.closest(".wc-question-ready");
+    if(ancestor){
+      const open=ancestor.querySelector(":scope > .wc-question-controls .wc-disclosure-button");
+      if(open&&open.getAttribute("aria-expanded")==="false")open.click();
+    }
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+})();
