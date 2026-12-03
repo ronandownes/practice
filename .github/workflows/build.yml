@@ -36,7 +36,7 @@ jobs:
           for page in pages:
               html = page.read_text(encoding='utf-8')
               if '</head>' in html:
-                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js?v=classroom-ict-20261202"></script>\n</head>', 1), encoding='utf-8')
+                  page.write_text(html.replace('</head>', '<script defer src="wc-navigation.js?v=question-focus-20261203"></script>\n</head>', 1), encoding='utf-8')
           assert 'wc-navigation.js' in Path('output/html/etb.html').read_text(encoding='utf-8')
           PY
       - name: Build covered PDF
