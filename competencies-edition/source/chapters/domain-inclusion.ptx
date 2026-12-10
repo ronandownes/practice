@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chapter xml:id="domain-inclusion">
+  <title>Inclusion and Student Support</title>
+  <section xml:id="adhd">
+    <title>ADHD</title>
+    <p xml:id="adhd-prompt">
+      <strong>How do you support a student with ADHD in your classroom?</strong>
+    </p>
+    <paragraphs xml:id="adhd-signposts">
+      <title>Signposts</title>
+      <p>Regular, discreet check-ins  ·  Seated near me  ·  Fidget aids  ·  Movement breaks  ·  Well-matched learning partner  ·  Co-create, co-assess, co-review</p>
+    </paragraphs>
+    <paragraphs xml:id="adhd-spoken">
+      <title>Answer</title>
+      <p>I check in regularly and discreetly, and seat the student near me where appropriate. I offer fidget aids, opportunities for movement breaks and a well-matched learning partner.</p>
+      <p>I agree these supports with the student, including the choice of learning partner, and explain why we are using them.</p>
+      <p>I co-create success criteria with the student, co-assess their progress and review with them how effective our strategies are in helping them overcome barriers to learning and achieve those criteria.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="aen">
+    <title>AEN</title>
+    <p xml:id="aen-prompt">
+      <strong>How do you prepare to support a student with additional educational needs in your classroom?</strong>
+    </p>
+    <paragraphs xml:id="aen-signposts">
+      <title>Signposts</title>
+      <p>Prepare  ·  Listen  ·  Agree  ·  Review</p>
+    </paragraphs>
+    <paragraphs xml:id="aen-spoken">
+      <title>Answer</title>
+      <p>I support according to need, not diagnosis. Before I meet the student, I check their support plan and find out which supports are already agreed. I speak to the SEN team and, where relevant, the SNA about what is working.</p>
+      <p>I listen to the student: what helps them take part, where do they get stuck, and what can they already do independently? I agree one practical support that removes the barrier and keeps the learning goal clear.</p>
+      <p>I check with the student whether the support helps them participate, make progress and work more independently. I keep it, adapt it or gradually reduce it according to what we find.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="differentiation">
+    <title>Differentiation</title>
+    <p xml:id="differentiation-prompt">
+      <strong>How do you differentiate your teaching to meet the needs of all learners?</strong>
+    </p>
+    <paragraphs xml:id="differentiation-signposts">
+      <title>Signposts</title>
+      <p>Learning expectations  ·  Student-centred language  ·  Pastoral dimension  ·  Scaffolding  ·  Expectations  ·  Differentiated homework  ·  Discreet communication</p>
+    </paragraphs>
+    <paragraphs xml:id="differentiation-spoken">
+      <title>Answer</title>
+      <p>I communicate clear learning expectations multimodally. I display and regularly revisit learning intentions derived from the curriculum learning outcomes, expressing them in accessible, student-centred language.</p>
+      <p>For me, learning intentions are a promise to students about what they will be able to do if we are successful together.</p>
+      <p>Writing them down is only one way of communicating them. I also communicate them verbally because there is an important pastoral dimension to verbal communication. As a trusted adult in students' lives, how I speak to them matters. I want to communicate encouragement, reassurance and my belief in their capacity to succeed.</p>
+      <p>I scaffold the learning, providing different levels of support according to students' individual needs. I maintain clear expectations for both behaviour and learning.</p>
+      <p>I also differentiate homework so that every student receives a realistic, achievable and appropriately challenging assignment. I use technology and discreet communication to do this without drawing unnecessary attention to differences between students.</p>
+      <p>My objective is to maintain high expectations for every student while providing the individual support they need to experience success and become increasingly independent learners.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="dyspraxia">
+    <title>Dyspraxia</title>
+    <p xml:id="dyspraxia-prompt">
+      <strong>How do you support a student with dyspraxia in your maths classroom?</strong>
+    </p>
+    <paragraphs xml:id="dyspraxia-signposts">
+      <title>Signposts</title>
+      <p>Barrier  ·  Learning goal  ·  Support  ·  Review</p>
+    </paragraphs>
+    <paragraphs xml:id="dyspraxia-spoken">
+      <title>Answer</title>
+      <p>I support according to need, not diagnosis. I check the support plan and speak with the student. I find out whether handwriting, using equipment such as a ruler or calculator, or organising the task is getting in the way of the maths.</p>
+      <p>If the learning goal is interpreting a graph, I can give the student prepared axes so they can focus on the mathematical thinking. If drawing axes is the goal, I teach that explicitly and break it into manageable steps.</p>
+      <p>I agree the support with the student, check whether it helps them show what they know and adjust it with the SEN team where needed.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="handwriting">
+    <title>Handwriting</title>
+    <p xml:id="handwriting-prompt">
+      <strong>How do you support a student when handwriting gets in the way of showing what they know in maths?</strong>
+    </p>
+    <paragraphs xml:id="handwriting-signposts">
+      <title>Signposts</title>
+      <p>Goal  ·  Student voice  ·  Alternatives  ·  Independence</p>
+    </paragraphs>
+    <paragraphs xml:id="handwriting-spoken">
+      <title>Answer</title>
+      <p>I start with the goal of the lesson. If I’m assessing mathematical understanding, I don’t let handwriting become the barrier. I ask the student what helps them show what they know.</p>
+      <p>For interpreting graphs, I have worksheets with the graph already drawn and versions without it. I use the prepared graph where it helps the student get to the maths and remove the scaffold as they become more independent. If constructing a graph is the learning goal, I teach that skill explicitly.</p>
+      <p>Depending on the task, students can show their understanding by typing, drawing or explaining aloud. I ask whether the support helped and keep the mathematical expectation the same.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="referral">
+    <title>Referral</title>
+    <p xml:id="referral-prompt">
+      <strong>When and why would you refer a student to the Student Support Team, and what process would you follow?</strong>
+    </p>
+    <paragraphs xml:id="referral-signposts">
+      <title>Signposts</title>
+      <p>Recognise  ·  Intervene  ·  Consult  ·  Refer  ·  Follow up</p>
+    </paragraphs>
+    <paragraphs xml:id="referral-spoken">
+      <title>Answer</title>
+      <p>The wellbeing of every student is central to my role as a teacher. I would consider a referral where a learning, social, emotional or behavioural concern is persistent, significant or requires coordinated support beyond what I can provide in the classroom.</p>
+      <p>I would identify the concern, speak discreetly with the student, review relevant information and put appropriate classroom supports in place. I would consult the relevant tutor, Year Head or learning support staff as appropriate.</p>
+      <p>If further support is needed, I would follow the school's agreed referral procedure, giving an objective account of the concern, the steps already taken and the student's awareness of the referral. I would share information securely and only with those who need it.</p>
+      <p>I would continue supporting the student, implement agreed strategies and review progress with the relevant staff. If there is a child protection concern or immediate risk, I would follow the safeguarding or emergency procedure without waiting for a routine referral.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="sen-policy">
+    <title>SEN Policy</title>
+    <p xml:id="sen-policy-prompt">
+      <strong>What are the main aims of a whole-school SEN policy, and how do you put them into practice?</strong>
+    </p>
+    <paragraphs xml:id="sen-policy-signposts">
+      <title>Signposts</title>
+      <p>Equal value  ·  Potential  ·  Success  ·  Access  ·  Self-esteem  ·  Collaboration</p>
+    </paragraphs>
+    <paragraphs xml:id="sen-policy-spoken">
+      <title>Answer</title>
+      <p>In my class, every student is valued equally. I create a positive learning environment that supports students’ academic, social and emotional development so they can realise their individual potential.</p>
+      <p>I give pupils consistent opportunities to experience success through clear learning intentions, appropriate support and meaningful challenge. I protect and enhance the self-esteem of the learner by giving feedback discreetly and making progress visible.</p>
+      <p>If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.</p>
+      <p>I implement the whole-school policy by working with the student, parents and colleagues to agree supports and review how well they work.</p>
+    </paragraphs>
+  </section>
+</chapter>

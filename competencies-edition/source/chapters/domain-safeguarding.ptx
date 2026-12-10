@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chapter xml:id="domain-safeguarding">
+  <title>Safeguarding and Child Protection</title>
+  <section xml:id="bullying">
+    <title>Bullying</title>
+    <p xml:id="bullying-prompt">
+      <strong>How do you avoid bullying? What would you do if you saw two boys bully another student?</strong>
+    </p>
+    <paragraphs xml:id="bullying-signposts">
+      <title>Signposts</title>
+      <p>Duty of care  ·  Prevention  ·  Immediate response  ·  Report and support  ·  Check back</p>
+    </paragraphs>
+    <paragraphs xml:id="bullying-spoken">
+      <title>Answer</title>
+      <p>If I see bullying behaviour or receive a report of it, I act straight away. I hear and reassure the student, establish the <strong>what, where, when and why</strong>, and ask how they would like the situation addressed.</p>
+      <p>Once I determine that bullying behaviour has occurred, I record it and address it under Bí Cineálta.</p>
+      <p>We’d involve parents early and support the student who experienced the bullying, the witnesses and the pupils whose behaviour was reported. I would check back with the student. The teacher responsible reviews progress with the students and parents within 20 school days of the initial discussion.</p>
+      <p>To prevent bullying, I build regular check-ins into my classroom routine. On my twice-weekly supervision duty I arrive on time, stay visible in my assigned area, and remain <strong>vigilant and responsive</strong>. At changeover, I’m at my classroom door so I can see both the room and the corridor.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="disclosure">
+    <title>Disclosure</title>
+    <p xml:id="disclosure-prompt">
+      <strong>What would you do if a student disclosed abuse or neglect to you?</strong>
+    </p>
+    <paragraphs xml:id="disclosure-signposts">
+      <title>Signposts</title>
+      <p>Listen  ·  Reassure and explain  ·  Support, don’t investigate  ·  Tell the DLP  ·  Record, sign and date  ·  Report to Tusla  ·  Safety and pastoral care</p>
+    </paragraphs>
+    <paragraphs xml:id="disclosure-spoken">
+      <title>Answer</title>
+      <p>I would respond calmly and sensitively. I would listen attentively and give the child time and space to speak at their own pace and in their own words. I would reassure them they were right to tell me and explain who I would have to tell and what would happen next. My role is to support, not investigate. I would clarify only if necessary, without asking leading questions.</p>
+      <p>I would tell the DLP without delay, or the Deputy DLP if the DLP is unavailable. As soon as possible, I would make a <strong>factual, signed and dated written record</strong>, using the child’s own words where possible.</p>
+      <p>As a mandated person under the Children First Act 2015, I retain <strong>individual statutory responsibility</strong> for reporting to Tusla when the threshold is met, jointly with the DLP where agreed or independently if necessary.</p>
+      <p>If the child is in immediate danger, I would call <strong>An Garda Síochána</strong> on 999 or 112. I would share information only with those who need to know and continue to provide pastoral care to the child.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="gdpr">
+    <title>GDPR</title>
+    <p xml:id="gdpr-prompt">
+      <strong>What does GDPR mean to you, and how do you protect students’ personal information?</strong>
+    </p>
+    <paragraphs xml:id="gdpr-signposts">
+      <title>Signposts</title>
+      <p>Data Protection Policy  ·  Use the minimum; keep it secure  ·  Return feedback privately  ·  Report and contain a breach</p>
+    </paragraphs>
+    <paragraphs xml:id="gdpr-spoken">
+      <title>Answer</title>
+      <p>I follow the school’s Data Protection Policy and its procedures for handling student information and reporting breaches. My duty of care extends to student data.</p>
+      <p>In practice, that means data minimisation and confidentiality. I use only the information I need for the task, keep it in school-approved systems and share it only with people authorised to see it. I follow the school’s retention rules.</p>
+      <p>When I returned my Sixth Years’ maths scripts, I handed back the originals and shared each student’s feedback privately. If I want to teach from a common mistake, I write a fresh example for the board. The class gets the maths lesson without seeing anyone’s marks or work.</p>
+      <p>If a report went to the wrong parent, I’d notify the Principal or the school’s designated data protection contact immediately, record what was shared and help contain the breach. The school, as data controller, assesses the risk and decides whether it must notify the Data Protection Commission.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="safeguarding">
+    <title>Safeguarding</title>
+    <p xml:id="safeguarding-prompt">
+      <strong>What is your general approach to safeguarding?</strong>
+    </p>
+    <paragraphs xml:id="safeguarding-signposts">
+      <title>Signposts</title>
+      <p>Welfare and awareness  ·  Everyday prevention  ·  Training and procedures  ·  Trusted adult</p>
+    </paragraphs>
+    <paragraphs xml:id="safeguarding-spoken">
+      <title>Answer</title>
+      <p>Alongside student learning, <strong>my students’ welfare is central to everything I do</strong>. I’m pastorally aware and alert to changes in their baseline behaviour and to indicators of abuse or neglect.</p>
+      <p>Safeguarding is part of everyday practice. I supervise actively, maintain professional boundaries and take concerns about bullying or online safety seriously.</p>
+      <p>I keep my <strong>child protection training</strong> up to date and make sure I know the school’s Child Safeguarding Statement, its reporting procedures and who the DLP and Deputy DLP are.</p>
+      <p>I want students to know there’s a <strong>trusted adult</strong> they can come to. If I have a concern, I <strong>act on it promptly</strong>. I don’t wait for a student to make a disclosure.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="secure">
+    <title>Secure</title>
+    <p xml:id="secure-prompt">
+      <strong>How do you make sure that all of the information that you have on students is kept safe and secure?</strong>
+    </p>
+    <paragraphs xml:id="secure-signposts">
+      <title>Signposts</title>
+      <p>Lock  ·  Project  ·  Share  ·  Retain  ·  Report</p>
+    </paragraphs>
+    <paragraphs xml:id="secure-spoken">
+      <title>Answer</title>
+      <p>Lock. Project carefully. Share securely. Follow retention policy. Report breaches.</p>
+      <p>Taking the name off a script doesn’t make it anonymous. If the pupil can still be identified from handwriting or context, it’s still personal data.</p>
+    </paragraphs>
+  </section>
+</chapter>

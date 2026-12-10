@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+  <docinfo>
+    <directories external="../assets" />
+  </docinfo>
+  <book xml:id="competencies-book">
+    <title>Teaching Practice</title>
+    <subtitle>Competencies</subtitle>
+    <frontmatter>
+      <bibinfo>
+        <author>
+          <personname>Ronan Downes</personname>
+        </author>
+      </bibinfo>
+      <titlepage>
+        <titlepage-items />
+      </titlepage>
+      <preface xml:id="how-to-use">
+        <title>How to use this book</title>
+        <p>One chapter per domain. Use the signposts to rehearse, then read the answer to check your recall. Domains without questions have been left blank. This edition uses the main answers from <url href="https://ronandownes.github.io/competencies/">Competencies</url>.</p>
+      </preface>
+    </frontmatter>
+    <xi:include href="chapters/domain-assessment.ptx" />
+    <xi:include href="chapters/domain-classroom.ptx" />
+    <xi:include href="chapters/domain-contribution.ptx" />
+    <xi:include href="chapters/domain-planning.ptx" />
+    <xi:include href="chapters/domain-ethos.ptx" />
+    <xi:include href="chapters/domain-inclusion.ptx" />
+    <xi:include href="chapters/domain-practice.ptx" />
+    <xi:include href="chapters/domain-safeguarding.ptx" />
+    <xi:include href="chapters/domain-teaching.ptx" />
+  </book>
+</pretext>

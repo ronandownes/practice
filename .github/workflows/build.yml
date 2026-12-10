@@ -2,17 +2,42 @@ name: Build and deploy interview answers
 on:
   push:
     branches: [main]
-    paths: ['source/**', 'publication/**', 'assets/**', 'external/**', 'project.ptx', '.github/workflows/build.yml']
+    paths: ['source/**', 'publication/**', 'assets/**', 'external/**', 'project.ptx', 'competencies-edition/**', '.github/workflows/build.yml']
   workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
   group: practice-pages
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.check.outputs.build }}
+    steps:
+      - name: Check whether the published book needs updating
+        id: check
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          latest=$(git ls-remote https://github.com/ronandownes/competencies.git refs/heads/main | cut -f1)
+          [[ "$latest" =~ ^[0-9a-f]{40}$ ]]
+          current=$(curl -fsSL --max-time 15 "https://ronandownes.github.io/practice/competencies-book/source-revision.txt?check=$(date +%s)" || true)
+          if [ "$latest" = "$current" ]; then
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
   build:
+    needs: freshness
+    if: needs.freshness.outputs.build == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -62,6 +87,28 @@ jobs:
           assert p.is_file() and len(PdfReader(p).pages)>5, 'PDF missing or incomplete'
           shutil.copyfile(p, 'output/html/downloads/well-connected-teacher-practice.pdf')
           PY
+      - name: Get the current Competencies cards
+        uses: actions/checkout@v4
+        with:
+          repository: ronandownes/competencies
+          ref: main
+          path: _competencies-export
+          persist-credentials: false
+      - name: Build Competencies PreTeXt reader and print book
+        run: |
+          pip install PyYAML Pillow pypdf
+          python competencies-edition/generate.py _competencies-export --ref "$(git -C _competencies-export rev-parse HEAD)"
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          image = Image.open('external/images/well-connected-teacher-practice-cover.png').convert('RGB')
+          canvas = Image.new('RGB', (1240, 1754), 'white')
+          image = ImageOps.contain(image, (1170, 1694))
+          canvas.paste(image, ((1240-image.width)//2,(1754-image.height)//2))
+          canvas.save('competencies-edition/assets/cover.pdf', 'PDF', resolution=150)
+          PY
+          (cd competencies-edition && pretext build web && pretext build print)
+          python competencies-edition/assemble.py output/html
+          git -C _competencies-export rev-parse HEAD > output/html/competencies-book/source-revision.txt
       - name: Create landing page and preserve existing book URLs
         run: |
           python - <<'PY'
@@ -96,8 +143,8 @@ jobs:
               html = re.sub(r'(href=["\'])(?:\./)?index\.html(?=[#?"\'])',r'\1book.html',html)
               page.write_text(html,encoding='utf-8')
           landing = Path('assets/landing.html').read_text(encoding='utf-8')
-          pdf = out/'downloads/well-connected-teacher-practice.pdf'
-          action = '<a class="button secondary" href="downloads/well-connected-teacher-practice.pdf" download>Download PDF</a>' if pdf.is_file() else '<span class="pdf-note">PDF not yet available</span>'
+          pdf = out/'downloads/competencies.pdf'
+          action = '<a class="button secondary" href="downloads/competencies.pdf" download>Download PDF</a>' if pdf.is_file() else '<span class="pdf-note">PDF not yet available</span>'
           (out/'index.html').write_text(landing.replace('<!--PDF_ACTION-->',action),encoding='utf-8')
           assert (out/'book.html').stat().st_size>5000, 'Reader alias must contain the book contents'
           assert (out/'well-connected-teacher-practice-cover.png').stat().st_size>0
@@ -106,6 +153,8 @@ jobs:
         run: |
           test -s output/html/index.html
           test -s output/html/book.html
+          test -s output/html/competencies-book/competencies-book.html
+          test -s output/html/downloads/competencies.pdf
           grep -q 'Open book' output/html/index.html
           test -s output/html/about-me.html
           grep -q 'Early teaching' output/html/about-me.html
@@ -151,6 +200,8 @@ jobs:
           grep -qi 'revision-short-etb' /tmp/etb.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/' -o /tmp/index.html
           grep -qi 'Interview Answer Practice' /tmp/index.html
+          grep -q 'competencies-book/competencies-book.html' /tmp/index.html
+          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/competencies-book/competencies-book.html' -o /tmp/competencies-book.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
           grep -q 'bank-1-q1' /tmp/qb.html
 

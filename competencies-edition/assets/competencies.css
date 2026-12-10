@@ -1,0 +1,23 @@
+:root {
+  --primary-color: #183a50;
+  --secondary-color: #305469;
+  --page-color: #f7f9fa;
+}
+.ptx-masthead { color:#183a50; }
+.ptx-masthead .title, .ptx-content .heading { color:#183a50; }
+.ptx-content .chapter > .section { scroll-margin-top: 5rem; }
+.ptx-content .section > .heading { margin-top:1.55rem; }
+.ptx-content [id$="-signposts"] {
+  margin: .55rem 0 1.15rem; padding: .55rem .8rem;
+  border-left:3px solid #3b728b; border-radius:.2rem;
+  background:#edf4f7; color:#183a50; font-size:.95em;
+}
+.ptx-content [id$="-signposts"] .heading { margin:0; }
+.ptx-content [id$="-signposts"] .para { margin:.25rem 0; line-height:1.65; }
+.ptx-content [id$="-prompt"] { font-weight:650; }
+.competencies-book-links {
+  display:flex; flex-wrap:wrap; gap:.3rem 1rem; margin:.9rem 0 0;
+  font: .9rem/1.5 system-ui,sans-serif;
+}
+.competencies-book-links a { color:#184c69; text-decoration:underline; text-underline-offset:.18em; }
+@media print { .competencies-book-links { display:none; } }

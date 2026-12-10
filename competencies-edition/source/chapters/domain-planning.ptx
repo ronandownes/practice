@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chapter xml:id="domain-planning">
+  <title>Curriculum and Planning</title>
+  <section xml:id="dimensions">
+    <title>Dimensions</title>
+    <p xml:id="dimensions-prompt">
+      <strong>What are the four TY Student Dimensions, and how would you use student voice when planning TY Maths?</strong>
+    </p>
+    <paragraphs xml:id="dimensions-signposts">
+      <title>Signposts</title>
+      <p>Personal Growth  ·  Being a Learner  ·  Civic and Community Engagement  ·  Career Exploration</p>
+    </paragraphs>
+    <paragraphs xml:id="dimensions-spoken">
+      <title>Answer</title>
+      <p>The Student Dimensions describe four ways a young person can develop during TY. I’d use them to choose experiences and recognise progress.</p>
+      <p>
+        <strong>The four dimensions</strong>
+      </p>
+      <p>
+        <strong>Personal Growth</strong> means growing in confidence and taking responsibility for decisions.</p>
+      <p>
+        <strong>Being a Learner</strong> means choosing a strategy, using feedback and working more independently.</p>
+      <p>
+        <strong>Civic and Community Engagement</strong> means working with others to improve something in the school or community.</p>
+      <p>
+        <strong>Career Exploration</strong> connects students’ interests with possible pathways through first-hand experience of work.</p>
+      <p>
+        <strong>Student voice in TY Maths</strong>
+      </p>
+      <p>I’d ask, “What school issue would you like to investigate with data?”</p>
+      <p>If students chose food waste, they could compare grams of leftovers per meal and recommend a change to the canteen team.</p>
+      <p>Afterwards I’d ask, “What can you now do independently?” If they could draw the graph but struggled to explain it, we’d work on interpreting it next.</p>
+    </paragraphs>
+  </section>
+</chapter>

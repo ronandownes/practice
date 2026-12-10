@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chapter xml:id="domain-teaching">
+  <title>Teaching and Learning</title>
+  <section xml:id="reluctant">
+    <title>Reluctant</title>
+    <p xml:id="reluctant-prompt">
+      <strong>How would you help a reluctant pupil who says they hate maths and lacks the confidence to start?</strong>
+    </p>
+    <paragraphs xml:id="reluctant-signposts">
+      <title>Signposts</title>
+      <p>Find the barrier  ·  Make a start possible  ·  Recognise the early win  ·  Check independently</p>
+    </paragraphs>
+    <paragraphs xml:id="reluctant-spoken">
+      <title>Answer</title>
+      <p>If a student says ‘I hate maths’ or won’t start, I check in privately. I ask what makes it hard to get started and use one short question to find out what they can already do.</p>
+      <p>I keep the same learning goal but make the first step accessible. I might use a clearly laid-out worksheet, a diagram or a short interactive task. I model the first move if needed, then let them try the next one themselves.</p>
+      <p>I make the early win specific: ‘You drew the diagram yourself this time, and it showed you where to start.’ An app can celebrate small gains, and I acknowledge improvement without making the score a public comparison.</p>
+      <p>I finish with one fresh, low-stakes exit question without the scaffold. That tells me whether they can use the idea independently and what I need to teach next.</p>
+    </paragraphs>
+  </section>
+</chapter>
