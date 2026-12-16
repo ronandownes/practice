@@ -51,19 +51,37 @@ def show_line(parent, line, phrases):
         marked(add(parent, "p"), str(line), phrases)
 def build(base, ref):
     src = HERE / "source"
-    nav = (base / "catalogue.js").read_text()
-    nav_map = nav.split("const domainNames = new Map([", 1)[1].split("]);", 1)[0]
-    domains = dict(re.findall(r'\["([^"]+)",\s*"([^"]+)"\]', nav_map))
-    if not domains:
-        raise ValueError("No domains found in Competencies.")
+    # Read the same canonical navigation map as the live Competencies website.
+    sections = yaml.safe_load((base / "_data" / "subdomains.yml").read_text())
+    domains = {d["key"]: d["label"] for d in sections}
+    slugs = {d["key"]: ("practice" if d["slug"] == "experience" else d["slug"]) for d in sections}
     groups = {name: [] for name in domains}
+    cards = {}
     for path in sorted((base / "_data" / "cards").glob("*.yml")):
         card = yaml.safe_load(path.read_text())
         if not isinstance(card, dict) or not card.get("question"):
             raise ValueError(f"Unrecognised question card: {path.name}")
-        domain = card["domain"]
-        groups.setdefault(domain, []).append((path.stem, card))
-        domains.setdefault(domain, domain)
+        cards[path.stem] = card
+    if not domains or not cards:
+        raise ValueError("No domains or cards found in Competencies.")
+    placed = set()
+    for section in sections:
+        for topic in section["topics"]:
+            for cid in topic.get("cards", []):
+                if cid in cards and cid not in placed:
+                    groups[section["key"]].append((cid, cards[cid]))
+                    placed.add(cid)
+    # Retain all other source cards, including ones not yet in the navigation.
+    for cid, card in cards.items():
+        if cid not in placed:
+            domain = card["domain"]
+            if domain == "Assessment and Feedback":
+                domain = "Assessment, Reporting and Feedback"
+            groups.setdefault(domain, []).append((cid, card))
+            domains.setdefault(domain, domain)
+            slugs.setdefault(domain, slug(domain))
+    for old in (src / "chapters").glob("*.ptx"):
+        old.unlink()
     doc = ET.Element("pretext")
     add(add(doc, "docinfo"), "directories", external="../assets")
     book = add(doc, "book", **{XMLID: "competencies-book"})
@@ -82,14 +100,11 @@ def build(base, ref):
     if ref:
         add(pref, "p", f"Source edition: {ref[:12]}.")
     for domain, short in domains.items():
-        chapter_id = "domain-" + slug(short)
+        chapter_id = "domain-" + slugs[domain]
         filename = "chapters/" + chapter_id + ".ptx"
         chapter = ET.Element("chapter", {XMLID: chapter_id})
-        add(chapter, "title", domain)
+        add(chapter, "title", short)
         entries = groups[domain]
-        entries.sort(key=lambda t:(key(t[1]["cue"]),key(t[1]["question"])))
-        if any(isinstance(c.get("practice_order"),(int,float)) for _,c in entries):
-            entries.sort(key=lambda t:t[1].get("practice_order") if isinstance(t[1].get("practice_order"),(int,float)) else float("inf"))
         for cid, card in entries:
             section = add(chapter, "section", **{XMLID: cid})
             add(section, "title", card.get("cardTitle") or card["cue"])

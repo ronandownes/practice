@@ -96,7 +96,7 @@ jobs:
           persist-credentials: false
       - name: Build Competencies PreTeXt reader and print book
         run: |
-          pip install PyYAML Pillow pypdf
+          pip install PyYAML Pillow pypdf PyMuPDF
           python competencies-edition/generate.py _competencies-export --ref "$(git -C _competencies-export rev-parse HEAD)"
           python competencies-edition/cover.py output/html/teaching-practice-living-cover.png competencies-edition/assets/cover.pdf
           (cd competencies-edition && pretext build web && pretext build print)
@@ -149,6 +149,8 @@ jobs:
           test -s output/html/competencies-book/competencies-book.html
           test -s output/html/downloads/competencies.pdf
           grep -q 'Open book' output/html/index.html
+          grep -Rqi 'You were not unlucky' output/html/competencies-book --include="*.html"
+          test -s output/html/teaching-practice-living-cover.png
           test -s output/html/about-me.html
           grep -q 'Early teaching' output/html/about-me.html
           test -s output/html/domain-6.html
@@ -194,8 +196,6 @@ jobs:
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/' -o /tmp/index.html
           grep -qi 'A living professional reference' /tmp/index.html
           grep -q 'competencies-book/competencies-book.html' /tmp/index.html
-          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/competencies-book/author-preface.html' -o /tmp/preface.html
-          grep -q 'You were not unlucky' /tmp/preface.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/competencies-book/competencies-book.html' -o /tmp/competencies-book.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
           grep -q 'bank-1-q1' /tmp/qb.html
