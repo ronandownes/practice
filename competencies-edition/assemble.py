@@ -29,11 +29,11 @@ for chapter in chapters:
 target = out / "competencies-book"
 shutil.copytree(reader,target,dirs_exist_ok=True)
 (out / "downloads").mkdir(exist_ok=True,parents=True)
-# Keep the real cover, then begin with the reading guide. Omit only the
+# Keep the real cover, then begin with the author preface. Omit only the
 # boilerplate half-title, repeated title, and intentional verso before it.
 with fitz.open(pdf) as book:
-    start = next((i for i in range(1, min(7, len(book)))
-                  if "One chapter per domain." in book[i].get_text()), None)
+    start = next((i for i in range(1, min(10, len(book)))
+                  if "Teachers are expected" in book[i].get_text()), None)
     if start is not None and start > 1:
         book.delete_pages(1, start-1)
     final_count = len(book)

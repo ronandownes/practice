@@ -98,14 +98,7 @@ jobs:
         run: |
           pip install PyYAML Pillow pypdf
           python competencies-edition/generate.py _competencies-export --ref "$(git -C _competencies-export rev-parse HEAD)"
-          python - <<'PY'
-          from PIL import Image, ImageOps
-          image = Image.open('external/images/well-connected-teacher-practice-cover.png').convert('RGB')
-          canvas = Image.new('RGB', (1240, 1754), 'white')
-          image = ImageOps.contain(image, (1170, 1694))
-          canvas.paste(image, ((1240-image.width)//2,(1754-image.height)//2))
-          canvas.save('competencies-edition/assets/cover.pdf', 'PDF', resolution=150)
-          PY
+          python competencies-edition/cover.py output/html/teaching-practice-living-cover.png competencies-edition/assets/cover.pdf
           (cd competencies-edition && pretext build web && pretext build print)
           python competencies-edition/assemble.py output/html
           git -C _competencies-export rev-parse HEAD > output/html/competencies-book/source-revision.txt
@@ -199,8 +192,10 @@ jobs:
           curl --fail --location --retry 8 --retry-all-errors --retry-delay 10 --max-time 30 'https://ronandownes.github.io/practice/etb.html' -o /tmp/etb.html
           grep -qi 'revision-short-etb' /tmp/etb.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/' -o /tmp/index.html
-          grep -qi 'Interview Answer Practice' /tmp/index.html
+          grep -qi 'A living professional reference' /tmp/index.html
           grep -q 'competencies-book/competencies-book.html' /tmp/index.html
+          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/competencies-book/author-preface.html' -o /tmp/preface.html
+          grep -q 'You were not unlucky' /tmp/preface.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/competencies-book/competencies-book.html' -o /tmp/competencies-book.html
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 'https://ronandownes.github.io/practice/question-bank-1.html' -o /tmp/qb.html
           grep -q 'bank-1-q1' /tmp/qb.html

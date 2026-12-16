@@ -68,14 +68,15 @@ def build(base, ref):
     add(add(doc, "docinfo"), "directories", external="../assets")
     book = add(doc, "book", **{XMLID: "competencies-book"})
     add(book, "title", "Teaching Practice")
-    add(book, "subtitle", "Competencies")
+    add(book, "subtitle", "A practical guide to Irish post-primary education")
     front = add(book, "frontmatter")
     bibinfo = add(front, "bibinfo")
     add(add(bibinfo, "author"), "personname", "Ronan Downes")
     add(add(front, "titlepage"), "titlepage-items")
+    front.append(ET.parse(HERE / "preface.ptx").getroot())
     pref = add(front, "preface", **{XMLID: "how-to-use"})
     add(pref, "title", "How to use this book")
-    p = add(pref, "p", "One chapter per domain. Use the signposts to rehearse, then read the answer to check your recall. Domains without questions have been left blank. This edition uses the main answers from ")
+    p = add(pref, "p", "One chapter per domain. Use the signposts and answers to explore professional practice, reflect on your own experience or rehearse for interviews. Domains without questions have been left blank. This living edition draws on ")
     link = add(p, "url", "Competencies", href="https://ronandownes.github.io/competencies/")
     link.tail = "."
     if ref:
